@@ -1,0 +1,83 @@
+
+# Inspect ICES and Alaska advice-source coverage and RAM Legacy panel labels.
+# No measurement value is accessed or reported beyond field-presence checks.
+# Openpyxl may parse cell values internally.
+# Commits only data/field_check/advice_sources_check.json.
+# Estimated runtime: 10-45 minutes, depending on network throughput,
+# RAM Legacy workbook reading and ICES request retries.
+# ICES requests stop after two consecutive requested years fail.
+
+name: sound field check 3 - advice sources
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: sound-field-check-3
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run field check
+        run: python src/sound_field_check_3.py
+
+      - name: Commit field check output
+        if: always()
+        shell: bash
+        run: |
+          output="data/field_check/advice_sources_check.json"
+
+          if [ ! -f "$output" ]; then
+            echo "Nothing written."
+            exit 0
+          fi
+
+          git config user.name "ricd-tracker-bot"
+          git config user.email "actions@github.com"
+
+          git add -- "$output"
+
+          if git diff --cached --quiet -- "$output"; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "sound field check 3: advice sources (no values)" -- "$output"
+
+          for attempt in 1 2 3 4 5; do
+            if git fetch origin main &&
+               git rebase origin/main &&
+               git push origin HEAD:main; then
+              exit 0
+            fi
+
+            git rebase --abort 2>/dev/null || true
+
+            if [ "$attempt" -lt 5 ]; then
+              sleep "$((attempt * 20))"
+            fi
+          done
+
+          echo "Push failed after five attempts."
+          exit 1
