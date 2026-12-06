@@ -1,0 +1,82 @@
+# Inspect RAM Legacy archive contents, worksheet headers and permitted counts.
+# No measurement value is accessed or reported by the application.
+# Openpyxl may parse cell values internally.
+# Commits only data/field_check/ram_legacy_field_check.json.
+# Estimated runtime: 5-30 minutes, based on the 112 MB archive download
+# and sequential read-only scanning of its Excel workbooks.
+# Actual runtime depends on workbook sizes and network throughput.
+
+name: sound field check - list RAM Legacy tables and fields
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: sound-field-check
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run field check
+        run: python src/sound_field_check.py
+
+      - name: Commit field check output
+        if: always()
+        shell: bash
+        run: |
+          output="data/field_check/ram_legacy_field_check.json"
+
+          if [ ! -f "$output" ]; then
+            echo "Nothing written."
+            exit 0
+          fi
+
+          git config user.name "ricd-tracker-bot"
+          git config user.email "actions@github.com"
+
+          git add -- "$output"
+
+          if git diff --cached --quiet -- "$output"; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "sound field check: RAM Legacy tables and fields (no values)" -- "$output"
+
+          for attempt in 1 2 3 4 5; do
+            if git fetch origin main &&
+               git rebase origin/main &&
+               git push origin HEAD:main; then
+              exit 0
+            fi
+
+            git rebase --abort 2>/dev/null || true
+
+            if [ "$attempt" -lt 5 ]; then
+              sleep "$((attempt * 20))"
+            fi
+          done
+
+          echo "Push failed after five attempts."
+          exit 1
