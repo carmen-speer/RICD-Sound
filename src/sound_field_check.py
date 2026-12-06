@@ -1,4 +1,3 @@
-
 """Inspect RAM Legacy archive structure, headers and permitted lookup counts.
 
 Measurement values are not accessed or reported by the application.
@@ -31,10 +30,15 @@ RECORD_ID = 14043031
 API_URL = f"https://zenodo.org/api/records/{RECORD_ID}"
 ARCHIVE_NAME = "RAMLDB v4.66.zip"
 EXPECTED_MD5 = "ed6d7cd3f7da1fdcbc60015c3d65014b"
+FALLBACK_URL = (
+    "https://zenodo.org/records/14043031/files/"
+    "RAMLDB%20v4.66.zip?download=1"
+)
 
 TIMEOUT = 120
 USER_AGENT = "Mozilla/5.0 (compatible; RICD-Sound/1.0)"
-RETRIES = 3
+RETRIES = 4
+RETRY_DELAYS = (15, 30, 60, 120)
 
 TARGET_COLUMNS = (
     "stockid",
@@ -52,8 +56,16 @@ def request(url):
 
 
 def get_json(url):
-    with urlopen(request(url), timeout=TIMEOUT) as response:
-        return json.load(response)
+    for attempt in range(RETRIES + 1):
+        try:
+            with urlopen(
+                request(url), timeout=TIMEOUT
+            ) as response:
+                return json.load(response)
+        except Exception:
+            if attempt == RETRIES:
+                raise
+            time.sleep(RETRY_DELAYS[attempt])
 
 
 def download(url, destination):
@@ -71,7 +83,7 @@ def download(url, destination):
             destination.unlink(missing_ok=True)
             if attempt == RETRIES:
                 raise
-            time.sleep(5 * (attempt + 1))
+            time.sleep(RETRY_DELAYS[attempt])
 
 
 def calculate_md5(path):
@@ -462,6 +474,7 @@ def main():
             "archive_name": ARCHIVE_NAME,
             "expected_md5": EXPECTED_MD5,
             "download_url": None,
+            "download_route": None,
         },
         "archive_members": [],
         "workbooks": [],
@@ -471,35 +484,51 @@ def main():
     }
 
     try:
-        record = get_json(API_URL)
-
-        files = record.get("files", [])
-
-        archive_file = next(
-            (
-                item
-                for item in files
-                if item.get("key") == ARCHIVE_NAME
-            ),
-            None,
-        )
-
-        if archive_file is None:
+        try:
+            record = get_json(API_URL)
+        except Exception as exc:
+            record = None
             result["problems"].append(
-                f"Archive {ARCHIVE_NAME} was not found "
-                "in the Zenodo record."
+                f"Zenodo record request failed: "
+                f"{type(exc).__name__}: {exc}"
             )
-            return
 
-        links = archive_file.get("links", {})
-        download_url = links.get("content") or links.get("self")
-
-        if not download_url:
+        if record is None:
+            download_url = FALLBACK_URL
+            result["source"]["download_route"] = "fallback"
             result["problems"].append(
-                "The archive has no download link in "
-                "the Zenodo API response."
+                "Zenodo versions not listed: record request failed."
             )
-            return
+        else:
+            files = record.get("files", [])
+
+            archive_file = next(
+                (
+                    item
+                    for item in files
+                    if item.get("key") == ARCHIVE_NAME
+                ),
+                None,
+            )
+
+            if archive_file is None:
+                result["problems"].append(
+                    f"Archive {ARCHIVE_NAME} was not found "
+                    "in the Zenodo record."
+                )
+                return 1
+
+            links = archive_file.get("links", {})
+            download_url = links.get("content") or links.get("self")
+
+            if not download_url:
+                result["problems"].append(
+                    "The archive has no download link in "
+                    "the Zenodo API response."
+                )
+                return 1
+
+            result["source"]["download_route"] = "api"
 
         result["source"]["download_url"] = download_url
 
@@ -517,15 +546,20 @@ def main():
                     f"MD5 mismatch: expected {EXPECTED_MD5}, "
                     f"found {found_md5}. Inspection stopped."
                 )
-                return
+                return 1
 
-            inspect_versions(record, result)
+            if record is not None:
+                inspect_versions(record, result)
+
             inspect_archive(archive_path, temp_dir, result)
+
+        return 0
 
     except Exception as exc:
         result["problems"].append(
             f"Field check failed: {type(exc).__name__}: {exc}"
         )
+        return 1
 
     finally:
         OUTPUT.parent.mkdir(parents=True, exist_ok=True)
@@ -542,4 +576,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
