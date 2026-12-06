@@ -1,0 +1,26 @@
+{
+  "run": {
+    "utc_time": "2026-12-06T08:51:03.247837+00:00",
+    "zenodo_record_id": 14043031,
+    "md5_found": null,
+    "python_version": "3.11.18",
+    "package_versions": {
+      "openpyxl": "3.1.5"
+    }
+  },
+  "source": {
+    "record_id": 14043031,
+    "doi": "10.5281/zenodo.14043031",
+    "api_url": "https://zenodo.org/api/records/14043031",
+    "archive_name": "RAMLDB v4.66.zip",
+    "expected_md5": "ed6d7cd3f7da1fdcbc60015c3d65014b",
+    "download_url": null
+  },
+  "archive_members": [],
+  "workbooks": [],
+  "allowed_counts": [],
+  "zenodo_versions": [],
+  "problems": [
+    "Field check failed: HTTPError: HTTP Error 504: Gateway Time-out"
+  ]
+}
