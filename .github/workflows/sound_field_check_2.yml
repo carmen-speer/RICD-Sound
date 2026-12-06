@@ -1,0 +1,83 @@
+
+# Inspect RAM Legacy per-stock assessment and time-series coverage.
+# No measurement value is accessed or reported by the application.
+# Openpyxl may parse cell values internally.
+# Commits only data/field_check/ram_legacy_coverage.json.
+# Estimated runtime: 5-30 minutes, based on the 112 MB archive download
+# and sequential read-only scanning of the assessment data workbook.
+# Actual runtime depends on workbook size and network throughput.
+
+name: sound field check 2 - per-stock coverage
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: sound-field-check-2
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run field check
+        run: python src/sound_field_check_2.py
+
+      - name: Commit field check output
+        if: always()
+        shell: bash
+        run: |
+          output="data/field_check/ram_legacy_coverage.json"
+
+          if [ ! -f "$output" ]; then
+            echo "Nothing written."
+            exit 0
+          fi
+
+          git config user.name "ricd-tracker-bot"
+          git config user.email "actions@github.com"
+
+          git add -- "$output"
+
+          if git diff --cached --quiet -- "$output"; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          git commit -m "sound field check 2: per-stock coverage (no values)" -- "$output"
+
+          for attempt in 1 2 3 4 5; do
+            if git fetch origin main &&
+               git rebase origin/main &&
+               git push origin HEAD:main; then
+              exit 0
+            fi
+
+            git rebase --abort 2>/dev/null || true
+
+            if [ "$attempt" -lt 5 ]; then
+              sleep "$((attempt * 20))"
+            fi
+          done
+
+          echo "Push failed after five attempts."
+          exit 1
