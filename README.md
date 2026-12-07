@@ -4,17 +4,21 @@
 
 ## What this repository is
 
-Sound is a tracker of collapse risk in fish stocks, built on the theory Recursive Information-Container Dynamics (RICD). It is RICD's second tracker and its first in a non-human domain. The first, [Tell](https://github.com/carmen-speer/RICD-Tell), reads distress in U.S. higher education. Sound puts the same mathematics to work on fish stocks and the fisheries coupled to them, using the [RAM Legacy Stock Assessment Database](https://www.ramlegacy.org/), a compilation of stock assessments for exploited marine populations worldwide.
+Sound is a tracker of collapse risk in fish stocks, built on the theory Recursive Information-Container Dynamics (RICD). It is RICD's second tracker and its first in a non-human domain. The first, [Tell](https://github.com/carmen-speer/RICD-Tell), reads distress in U.S. higher education.
 
-**Status:** under construction. The first step is a field check that records which tables, fields and assessment versions RAM Legacy holds, without reading any data value. No results are reported yet. Every test below will be registered, with its protocol committed, before any outcome is looked up.
+Sound puts the same mathematics to work on fish stocks and the fisheries coupled to them, using the [RAM Legacy Stock Assessment Database](https://www.ramlegacy.org/), a compilation of stock assessments for exploited marine populations worldwide.
+
+**Status:** under construction. The initial RAM Legacy field check is complete. It establishes the available tables, fields and assessment versions for subsequent implementation. One candidate channel has thin coverage, and supplementary data sources are being investigated. No empirical tracker performance results are reported yet. Every test below will be registered, with its protocol committed, before any outcome is looked up.
 
 ## RICD in brief
 
 Formally, RICD is a model of feedback divergence. It defines how far a system's official, operational and meta layers of information diverge, how the cost of maintaining that divergence accumulates as resource debt, and how an outside anchor moves the point of no return.
 
-RICD is a system for measuring and studying system behaviors for any system which has a boundary, a self-model and a grid to which it is coupled: a fixed grammar of how such systems hold together or fail, meant to point the way to measuring systems in order to shine light on them, so that they can be described. The grammar is to be found in the Spine; some starter mechanisms, along with a user's manual of how to study them in your domain, in the Catalog. Which mechanisms have been tested, along with findings, and which have been formalized but remain untested, are clearly marked as RICD's various hypotheses undergo testing.
+RICD is a system for measuring and studying system behaviors for any system which has a boundary, a self-model and a grid to which it is coupled: a fixed grammar of how such systems hold together or fail, meant to point the way to measuring systems in order to shine light on them, so that they can be described. The grammar is to be found in the Spine; some starter mechanisms, along with a user's manual of how to study them in your domain, in the Catalog.
 
-The RICD manuscript (Spine and Catalog, current release 18.2) is in [RICD-Tell's docs folder](https://github.com/carmen-speer/RICD-Tell/tree/main/docs). RICD is tested one domain at a time; Sound is the test of whether the same mathematics reads a system that has no human self-report at all.
+Which mechanisms have been tested, along with findings, and which have been formalized but remain untested, are clearly marked as RICD's various hypotheses undergo testing.
+
+The current frozen release, **RICD 18.3**, is available in this repository's [docs folder](docs/) in Word and LaTeX formats, and in [RICD-Tell's docs folder](https://github.com/carmen-speer/RICD-Tell/tree/main/docs). The general collapse-causal tracker (C-CT) uses the Spine alone; Catalog mechanisms are separate, narrowly selected instruments, not additional default tracker parameters. RICD is tested one domain at a time; Sound tests whether the same mathematics reads a system that has no human self-report at all.
 
 ## How Sound reads a fish stock
 
@@ -28,7 +32,7 @@ The gap between what an assessment said at the time and what later assessments s
 
 ## Planned tests
 
-1. **Field check:** which tables, time-series types and assessment versions exist, so that every later script is written against the real data.
+1. **Field check (initial check complete):** which tables, time-series types and assessment versions exist, so that every later script is written against the real data. Supplementary source investigation is underway.
 2. **Channel selection:** the official, operational and meta readings chosen under pre-registered tests before any blind sample is drawn.
 3. **The assessment gap:** whether the size and growth of the gap between assessed and later-revised stock size predicts collapse better than stock level alone.
 4. **Drift against shock:** whether slow decline ends in collapse more often than sudden shock, because a slow decline is normalized both inside the fishery and by those who could intervene, while remaining easier to reverse before the point of no return. Northern cod is the case study. Fisheries science already has a name for the normalization: the shifting baseline (Pauly 1995).
