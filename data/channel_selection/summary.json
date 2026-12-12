@@ -1,0 +1,666 @@
+{
+  "code_hash": "63117caf014a28e05959342b291d5a74b1bf749e8f96e6636b487d18786fe26c",
+  "common_eligible": {
+    "A": [],
+    "R": [
+      "ANCHOSA",
+      "ARGANCHONARG",
+      "ARGANCHOSARG",
+      "ARGHAKESARG",
+      "CRLOBSTERSA12",
+      "CRLOBSTERSA34",
+      "CRLOBSTERSA56",
+      "CRLOBSTERSA7",
+      "CRLOBSTERSA8",
+      "DEEPCHAKESA",
+      "PATGRENADIERSARG",
+      "PAUAPAU7",
+      "PCEELARGS",
+      "PTOOTHFISHPEI",
+      "RSQLOBSTERCSCH",
+      "SARDSA",
+      "SBWHITARGS",
+      "SPHAKECH"
+    ],
+    "all": []
+  },
+  "counts": {
+    "advice/all//": {
+      "10": 18,
+      "20": 10,
+      "5": 25
+    },
+    "advice/citation_only//": {
+      "10": 8,
+      "20": 8,
+      "5": 10
+    },
+    "assessment_revision/all/3/2": {
+      "10": 2,
+      "20": 0,
+      "5": 45
+    },
+    "assessment_revision/all/3/3": {
+      "10": 6,
+      "20": 0,
+      "5": 74
+    },
+    "assessment_revision/all/3/4": {
+      "10": 12,
+      "20": 0,
+      "5": 115
+    },
+    "assessment_revision/all/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 38
+    },
+    "assessment_revision/all/5/3": {
+      "10": 2,
+      "20": 0,
+      "5": 57
+    },
+    "assessment_revision/all/5/4": {
+      "10": 4,
+      "20": 0,
+      "5": 96
+    },
+    "assessment_revision/all/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 6
+    },
+    "assessment_revision/all/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 15
+    },
+    "assessment_revision/all/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 66
+    },
+    "assessment_revision/citation_only/3/2": {
+      "10": 0,
+      "20": 0,
+      "5": 11
+    },
+    "assessment_revision/citation_only/3/3": {
+      "10": 0,
+      "20": 0,
+      "5": 16
+    },
+    "assessment_revision/citation_only/3/4": {
+      "10": 1,
+      "20": 0,
+      "5": 22
+    },
+    "assessment_revision/citation_only/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 5
+    },
+    "assessment_revision/citation_only/5/3": {
+      "10": 0,
+      "20": 0,
+      "5": 12
+    },
+    "assessment_revision/citation_only/5/4": {
+      "10": 0,
+      "20": 0,
+      "5": 20
+    },
+    "assessment_revision/citation_only/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "assessment_revision/citation_only/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "assessment_revision/citation_only/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 7
+    },
+    "council/all//": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "council/citation_only//": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "cpue/all/3/2": {
+      "10": 0,
+      "20": 0,
+      "5": 4
+    },
+    "cpue/all/3/3": {
+      "10": 1,
+      "20": 0,
+      "5": 5
+    },
+    "cpue/all/3/4": {
+      "10": 1,
+      "20": 0,
+      "5": 9
+    },
+    "cpue/all/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 3
+    },
+    "cpue/all/5/3": {
+      "10": 0,
+      "20": 0,
+      "5": 4
+    },
+    "cpue/all/5/4": {
+      "10": 0,
+      "20": 0,
+      "5": 8
+    },
+    "cpue/all/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "cpue/all/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 1
+    },
+    "cpue/all/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 6
+    },
+    "cpue/citation_only/3/2": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/3/3": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/3/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/5/3": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/5/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "cpue/citation_only/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "cpue/citation_only/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "cpue/citation_only/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "industry_advisory/all//": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "industry_advisory/citation_only//": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "overshoot/all//": {
+      "10": 148,
+      "20": 110,
+      "5": 165
+    },
+    "overshoot/citation_only//": {
+      "10": 84,
+      "20": 66,
+      "5": 95
+    },
+    "survey/all/3/2": {
+      "10": 0,
+      "20": 0,
+      "5": 4
+    },
+    "survey/all/3/3": {
+      "10": 0,
+      "20": 0,
+      "5": 6
+    },
+    "survey/all/3/4": {
+      "10": 1,
+      "20": 0,
+      "5": 8
+    },
+    "survey/all/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/all/5/3": {
+      "10": 0,
+      "20": 0,
+      "5": 5
+    },
+    "survey/all/5/4": {
+      "10": 0,
+      "20": 0,
+      "5": 6
+    },
+    "survey/all/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "survey/all/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/all/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 5
+    },
+    "survey/citation_only/3/2": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/3/3": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/3/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/5/2": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/5/3": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/5/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    },
+    "survey/citation_only/8/2": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "survey/citation_only/8/3": {
+      "10": 0,
+      "20": 0,
+      "5": 0
+    },
+    "survey/citation_only/8/4": {
+      "10": 0,
+      "20": 0,
+      "5": 2
+    }
+  },
+  "distinct_pairs": {
+    "all/3/2": {
+      "0": 105,
+      "1": 119,
+      "2": 59,
+      "3": 10,
+      "4": 2,
+      "5": 4,
+      "6": 2,
+      "7": 2
+    },
+    "all/3/3": {
+      "0": 72,
+      "1": 139,
+      "2": 68,
+      "3": 12,
+      "4": 4,
+      "5": 4,
+      "6": 2,
+      "7": 2
+    },
+    "all/3/4": {
+      "0": 56,
+      "1": 140,
+      "2": 81,
+      "3": 13,
+      "4": 5,
+      "5": 4,
+      "6": 2,
+      "7": 2
+    },
+    "all/5/2": {
+      "0": 135,
+      "1": 105,
+      "2": 53,
+      "3": 4,
+      "4": 2,
+      "5": 3,
+      "6": 1
+    },
+    "all/5/3": {
+      "0": 117,
+      "1": 116,
+      "2": 59,
+      "3": 5,
+      "4": 2,
+      "5": 3,
+      "6": 1
+    },
+    "all/5/4": {
+      "0": 98,
+      "1": 123,
+      "2": 71,
+      "3": 5,
+      "4": 2,
+      "5": 3,
+      "6": 1
+    },
+    "all/8/2": {
+      "0": 195,
+      "1": 87,
+      "2": 19,
+      "3": 1,
+      "4": 1
+    },
+    "all/8/3": {
+      "0": 185,
+      "1": 96,
+      "2": 20,
+      "3": 1,
+      "4": 1
+    },
+    "all/8/4": {
+      "0": 174,
+      "1": 105,
+      "2": 22,
+      "3": 1,
+      "4": 1
+    },
+    "citation_only/3/2": {
+      "0": 279,
+      "1": 8,
+      "2": 7,
+      "3": 4,
+      "4": 3,
+      "5": 2
+    },
+    "citation_only/3/3": {
+      "0": 279,
+      "1": 8,
+      "2": 7,
+      "3": 4,
+      "4": 3,
+      "5": 2
+    },
+    "citation_only/3/4": {
+      "0": 279,
+      "1": 8,
+      "2": 7,
+      "3": 4,
+      "4": 3,
+      "5": 2
+    },
+    "citation_only/5/2": {
+      "0": 282,
+      "1": 8,
+      "2": 10,
+      "3": 3
+    },
+    "citation_only/5/3": {
+      "0": 282,
+      "1": 8,
+      "2": 10,
+      "3": 3
+    },
+    "citation_only/5/4": {
+      "0": 282,
+      "1": 8,
+      "2": 10,
+      "3": 3
+    },
+    "citation_only/8/2": {
+      "0": 296,
+      "1": 7
+    },
+    "citation_only/8/3": {
+      "0": 296,
+      "1": 7
+    },
+    "citation_only/8/4": {
+      "0": 296,
+      "1": 7
+    }
+  },
+  "ices_labels": {
+    "adviceComponent": {
+      "2019": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 2,
+      "2023": 3,
+      "2024": 4,
+      "2025": 12,
+      "2026": 12,
+      "2027": 9,
+      "2028": 6,
+      "Clyde": 1,
+      "Firth of Clyde": 3,
+      "Jura": 1,
+      "N.A.": 1374,
+      "NA": 357,
+      "NAFO Div. 1A-C": 2,
+      "NAFO Div. 1D-F": 2,
+      "Northwestern Substock": 3,
+      "Northwestern substock": 1,
+      "Sound of Jura": 3,
+      "Southern": 4,
+      "Southern Substock": 3,
+      "Southern substock": 1,
+      "Viking Substock": 3,
+      "Viking substock": 1,
+      "Western": 4,
+      "southern": 1,
+      "western": 1
+    },
+    "adviceType": {
+      "Catches": 1553,
+      "FishMort": 1,
+      "Landings": 206,
+      "NoAd": 55,
+      "NoFish": 1
+    }
+  },
+  "input_hashes": {
+    "alaska_bsai": "4e0e0b09fab5c79297f634324aecce70e00c238c523bfd36f902f351e9ac6df6",
+    "alaska_goa": "d2610023e84583cdbd94fef3de3ea7c034a2bf0fba920cc12da6dd01a5efdeda",
+    "data/field_check/advice_sources_check.json": "98033889e2b3b0bff2515f74d19df5285d8f205a89d65ded559411ab446e48b1",
+    "data/field_check/ram_legacy_coverage.json": "a70233a50b3bfdaba8bb71ead5945d8b942eb21f199889f880008732a1342c8b",
+    "ices_metadata_presence": "413daf98c73881c5318bcc6c55660098f82aa3d6d7f7272836b7f282b77fffb1",
+    "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7",
+    "reports/sound_crosswalk_review_ledger.csv": "d0c084b2defd1db7fccbc3fb375669e02ebcec9237dcf97f1fa50468e8f2ad1c",
+    "reports/stock_crosswalk_frozen.csv": "17de9a0ce6bf250f128927acf444f48f383f6401eb527805936dc480b272bfb5",
+    "reports/stock_crosswalk_join_keys.csv": "f5ab11535d9e1a227f1aab32b2cf673717f5ff8ed5cbf8a3daab368ec880203a"
+  },
+  "kind_counts": {
+    "kind_1": 105224,
+    "none": 27880,
+    "not_a_data_gap": 231796,
+    "unclassified": 19461
+  },
+  "method_counts": {
+    "all/3/2/10/all": 2,
+    "all/3/2/10/unchanged": 2,
+    "all/3/2/20/all": 0,
+    "all/3/2/20/unchanged": 0,
+    "all/3/2/5/all": 45,
+    "all/3/2/5/unchanged": 19,
+    "all/3/3/10/all": 6,
+    "all/3/3/10/unchanged": 5,
+    "all/3/3/20/all": 0,
+    "all/3/3/20/unchanged": 0,
+    "all/3/3/5/all": 74,
+    "all/3/3/5/unchanged": 26,
+    "all/3/4/10/all": 12,
+    "all/3/4/10/unchanged": 11,
+    "all/3/4/20/all": 0,
+    "all/3/4/20/unchanged": 0,
+    "all/3/4/5/all": 115,
+    "all/3/4/5/unchanged": 51,
+    "all/5/2/10/all": 0,
+    "all/5/2/10/unchanged": 0,
+    "all/5/2/20/all": 0,
+    "all/5/2/20/unchanged": 0,
+    "all/5/2/5/all": 38,
+    "all/5/2/5/unchanged": 13,
+    "all/5/3/10/all": 2,
+    "all/5/3/10/unchanged": 2,
+    "all/5/3/20/all": 0,
+    "all/5/3/20/unchanged": 0,
+    "all/5/3/5/all": 57,
+    "all/5/3/5/unchanged": 21,
+    "all/5/4/10/all": 4,
+    "all/5/4/10/unchanged": 4,
+    "all/5/4/20/all": 0,
+    "all/5/4/20/unchanged": 0,
+    "all/5/4/5/all": 96,
+    "all/5/4/5/unchanged": 43,
+    "all/8/2/10/all": 0,
+    "all/8/2/10/unchanged": 0,
+    "all/8/2/20/all": 0,
+    "all/8/2/20/unchanged": 0,
+    "all/8/2/5/all": 6,
+    "all/8/2/5/unchanged": 6,
+    "all/8/3/10/all": 0,
+    "all/8/3/10/unchanged": 0,
+    "all/8/3/20/all": 0,
+    "all/8/3/20/unchanged": 0,
+    "all/8/3/5/all": 15,
+    "all/8/3/5/unchanged": 14,
+    "all/8/4/10/all": 0,
+    "all/8/4/10/unchanged": 0,
+    "all/8/4/20/all": 0,
+    "all/8/4/20/unchanged": 0,
+    "all/8/4/5/all": 66,
+    "all/8/4/5/unchanged": 29,
+    "citation_only/3/2/10/all": 0,
+    "citation_only/3/2/10/unchanged": 0,
+    "citation_only/3/2/20/all": 0,
+    "citation_only/3/2/20/unchanged": 0,
+    "citation_only/3/2/5/all": 11,
+    "citation_only/3/2/5/unchanged": 9,
+    "citation_only/3/3/10/all": 0,
+    "citation_only/3/3/10/unchanged": 0,
+    "citation_only/3/3/20/all": 0,
+    "citation_only/3/3/20/unchanged": 0,
+    "citation_only/3/3/5/all": 16,
+    "citation_only/3/3/5/unchanged": 14,
+    "citation_only/3/4/10/all": 1,
+    "citation_only/3/4/10/unchanged": 1,
+    "citation_only/3/4/20/all": 0,
+    "citation_only/3/4/20/unchanged": 0,
+    "citation_only/3/4/5/all": 22,
+    "citation_only/3/4/5/unchanged": 18,
+    "citation_only/5/2/10/all": 0,
+    "citation_only/5/2/10/unchanged": 0,
+    "citation_only/5/2/20/all": 0,
+    "citation_only/5/2/20/unchanged": 0,
+    "citation_only/5/2/5/all": 5,
+    "citation_only/5/2/5/unchanged": 3,
+    "citation_only/5/3/10/all": 0,
+    "citation_only/5/3/10/unchanged": 0,
+    "citation_only/5/3/20/all": 0,
+    "citation_only/5/3/20/unchanged": 0,
+    "citation_only/5/3/5/all": 12,
+    "citation_only/5/3/5/unchanged": 10,
+    "citation_only/5/4/10/all": 0,
+    "citation_only/5/4/10/unchanged": 0,
+    "citation_only/5/4/20/all": 0,
+    "citation_only/5/4/20/unchanged": 0,
+    "citation_only/5/4/5/all": 20,
+    "citation_only/5/4/5/unchanged": 16,
+    "citation_only/8/2/10/all": 0,
+    "citation_only/8/2/10/unchanged": 0,
+    "citation_only/8/2/20/all": 0,
+    "citation_only/8/2/20/unchanged": 0,
+    "citation_only/8/2/5/all": 0,
+    "citation_only/8/2/5/unchanged": 0,
+    "citation_only/8/3/10/all": 0,
+    "citation_only/8/3/10/unchanged": 0,
+    "citation_only/8/3/20/all": 0,
+    "citation_only/8/3/20/unchanged": 0,
+    "citation_only/8/3/5/all": 0,
+    "citation_only/8/3/5/unchanged": 0,
+    "citation_only/8/4/10/all": 0,
+    "citation_only/8/4/10/unchanged": 0,
+    "citation_only/8/4/20/all": 0,
+    "citation_only/8/4/20/unchanged": 0,
+    "citation_only/8/4/5/all": 7,
+    "citation_only/8/4/5/unchanged": 4
+  },
+  "publication_routes": {
+    "citation": 1370,
+    "recorded_upper_bound": 2127
+  },
+  "reason_counts": {
+    "ambiguous_series": 213,
+    "annual_applicability_assumed": 1090,
+    "composite_reference": 2050,
+    "eligible": 15564,
+    "incompatible_scope": 340,
+    "insufficient_joint_years": 19226,
+    "method_changed": 3433,
+    "missing_metadata": 14,
+    "no_advice_issued": 8,
+    "no_enacted_limit": 2552,
+    "pending_digitisation": 296,
+    "publication_upper_bound": 5743,
+    "publication_window_exceeded": 212083,
+    "revision_lag_short": 16807,
+    "superseded": 14,
+    "vintage_unknown": 104928
+  },
+  "unregistered_cpue": {
+    "gillnetCPUE": 1,
+    "longlineCPUE": 1,
+    "towCPUE": 1
+  }
+}

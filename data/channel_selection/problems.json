@@ -1,7 +1,37 @@
 [
   {
-    "field": "timeseries.1",
-    "row": 135,
-    "stock": ""
+    "field": "superseded_advice",
+    "row": 2026,
+    "stock": "CAPEIIa-V-XIV"
+  },
+  {
+    "field": "superseded_advice",
+    "row": 2026,
+    "stock": "HADIS"
+  },
+  {
+    "field": "superseded_advice",
+    "row": 2026,
+    "stock": "HERRIsum"
+  },
+  {
+    "field": "superseded_advice",
+    "row": 2021,
+    "stock": "PANDALIIIaW-IVaE"
+  },
+  {
+    "field": "superseded_advice",
+    "row": 2022,
+    "stock": "PANDALIIIaW-IVaE"
+  },
+  {
+    "field": "superseded_advice",
+    "row": 2026,
+    "stock": "PANDALIIIaW-IVaE"
+  },
+  {
+    "field": "annual_applicability_unknown",
+    "row": 0,
+    "stock": "SOLEVIIe"
   }
 ]

@@ -1,0 +1,225 @@
+{
+  "alaska_bsai": {
+    "md5": "6de3e977bde43e1886a9f89e57d3392a",
+    "retrieved": "2026-12-12T20:10:19.908705+00:00",
+    "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
+  },
+  "alaska_goa": {
+    "md5": "f2c5cce63bfa702269e995b06e23e2a3",
+    "retrieved": "2026-12-12T20:10:19.592838+00:00",
+    "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
+  },
+  "end": "2026-12-12T20:10:30.721227+00:00",
+  "ices": {
+    "retrieved": "2026-12-12T20:10:19.140972+00:00",
+    "years": [
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1990
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1991
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1992
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1993
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1994
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1995
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1996
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1997
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1998
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 1999
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2000
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2001
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2002
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2003
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2004
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2005
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2006
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2007
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2008
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2009
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2010
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2011
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2012
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2013
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2014
+      },
+      {
+        "count": 2,
+        "status": "succeeded",
+        "year": 2015
+      },
+      {
+        "count": 1,
+        "status": "succeeded",
+        "year": 2016
+      },
+      {
+        "count": 137,
+        "status": "succeeded",
+        "year": 2017
+      },
+      {
+        "count": 168,
+        "status": "succeeded",
+        "year": 2018
+      },
+      {
+        "count": 191,
+        "status": "succeeded",
+        "year": 2019
+      },
+      {
+        "count": 177,
+        "status": "succeeded",
+        "year": 2020
+      },
+      {
+        "count": 186,
+        "status": "succeeded",
+        "year": 2021
+      },
+      {
+        "count": 200,
+        "status": "succeeded",
+        "year": 2022
+      },
+      {
+        "count": 189,
+        "status": "succeeded",
+        "year": 2023
+      },
+      {
+        "count": 207,
+        "status": "succeeded",
+        "year": 2024
+      },
+      {
+        "count": 171,
+        "status": "succeeded",
+        "year": 2025
+      },
+      {
+        "count": 187,
+        "status": "succeeded",
+        "year": 2026
+      },
+      {
+        "count": 0,
+        "status": "succeeded",
+        "year": 2027
+      }
+    ]
+  },
+  "output_hashes": {
+    "eligibility.csv": "7ceee4f95c434655ef445b4c7462347d66e4093c1a40fb5c2946f916060b5cd8",
+    "messenger_series.csv": "7055da43ea238535825ceb6ff8622a3d018532e5d077c57d8103de68f4730c1d",
+    "pair_manifest.csv": "c39509d154325d7cf783172f0f9cab8904fb053cffaf93005568c2a57da93eab",
+    "problems.json": "ad0b4fa114e123c3cc35afee75f8cc1810e8da4b0a53a3fdf26e386351eb99f0",
+    "summary.json": "4719adb0cf15310719d7eb4c1b7d79413e7357032dd0e3b1ecd0174829b24b15",
+    "vintages.csv": "0260987c6cbebf7b2d90b3ef7068c47fdbff745f7b26c38b9a128aa6162f8e6d"
+  },
+  "packages": {
+    "openpyxl": "3.1.5"
+  },
+  "python": "3.11.18",
+  "ram": {
+    "retrieved": "2026-12-12T20:09:20.033446+00:00",
+    "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
+  },
+  "start": "2026-12-12T20:09:03.344580+00:00"
+}
