@@ -30,6 +30,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          if [ ! -d data/channel_selection ]; then echo 'No outputs to commit'; exit 0; fi
           python - <<'PY'
           import subprocess
           paths = subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0')

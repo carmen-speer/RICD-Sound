@@ -15,7 +15,6 @@ from datetime import datetime, date, timezone
 from pathlib import Path
 from itertools import product
 import openpyxl
-import requests
 from sound_field_check import API_URL, ARCHIVE_NAME, FALLBACK_URL, get_json, download, calculate_md5
 from sound_field_check_2 import series_family, integer_series_year
 from sound_field_check_3 import ALASKA_FILES, ALASKA_COLUMNS, ICES_URL, ICES_YEARS, ICES_LABEL_FIELDS, applicable_year, integer_year
@@ -416,7 +415,7 @@ def main():
             stage=tmp/'outputs'; stage.mkdir()
             for name,fields,records in [('vintages',V_FIELDS,vs.values()),('eligibility',E_FIELDS,er),('pair_manifest',P_FIELDS,pr),('messenger_series',M_FIELDS,mr)]: write_csv(stage/(name+'.csv'),fields,records)
             dump(stage/'summary.json',summary); dump(stage/'problems.json',sorted(PROBLEMS,key=lambda r:(str(r['stock']),r['field'],r['row'])))
-            info.update(start=start,end=now(),python=platform.python_version(),packages={'openpyxl':openpyxl.__version__,'requests':requests.__version__},output_hashes={p.name:sha(p) for p in sorted(stage.iterdir())})
+            info.update(start=start,end=now(),python=platform.python_version(),packages={'openpyxl':openpyxl.__version__},output_hashes={p.name:sha(p) for p in sorted(stage.iterdir())})
             dump(stage/'run_info.json',info)
             for p in sorted(stage.iterdir(),key=lambda p:(p.name=='run_info.json',p.name)): shutil.copyfile(p,OUT/p.name)
         return 0
