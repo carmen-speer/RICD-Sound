@@ -1,17 +1,17 @@
 {
   "alaska_bsai": {
     "md5": "6de3e977bde43e1886a9f89e57d3392a",
-    "retrieved": "2026-12-12T20:10:19.908705+00:00",
+    "retrieved": "2026-12-12T21:37:31.564320+00:00",
     "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
   },
   "alaska_goa": {
     "md5": "f2c5cce63bfa702269e995b06e23e2a3",
-    "retrieved": "2026-12-12T20:10:19.592838+00:00",
+    "retrieved": "2026-12-12T21:37:31.430037+00:00",
     "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
   },
-  "end": "2026-12-12T20:10:30.721227+00:00",
+  "end": "2026-12-12T21:37:45.360273+00:00",
   "ices": {
-    "retrieved": "2026-12-12T20:10:19.140972+00:00",
+    "retrieved": "2026-12-12T21:37:31.110246+00:00",
     "years": [
       {
         "count": 0,
@@ -218,8 +218,8 @@
   },
   "python": "3.11.18",
   "ram": {
-    "retrieved": "2026-12-12T20:09:20.033446+00:00",
+    "retrieved": "2026-12-12T21:36:15.671860+00:00",
     "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
   },
-  "start": "2026-12-12T20:09:03.344580+00:00"
+  "start": "2026-12-12T21:34:03.267257+00:00"
 }
