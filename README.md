@@ -39,6 +39,8 @@ RICD reads every system through three layers of information. Sound reads two qua
 
 Messenger alignment is itself a signal. Where a system is divergent, its messengers act as a firewall between the layers; where it is aligned, as a membrane. Reading how the messengers split, and with whom, shows where a system's entropy went.
 
+The two triangles combine by one rule from the RICD Spine (protocol draft 7, §9). For each stock and year, the official–operational divergence is the larger of the two triangles' readings; each meta divergence is the larger across the triangles that have meta readings; and the total divergence is the sum of the three. Each triangle's own readings are reported as well, so a result always shows which triangle carried it.
+
 The gap between what an assessment said at the time and what later assessments showed is the divergence Sound is built to measure. A stock assessment is itself an estimate, read through an opaque surface; that is what the name means.
 
 ## Planned tests
