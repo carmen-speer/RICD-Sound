@@ -8,7 +8,7 @@ Sound is a tracker of collapse risk in fish stocks, built on the theory Recursiv
 
 Sound puts the same mathematics to work on fish stocks and the fisheries coupled to them, using the [RAM Legacy Stock Assessment Database](https://www.ramlegacy.org/), a compilation of stock assessments for exploited marine populations worldwide.
 
-**Status:** under construction. The initial RAM Legacy field check is complete. It establishes the available tables, fields and assessment versions for subsequent implementation. One candidate channel has thin coverage, and supplementary data sources are being investigated. No empirical tracker performance results are reported yet. Every test below will be registered, with its protocol committed, before any outcome is looked up.
+**Status:** in construction. The RAM Legacy field check is complete and has mapped the tables, fields and assessment versions every later script is written against. The stock crosswalk, which matches each assessed stock to its management unit across sources, is reviewed and frozen ([`reports/stock_crosswalk_frozen.csv`](reports/stock_crosswalk_frozen.csv)), with every decision recorded in its review ledger. The channel-selection protocol ([`protocols/`](protocols/)) is in its seventh draft and specifies a full three-layer design. Every test will be registered, with its protocol committed, before any outcome is looked up.
 
 ## RICD in brief
 
@@ -18,28 +18,29 @@ RICD is a system for measuring and studying system behaviors for any system whic
 
 Which mechanisms have been tested, along with findings, and which have been formalized but remain untested, are clearly marked as RICD's various hypotheses undergo testing.
 
-The current frozen release, **RICD 18.3**, is available in this repository's [docs folder](docs/) in Word and LaTeX formats, and in [RICD-Tell's docs folder](https://github.com/carmen-speer/RICD-Tell/tree/main/docs). The general collapse-causal tracker (C-CT) uses the Spine alone; Catalog mechanisms are separate, narrowly selected instruments, not additional default tracker parameters. RICD is tested one domain at a time; Sound tests whether the same mathematics reads a system that has no human self-report at all.
+RICD has its own repository, [Recursive Information-Container Dynamics (RICD)](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics), which holds the current release, **RICD 18.3**, in Word and LaTeX, with the guides to building a tracker in a new domain. The general collapse-causal tracker (C-CT) uses the Spine alone; Catalog mechanisms are separate instruments, each selected narrowly for its question. RICD is tested one domain at a time, and Sound carries it from a heavily anchored human sector to natural populations and the fisheries coupled to them.
 
 ## How Sound reads a fish stock
 
-RICD reads every system through three layers of information. In a fishery, each has a natural candidate reading. Which reading carries each layer will be chosen under pre-registered tests, as it was for Tell, not assumed.
+RICD reads every system through three layers of information. Sound reads two quantities through all three, each a full triangle, with the readings for each layer chosen under pre-registered tests, as they were for Tell.
 
-- **Official layer:** what the assessment and management record stated about the stock at the time: its assessed status and the catch limits set on that basis.
-- **Operational layer:** what the stock was actually doing, read from the best later estimate once later assessments revised the earlier ones.
-- **Meta layer:** how those with inside knowledge act on it. The leading candidate is hyperstability: catch rates that hold steady while the stock declines, because fleets concentrate on the fish that remain. In the collapse of northern cod, high commercial catch rates were read as a healthy stock while the stock was falling.
+- **Abundance.** Official: the stock's assessed status at the time. Operational: the best later estimate of the same stock and year, once later assessments revised the earlier ones. Meta: two independently collected messengers, the fishery-independent survey index (field observation by survey scientists) and commercial catch per unit effort (the fleet's revealed reading of the stock). A split between the two is where hyperstability shows: catch rates that hold steady while the stock declines, because fleets concentrate on the fish that remain. In the collapse of northern cod, high commercial catch rates were read as a healthy stock while the stock was falling.
+- **Removals.** Official: the catch limit set. Operational: the catch actually taken. Meta: three messengers, each registered by allegiance before any outcome is seen: the scientific advice body, whose advice states the stock's limits; the industry advisory bodies, whose recommendations speak for the operation; and the management council itself, a swing vote metamessenger that sides with one or the other from decision to decision.
+
+Messenger alignment is itself a signal. Where a system is divergent, its messengers act as a firewall between the layers; where it is aligned, as a membrane. Reading how the messengers split, and with whom, shows where a system's entropy went.
 
 The gap between what an assessment said at the time and what later assessments showed is the divergence Sound is built to measure. A stock assessment is itself an estimate, read through an opaque surface; that is what the name means.
 
 ## Planned tests
 
-1. **Field check (initial check complete):** which tables, time-series types and assessment versions exist, so that every later script is written against the real data. Supplementary source investigation is underway.
-2. **Channel selection:** the official, operational and meta readings chosen under pre-registered tests before any blind sample is drawn.
+1. **Field check (complete):** which tables, time-series types and assessment versions exist, so that every later script is written against the real data. The stock crosswalk built on it is frozen.
+2. **Channel selection (protocol in draft):** the official, operational and meta readings for both quantities, each messenger tested alone and in the meta aggregate, chosen under pre-registered tests before any blind sample is drawn.
 3. **The assessment gap:** whether the size and growth of the gap between assessed and later-revised stock size predicts collapse better than stock level alone.
 4. **Drift against shock:** whether slow decline ends in collapse more often than sudden shock, because a slow decline is normalized both inside the fishery and by those who could intervene, while remaining easier to reverse before the point of no return. Northern cod is the case study. Fisheries science already has a name for the normalization: the shifting baseline (Pauly 1995).
 5. **Anchoring:** how outside support and intervention (rebuilding plans, closures, catch limits) move a stock's point of no return, compared with the heavy anchoring Tell measured in higher education.
 6. **One theory, two domains:** a compare-and-contrast with Tell, testing whether one set of mathematics reads both a heavily anchored human sector and a non-human system.
 
-A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads. The tracker is therefore tested against outcomes it does not itself measure. The exact definition and its sources are registered with the first test, before any outcome is looked up.
+A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads, so the tracker is judged by an outcome recorded independently of its own inputs. The exact definition and its sources are registered with the first test, before any outcome is looked up.
 
 ## Data
 
@@ -47,5 +48,6 @@ RAM Legacy Stock Assessment Database. 2024. Version 4.66-assessment-only. Releas
 
 ## Related projects
 
-- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): Tell, the higher-education tracker, and the RICD manuscript.
+- [Recursive Information-Container Dynamics (RICD)](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics): the theory, its manuscript and the guides to using it.
+- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): Tell, the higher-education tracker.
 - A tracker for nonprofit organizations (not yet built).
