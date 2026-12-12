@@ -1,0 +1,33 @@
+# RICD-Sound
+
+> Sound is the second tracker built from Recursive Information-Container Dynamics (RICD), a theory of how any system holds together and how it falls apart, tested one domain at a time. Sound is a collapse-causal tracker (C-CT) for fish stocks, built on the RAM Legacy Stock Assessment Database.
+
+## How Sound relates to RICD
+
+RICD is a theory. It explains how any system holds together and how it falls apart.
+
+A collapse-causal tracker (C-CT) is a measuring tool built from that theory. It measures the forces that make a system collapse. It compares three readings: what a system says about itself, what it actually does, and what its messengers report. When those readings drift apart, the system is closing. A closed system has stopped correcting itself from feedback. It then runs up resource debt and slides toward its point of no return.
+
+Sound is a C-CT for fish stocks. Tell is a C-CT for colleges. They are the same tool used in two different domains, with a third, Trust, to follow. If the tool works in all three, the theory works across domains.
+
+In a fishery, a seasonal or area closure is an anchor: it holds the stock upright for a time. A closure or moratorium of the whole fishery is the collapse.
+
+## Status
+
+Sound is in construction. Done: the RAM Legacy field check, and the stock crosswalk, reviewed and frozen (reports/stock_crosswalk_frozen.csv, with every decision in reports/sound_crosswalk_review_ledger.csv). In progress: the channel-selection protocol, now at draft 7 (protocols/sound_channel_selection_protocol_draft_7.md). Every test is registered, with its protocol committed, before any outcome is looked up. Sound's first scored results come once those tests run, so for now the design is judged by its committed protocols.
+
+## Read first
+- RICD 18.3 Spine (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/manuscript/RICD%2018.3%20Spine.docx, also .tex), in the RICD repository (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics): the theory's definitions and propositions.
+- README.md: what Sound measures and how.
+- protocols/sound_channel_selection_protocol_draft_7.md: the current three-layer design, sections 11 and 12.
+- AGENTS.md: rules for any AI summarizing or reviewing this repository.
+
+## What Sound measures, in one line each
+- Abundance, official layer: the stock's assessed status at the time. Operational layer: the best later estimate of the same stock and year. Meta layer: the survey index and the commercial catch rate.
+- Removals, official layer: the catch limit set. Operational layer: the catch actually taken. Meta layer: scientific advice, industry advisory bodies, and the management council as swing vote.
+- The measurement: the gap between what the system said at the time and what it did, and how the messengers split.
+- The outcome: a closure or moratorium of the whole fishery. A temporary or partial closure is an anchor.
+
+## Related
+- RICD, the theory: https://github.com/carmen-speer/Recursive-Information-Container-Dynamics
+- RICD-Tell, the first C-CT, for U.S. higher education: https://github.com/carmen-speer/RICD-Tell
