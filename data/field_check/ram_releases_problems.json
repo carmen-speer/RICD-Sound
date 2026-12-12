@@ -1,0 +1,12 @@
+[
+  {
+    "code": "missing_or_ambiguous_field",
+    "field": "assessid",
+    "record_id": "14043031",
+    "row": 1,
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+  },
+  {
+    "code": "baseline_unavailable"
+  }
+]

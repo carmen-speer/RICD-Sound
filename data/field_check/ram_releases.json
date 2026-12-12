@@ -1,0 +1,109 @@
+{
+  "assessment_availability": {},
+  "availability_scope": "parsed releases only; unparsed or failed releases may contain earlier vintages",
+  "complete": false,
+  "conceptrecid": "14043030",
+  "releases": [
+    {
+      "doi": "10.5281/zenodo.14043031",
+      "files": [
+        {
+          "checksum": "md5:ed6d7cd3f7da1fdcbc60015c3d65014b",
+          "checksum_ok": true,
+          "formats": [
+            {
+              "assessment_data": false,
+              "format": "xlsx",
+              "headers": {
+                "Categories": [
+                  "Category",
+                  "Description"
+                ],
+                "Changelog": [
+                  "No.",
+                  "Version",
+                  "Category",
+                  "Data ID",
+                  "Change"
+                ]
+              },
+              "path": "RAMLDB v4.66/DB Documents/Changelog (2024-10-31).xlsx"
+            },
+            {
+              "assessment_data": false,
+              "format": "xlsx",
+              "headers": {
+                "Sheet1": [
+                  "QAQC Routine",
+                  "Description"
+                ]
+              },
+              "path": "RAMLDB v4.66/DB Documents/Database QAQC Routines (2024-6-25).xlsx"
+            },
+            {
+              "assessment_data": true,
+              "format": "xlsx",
+              "headers": {
+                "area": [
+                  "Field",
+                  "Description"
+                ],
+                "assessment": [
+                  "Field",
+                  "Description"
+                ]
+              },
+              "path": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx"
+            }
+          ],
+          "key": "RAMLDB v4.66.zip",
+          "members": [
+            {
+              "path": "RAMLDB v4.66/",
+              "size": 0
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/",
+              "size": 0
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Assessment entry guide (2019-12-10).docx",
+              "size": 32922
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Changelog (2024-10-31).xlsx",
+              "size": 72092
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Database QAQC Routines (2024-6-25).xlsx",
+              "size": 11959
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Database Quick Guide (2024-11-2).docx",
+              "size": 20345
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Database Structure (2024-11-2).docx",
+              "size": 21735
+            },
+            {
+              "path": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx",
+              "size": 32516
+            }
+          ],
+          "retrieved": "2026-12-12T22:34:58.221229+00:00",
+          "size": 111883889
+        }
+      ],
+      "publication_date": "2024-11-06",
+      "record_id": "14043031",
+      "release_label": "v4.66",
+      "retrieval_end": "2026-12-12T22:34:58.439350+00:00",
+      "retrieval_start": "2026-12-12T22:33:18.880521+00:00",
+      "status": "incomplete",
+      "title": "RAM Legacy Stock Assessment Database v4.66"
+    }
+  ],
+  "retrieval_end": "2026-12-12T22:34:58.439472+00:00",
+  "retrieval_start": "2026-12-12T22:33:17.988037+00:00"
+}
