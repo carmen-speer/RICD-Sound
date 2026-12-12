@@ -39,7 +39,7 @@ The gap between what an assessment said at the time and what later assessments s
 5. **Anchoring:** how outside support and intervention (rebuilding plans, closures, catch limits) move a stock's point of no return, compared with the heavy anchoring Tell measured in higher education.
 6. **One theory, two domains:** a compare-and-contrast with Tell, testing whether one set of mathematics reads both a heavily anchored human sector and a non-human system.
 
-Collapse will not be defined from stock size alone, since stock size is itself one of the layers being read; the outcome definition will be registered with the first test.
+A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads. The tracker is therefore tested against outcomes it does not itself measure. The exact definition and its sources are registered with the first test, before any outcome is looked up.
 
 ## Data
 
