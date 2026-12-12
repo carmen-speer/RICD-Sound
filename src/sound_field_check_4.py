@@ -76,6 +76,20 @@ def discover():
         url=page.get('links',{}).get('next')
     if expected is not None and len(records)!=expected: stop('pagination_incomplete',expected=expected,found=len(records))
     if str(anchor['id']) not in records: stop('anchor_missing_from_versions')
+    # Earlier RAM Legacy releases are published as separate Zenodo records, not as versions of
+    # this concept: find them by title search (record metadata only) and include all their versions.
+    url='https://zenodo.org/api/records?q=title:%22RAM%20Legacy%20Stock%20Assessment%20Database%22&all_versions=true&size=100&sort=newest'
+    seen_search=set()
+    while url:
+        if url in seen_search: stop('search_pagination_cycle')
+        seen_search.add(url); page=request(url,'search')
+        batch=page.get('hits',{}).get('hits')
+        if not isinstance(batch,list): stop('search_schema')
+        for r in batch:
+            title=str(r.get('metadata',{}).get('title',''))
+            if 'ram legacy' in title.casefold(): records.setdefault(str(r['id']),r)
+            else: problem('search_hit_skipped',record_id=r.get('id'))
+        url=page.get('links',{}).get('next')
     return concept,records
 
 def checksum(path, declared):
@@ -95,6 +109,12 @@ def table_kind(name):
     return None
 
 def sheet_kind(name): return table_kind(name+'.csv')
+
+def has_fields(kind,header):
+    # Documentation workbooks reuse table names as sheet names; a data table carries the fields.
+    need={'assessment':ASSESS,'stock':STOCK,'timeseries':(*TS,'tsvalue')}[kind]
+    names={x.casefold() for x in header if isinstance(x,str)}
+    return all(f.casefold() in names for f in need)
 
 def scalar(x):
     # Normalise to text so the same table read from xlsx and from csv compares equal.
@@ -161,7 +181,8 @@ def workbook(path,context,data,inventory):
             ws=wb[name]; ws.reset_dimensions(); it=ws.iter_rows(values_only=True); header=next(it,())
             entry['headers'][name]=[scalar(x) for x in header]
             kind=sheet_kind(name)
-            if candidate and kind: data.consume(kind,it,header,context+'::'+name)
+            if candidate and kind and has_fields(kind,header): data.consume(kind,it,header,context+'::'+name)
+            elif candidate and kind: problem('table_name_without_fields',table=context+'::'+name)
     finally: wb.close()
 
 def member(path,name,data,inventory):
@@ -171,7 +192,8 @@ def member(path,name,data,inventory):
         with path.open(encoding='utf-8-sig',newline='') as f:
             it=csv.reader(f); header=next(it,[]); inventory.append(dict(path=name,format='csv',headers=header))
             kind=table_kind(name)
-            if kind: data.consume(kind,it,header,name)
+            if kind and has_fields(kind,header): data.consume(kind,it,header,name)
+            elif kind: problem('table_name_without_fields',table=name)
     elif suffix in ('.mdb','.accdb','.rdata','.rda','.sql'):
         inventory.append(dict(path=name,format=suffix[1:],parsed=False)); problem('format_unparsed',path=name)
 
