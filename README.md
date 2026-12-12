@@ -37,10 +37,10 @@ The gap between what an assessment said at the time and what later assessments s
 2. **Channel selection (protocol in draft):** the official, operational and meta readings for both quantities, each messenger tested alone and in the meta aggregate, chosen under pre-registered tests before any blind sample is drawn.
 3. **The assessment gap:** whether the size and growth of the gap between assessed and later-revised stock size predicts collapse better than stock level alone.
 4. **Drift against shock:** whether slow decline ends in collapse more often than sudden shock, because a slow decline is normalized both inside the fishery and by those who could intervene, while remaining easier to reverse before the point of no return. Northern cod is the case study. Fisheries science already has a name for the normalization: the shifting baseline (Pauly 1995).
-5. **Anchoring:** how outside support and intervention (rebuilding plans, closures, catch limits) move a stock's point of no return, compared with the heavy anchoring Tell measured in higher education.
+5. **Anchoring:** how outside support and intervention (rebuilding plans, catch limits, and temporary or partial closures, such as seasonal and area closures) move a stock's point of no return, compared with the heavy anchoring Tell measured in higher education.
 6. **One theory, two domains:** a compare-and-contrast with Tell, testing whether one set of mathematics reads both a heavily anchored human sector and a non-human system.
 
-A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads, so the tracker is judged by an outcome recorded independently of its own inputs. The exact definition and its sources are registered with the first test, before any outcome is looked up.
+A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads, so the tracker is judged by an outcome recorded independently of its own inputs. Closures play two distinct roles. A temporary or partial closure, such as a seasonal or area closure, is an anchor: a limit on extraction that holds the stock while it can still rebuild. A closure or moratorium of the whole fishery is the collapse outcome. The exact definition and its sources are registered with the first test, before any outcome is looked up.
 
 ## Data
 
