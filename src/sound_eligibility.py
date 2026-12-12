@@ -65,8 +65,9 @@ def rows(wb,sheet,fields,presence=()):
         if len(matches)!=1: stop('',sheet+'.'+field,1)
         positions[field]=matches[0]
     for n,row in enumerate(it,2):
-        if any(i>=len(row) for i in positions.values()): stop('',sheet,n)
-        yield n,{**{f:row[positions[f]] for f in fields},**{f:present(row[positions[f]]) for f in presence}}
+        # Read-only workbooks drop trailing empty cells, so a short row means those cells are empty.
+        cell=lambda i: row[i] if i<len(row) else None
+        yield n,{**{f:cell(positions[f]) for f in fields},**{f:present(cell(positions[f])) for f in presence}}
 
 def recorded_year(x):
     if isinstance(x,(date,datetime)): return x.year
