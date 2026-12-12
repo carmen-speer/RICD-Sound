@@ -78,11 +78,14 @@ def discover():
     if str(anchor['id']) not in records: stop('anchor_missing_from_versions')
     # Earlier RAM Legacy releases are published as separate Zenodo records, not as versions of
     # this concept: find them by title search (record metadata only) and include all their versions.
-    url='https://zenodo.org/api/records?q=title:%22RAM%20Legacy%20Stock%20Assessment%20Database%22&all_versions=true&size=100&sort=newest'
+    url='https://zenodo.org/api/records?q=title:%22RAM%20Legacy%20Stock%20Assessment%20Database%22&all_versions=true&size=25&sort=newest'  # anonymous Zenodo requests allow at most 25 per page
     seen_search=set()
     while url:
         if url in seen_search: stop('search_pagination_cycle')
-        seen_search.add(url); page=request(url,'search')
+        seen_search.add(url)
+        try: page=request(url,'search')
+        except Stop:
+            problem('search_failed_continuing_with_versions_only'); break
         batch=page.get('hits',{}).get('hits')
         if not isinstance(batch,list): stop('search_schema')
         for r in batch:
