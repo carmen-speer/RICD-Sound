@@ -49,5 +49,8 @@ RAM Legacy Stock Assessment Database. 2024. Version 4.66-assessment-only. Releas
 ## Related projects
 
 - [Recursive Information-Container Dynamics (RICD)](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics): the theory, its manuscript and the guides to using it.
-- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): Tell, the higher-education tracker.
-- A tracker for nonprofit organizations (not yet built).
+- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): Tell, the higher-education tracker and the first of the three C-CT domain tests.
+- RICD-Trust: nonprofit organizations, the third domain test; not yet built.
+- RICD-World3: the World3 model read as RICD containers, with additions drawn from the trackers' findings; not yet built.
+
+Sound is the second of three tests of RICD's general tracker in unlike domains; the agent tracker follows once all three pass. The full plan is in the [RICD repository's future projects](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/future_projects/README.md).
