@@ -1,0 +1,82 @@
+stockid,batch,stocklong,scientificname,ices_candidates,alaska_candidates,review_status
+ALPLAICBSAI,1,Alaska plaice Bering Sea and Aleutian Islands,Pleuronectes quadrituberculatus,,bsai:Alaska plaice:BSAI,reviewed_verified_equivalent
+ALSKABSAI,1,Alaska skate Bering Sea and Aleutian Islands,Bathyraja parmifera,,bsai:Skates:BSAI,reviewed_verified_non_equivalent
+ANCHOBAYB,1,Anchovy Bay of Biscay,Engraulis encrasicolus,ane.27.8,,reviewed_unresolved
+ANGLVIIIc-IXa,1,Black bellied angler ICES 8c-9a,Lophius budegassa,ank.27.8c9a,,reviewed_verified_non_equivalent
+ARFLOUNDBSAI,1,Arrowtooth flounder Bering Sea and Aleutian Islands,Atheresthes stomias,,bsai:Arrowtooth flounder:BSAI,reviewed_verified_equivalent
+ARFLOUNDGA,2,Arrowtooth flounder Gulf of Alaska,Atheresthes stomias,,goa:Arrowtooth flounder:C; goa:Arrowtooth flounder:GOA; goa:Arrowtooth flounder:SEO; goa:Arrowtooth flounder:W; goa:Arrowtooth flounder:WYK,reviewed_verified_equivalent
+ATKABSAI,2,Atka mackerel Bering Sea and Aleutian Islands,Pleurogrammus monopterygius,,bsai:Atka mackerel:BS/EAI; bsai:Atka mackerel:BSAI; bsai:Atka mackerel:CAI; bsai:Atka mackerel:WAI,reviewed_verified_equivalent
+BWHITNEA,2,Blue whiting Northeast Atlantic,Micromesistius poutassou,whb.27.1-91214,,reviewed_verified_equivalent
+CAPEIIa-V-XIV,2,Capelin ICES 2a-5-14,Mallotus villosus,cap.27.2a514,,reviewed_unresolved
+CODBA2224,2,Atlantic cod Western Baltic,Gadus morhua,cod.27.22-24,,reviewed_verified_non_equivalent
+CODBA2532,3,Atlantic cod Eastern Baltic,Gadus morhua,cod.27.24-32,,reviewed_verified_non_equivalent
+CODICE,3,Atlantic cod Iceland Grounds,Gadus morhua,cod.27.5a,,reviewed_verified_equivalent
+CODIIIaW-IV-VIId,3,Atlantic cod ICES 3a(west)-4-7d,Gadus morhua,cod.27.47d20; cod.27.46a7d20,,reviewed_verified_non_equivalent
+CODNEAR,3,Atlantic cod North-East Arctic,Gadus morhua,cod.27.1-2,,reviewed_verified_equivalent
+CUSKVa-XIV,3,Tusk ICES 5a-14,Brosme brosme,usk.27.5a14,,reviewed_verified_non_equivalent
+DSOLEGA,4,Dover sole Gulf of Alaska,Microstomus pacificus,,goa:Deep-water Flatfish:C; goa:Deep-water Flatfish:GOA; goa:Deep-water Flatfish:SEO; goa:Deep-water Flatfish:W; goa:Deep-water Flatfish:WYK,reviewed_verified_non_equivalent
+DUSROCKGA,4,Dusky rockfish Gulf of Alaska,Sebastes variabilis,,goa:Dusky rockfish:C; goa:Dusky rockfish:GOA; goa:Dusky rockfish:SEO; goa:Dusky rockfish:W; goa:Dusky rockfish:WYK,reviewed_verified_equivalent
+EBASSIVbc-VII,4,European seabass ICES 4bc-7,Dicentrarchus labrax,bss.27.4bc7ad-h; bss.27.6a7bj,,reviewed_verified_non_equivalent
+EBASSVIIIab,4,European seabass ICES 8ab,Dicentrarchus labrax,bss.27.8ab,,reviewed_verified_equivalent
+FLSOLEBSAI,4,Flathead sole Bering Sea and Aleutian Islands,Hippoglossoides elassodon,,bsai:Flathead sole:BSAI,reviewed_verified_non_equivalent
+FLSOLEGA,5,Flathead sole Gulf of Alaska,Hippoglossoides elassodon,,goa:Flathead sole:C; goa:Flathead sole:GOA; goa:Flathead sole:SEO; goa:Flathead sole:W; goa:Flathead sole:WYK,reviewed_verified_equivalent
+FMEG8c9a,5,Fourspotted megrim ICES 8c-9a,Lepidorhombus boscii,ldb.27.8c9a,,reviewed_verified_non_equivalent
+GHALBSAI,5,Greenland halibut Bering Sea and Aleutian Islands,Reinhardtius hippoglossoides,,bsai:Greenland turbot:AI; bsai:Greenland turbot:BS; bsai:Greenland turbot:BSAI,reviewed_verified_equivalent
+GHALV-VI-XII-XIV,5,Greenland halibut ICES 5-6-12-14,Reinhardtius hippoglossoides,ghl.27.561214,,reviewed_verified_non_equivalent
+GOLDREDV-VI-XII-XIV,5,Golden redfish ICES 5-6-12-14,Sebastes norvegicus,reg.27.561214,,reviewed_verified_non_equivalent
+GSSMELTVa-XIV,6,Greater silver smelt ICES 5a-14,Argentina silus,aru.27.5a14,,reviewed_verified_non_equivalent
+HADICE,6,Haddock Iceland Grounds,Melanogrammus aeglefinus,had.27.5a,,reviewed_verified_non_equivalent
+HADIS,6,Haddock Irish Sea,Melanogrammus aeglefinus,had.27.7a,,reviewed_verified_equivalent
+HADNEAR,6,Haddock North-East Arctic,Melanogrammus aeglefinus,had.27.1-2,,reviewed_verified_equivalent
+HADVIIb-k,6,Haddock ICES 7b-k,Melanogrammus aeglefinus,had.27.7b-k,,reviewed_verified_non_equivalent
+HERR2529-32,7,Herring Subdivisions 25-29 and 32,Clupea harengus,her.27.25-2932,,reviewed_unresolved
+HERR30-31,7,Herring Subdivisions 30-31,Clupea harengus,her.27.3031,,reviewed_verified_equivalent
+HERRIsum,7,Herring Iceland (Summer spawners),Clupea harengus,her.27.5a,,reviewed_unresolved
+HERRNORSS,7,Herring ICES 1-2-4a-5-14a (Norwegian Spring Spawners),Clupea harengus,her.27.1-24a514a,,reviewed_verified_equivalent
+HERRNS-IIIa-VIId,7,Herring ICES 3a-4-7d,Clupea harengus,her.27.3a47d,,reviewed_verified_non_equivalent
+HERRRIGA,8,Herring Gulf of Riga East of Gotland,Clupea harengus,her.27.28,,reviewed_verified_equivalent
+HERRSIRS,8,Herring ICES 7a-g-h-j-k,Clupea harengus,her.27.irls; her.27.nirs,,reviewed_verified_non_equivalent
+KMFLOUNBSAI,8,Kamchatka flounder Bering Sea and Aleutian Islands,Atheresthes evermanni,,bsai:BSAI Kamchatka flounder:BSAI,reviewed_verified_equivalent
+LINGVa,8,Ling Iceland Grounds,Molva molva,lin.27.5a,,reviewed_unresolved
+MEG8c9a,8,Megrim ICES 8c-9a,Lepidorhombus whiffiagonis,meg.27.8c9a,,reviewed_verified_non_equivalent
+MEGSPPIVa-VIa,9,Megrim spp ICES 4a-6a,Lepidorhombus spp,lez.27.4a6a,,reviewed_verified_non_equivalent
+MEGVII-VIIIabd,9,Megrim ICES 7-8abd,Lepidorhombus whiffiagonis,meg.27.7b-k8abd,,reviewed_verified_non_equivalent
+NROCKBSAI,9,Northern rockfish Bering Sea and Aleutian Islands,Sebastes polyspinis,,bsai:Northern rockfish:BSAI,reviewed_verified_equivalent
+NROCKGA,9,Northern rockfish Gulf of Alaska,Sebastes polyspinis,,goa:Northern rockfish:C; goa:Northern rockfish:E; goa:Northern rockfish:GOA; goa:Northern rockfish:W,reviewed_verified_non_equivalent
+NRSOLEEBSAI,9,Northern rock sole Eastern Bering Sea and Aleutian Islands,Lepidopsetta polyxystra,,bsai:Rock sole:BSAI,reviewed_verified_non_equivalent
+NRSOLEGA,10,Northern rock sole Gulf of Alaska,Lepidopsetta polyxystra,,goa:Shallow-water flatfish:C; goa:Shallow-water flatfish:GOA; goa:Shallow-water flatfish:SEO; goa:Shallow-water flatfish:W; goa:Shallow-water flatfish:WYK,reviewed_verified_non_equivalent
+PANDALI-II,10,Northern shrimp North-East Arctic,Pandalus borealis,pra.27.1-2,,reviewed_verified_non_equivalent
+PANDALIIIaW-IVaE,10,Northern shrimp ICES 3a(west)-4a(east),Pandalus borealis,pra.27.3a4a,,reviewed_unresolved
+PCODBS,10,Pacific cod Bering Sea,Gadus macrocephalus,,bsai:Pacific Cod:AI; bsai:Pacific Cod:BS; bsai:Pacific Cod:Combined BS and AI; bsai:Pacific Cod:State GHL,reviewed_verified_equivalent
+PCODGA,10,Pacific cod Gulf of Alaska,Gadus macrocephalus,,goa:Pacific Cod:C; goa:Pacific Cod:E; goa:Pacific Cod:GOA; goa:Pacific Cod:W,reviewed_verified_equivalent
+PERCHEBSAI,11,Pacific ocean perch Eastern Bering Sea and Aleutian Islands,Sebastes alutus,,bsai:Pacific ocean perch:BS; bsai:Pacific ocean perch:BSAI; bsai:Pacific ocean perch:CAI; bsai:Pacific ocean perch:EAI; bsai:Pacific ocean perch:WAI,reviewed_unresolved
+PLAIC7d,11,European plaice Eastern English Channel,Pleuronectes platessa,ple.27.7d,,reviewed_verified_non_equivalent
+PLAICCELT,11,European plaice Celtic Sea,Pleuronectes platessa,ple.27.7fg,,reviewed_verified_equivalent
+PLAICNS,11,European plaice North Sea,Pleuronectes platessa,ple.27.420,,reviewed_verified_non_equivalent
+POLLIEG,11,Saithe Iceland Grounds,Pollachius virens,pok.27.5a,,reviewed_verified_equivalent
+POLLNEAR,12,Saithe North-East Arctic,Pollachius virens,pok.27.1-2,,reviewed_verified_equivalent
+POLLNS-VI-IIIa,12,Saithe ICES 3a-4-6,Pollachius virens,pok.27.3a46,,reviewed_verified_non_equivalent
+POPERCHGA,12,Pacific ocean perch Gulf of Alaska,Sebastes alutus,,goa:Pacific ocean perch:C; goa:Pacific ocean perch:E (WYK and SEO subtotal); goa:Pacific ocean perch:GOA; goa:Pacific ocean perch:SEO; goa:Pacific ocean perch:W; goa:Pacific ocean perch:W/C/WYK subtotal; goa:Pacific ocean perch:WYK,reviewed_unresolved
+REXSOLEGA,12,Rex sole Gulf of Alaska,Glyptocephalus zachirus,,goa:Rex sole:C; goa:Rex sole:GOA; goa:Rex sole:SEO; goa:Rex sole:W; goa:Rex sole:WYK,reviewed_verified_equivalent
+RSOLEGA,12,Rock sole Gulf of Alaska,Lepidopsetta bilineata,,goa:Shallow-water flatfish:C; goa:Shallow-water flatfish:GOA; goa:Shallow-water flatfish:SEO; goa:Shallow-water flatfish:W; goa:Shallow-water flatfish:WYK,reviewed_verified_non_equivalent
+SABLEFEBSAIGA,13,Sablefish Eastern Bering Sea / Aleutian Islands / Gulf of Alaska,Anoplopoma fimbria,,goa:Sablefish:C; goa:Sablefish:E (WYK and SEO) (subtotal); goa:Sablefish:GOA; goa:Sablefish:SEO; goa:Sablefish:W; goa:Sablefish:WYK; bsai:Sablefish:AI; bsai:Sablefish:BS; bsai:Sablefish:State GHL,reviewed_verified_non_equivalent
+SEELNSSA1,13,Sand eel Sandeel Area 1,Ammodytes spp,san.sa.1r,,reviewed_unresolved
+SEELNSSA2,13,Sand eel Sandeel Area 2,Ammodytes spp,san.sa.2r,,reviewed_unresolved
+SEELNSSA3,13,Sand eel Sandeel Area 3,Ammodytes spp,san.sa.3r,,reviewed_unresolved
+SEELNSSA4,13,Sand eel Sandeel Area 4,Ammodytes spp,san.sa.4,,reviewed_verified_equivalent
+SOLECS,14,Common sole Celtic Sea,Solea solea,sol.27.7fg,,reviewed_verified_equivalent
+SOLEIIIa-2224,14,Common sole ICES 22-24-3a,Solea solea,sol.27.20-24,,reviewed_verified_equivalent
+SOLENS,14,Common sole North Sea,Solea solea,sol.27.4,,reviewed_verified_non_equivalent
+SOLEVIIIab,14,Common sole ICES 8ab,Solea solea,sol.27.8ab,,reviewed_verified_equivalent
+SOLEVIIe,14,Common sole Western English Channel,Solea solea,sol.27.7e,,reviewed_verified_equivalent
+SPRAT22-32,15,Sprat Baltic Areas 22-32,Sprattus sprattus,spr.27.22-32,,reviewed_verified_non_equivalent
+SPRATNS,15,Sprat North Sea,Sprattus sprattus,spr.27.4; spr.27.3a4,,reviewed_verified_non_equivalent
+TURIIIa,15,Turbot Kattegat and Skagerrak,Scophthalmus maximus,tur.27.3a,,reviewed_verified_non_equivalent
+WANGLVII-VIIIabd,15,White anglerfish ICES 7-8abd,Lophius piscatorius,mon.27.78abd,,reviewed_verified_non_equivalent
+WANGLVIIIc-IXa,15,White anglerfish ICES 8c-9a,Lophius piscatorius,mon.27.8c9a,,reviewed_verified_non_equivalent
+WHITVIIbce-k,16,Whiting Celtic Sea,Merlangius merlangus,whg.27.7b-ce-k,,reviewed_verified_non_equivalent
+WITFLOUNIIIa-IV-VIId,16,Witch flounder ICES 3a-4-7d,Glyptocephalus cynoglossus,wit.27.3a47d,,reviewed_verified_non_equivalent
+WPOLLAI,16,Walleye pollock Aleutian Islands,Theragra chalcogramma,,bsai:Pollock:AI; bsai:Pollock:BS; bsai:Pollock:Bogoslof,reviewed_verified_equivalent
+WPOLLEBS,16,Walleye pollock Eastern Bering Sea,Theragra chalcogramma,,bsai:Pollock:AI; bsai:Pollock:BS; bsai:Pollock:Bogoslof,reviewed_verified_equivalent
+WPOLLGA,16,Walleye pollock Gulf of Alaska,Theragra chalcogramma,,goa:Pollock:Chirikof (620); goa:Pollock:GOA; goa:Pollock:Kodiak (630); goa:Pollock:SEO (650); goa:Pollock:Shumagin (610); goa:Pollock:State GHL; goa:Pollock:W/C/WYK (subtotal); goa:Pollock:WYK (640),reviewed_unresolved
+YSOLEBSAI,17,Yellowfin sole Bering Sea and Aleutian Islands,Limanda aspera,,bsai:Yellowfin Sole:BSAI,reviewed_verified_equivalent
