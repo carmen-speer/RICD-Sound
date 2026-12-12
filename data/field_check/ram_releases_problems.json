@@ -1,12 +1,22 @@
 [
   {
-    "code": "missing_or_ambiguous_field",
-    "field": "assessid",
-    "record_id": "14043031",
-    "row": 1,
-    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+    "attempt": 1,
+    "code": "request_failed",
+    "context": "search"
   },
   {
-    "code": "baseline_unavailable"
+    "attempt": 2,
+    "code": "request_failed",
+    "context": "search"
+  },
+  {
+    "attempt": 3,
+    "code": "request_failed",
+    "context": "search"
+  },
+  {
+    "attempt": 4,
+    "code": "request_failed",
+    "context": "search"
   }
 ]
