@@ -1,0 +1,47 @@
+# No measurement value is accessed or reported by the application beyond presence.
+# openpyxl may parse cell values internally. Commits only data/channel_selection/.
+# Bytecode writing is off so imports leave no __pycache__ beside the outputs.
+# The commit step runs even after a failure, so problems.json is recorded.
+# Estimated runtime: 10–40 minutes (archive, workbook scan, ICES and Alaska retrieval).
+name: sound eligibility - metadata-only channel eligibility
+on:
+  workflow_dispatch:
+concurrency:
+  group: sound-eligibility
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  eligibility:
+    runs-on: ubuntu-24.04
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Metadata-only eligibility
+        run: python src/sound_eligibility.py
+      - name: Commit outputs only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0')
+          for item in paths:
+              if not item:
+                  continue
+              if b'R' in item[:2] or b'C' in item[:2] or not item[3:].startswith(b'data/channel_selection/'):
+                  raise SystemExit('Unexpected changed path; refusing commit')
+          PY
+          git add -- data/channel_selection/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record Sound metadata-only eligibility'
+          git push

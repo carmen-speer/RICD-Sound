@@ -1,6 +1,6 @@
 # RICD-Sound — channel-selection protocol
 
-**Draft 8 | 2026-12-12 | Pending author approval | Not registered; no execution authorized**
+**Draft 8 | 2026-12-12 | Approved by the author December 12, 2026 for the metadata-only eligibility run (Gate D) | Not registered; no quantitative extraction authorized**
 
 Changes from Draft 7: the eligibility work is split into a metadata-only implementation specification and a separate registration document (§13); a minimum revision lag for the assessment-revision channel (§13); the rule for dating a vintage's publication (§13); the industry advisory and council messengers defined and marked pending digitisation, with digitising as its own blind task (§13); five design choices of the implementation specification recorded (§13); Gate D restated (§7).
 
