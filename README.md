@@ -10,6 +10,16 @@ Sound puts the same mathematics to work on fish stocks and the fisheries coupled
 
 **Status:** in construction. The RAM Legacy field check is complete and has mapped the tables, fields and assessment versions every later script is written against. The stock crosswalk, which matches each assessed stock to its management unit across sources, is reviewed and frozen ([`reports/stock_crosswalk_frozen.csv`](reports/stock_crosswalk_frozen.csv)), with every decision recorded in its review ledger. The channel-selection protocol ([`protocols/`](protocols/)) is in its seventh draft and specifies a full three-layer design. Every test will be registered, with its protocol committed, before any outcome is looked up.
 
+## How Sound relates to RICD
+
+RICD is a theory. It explains how any system holds together and how it falls apart.
+
+A collapse-causal tracker (C-CT) is a measuring tool built from that theory. It measures the forces that make a system collapse. It compares three readings: what a system says about itself, what it actually does, and what its messengers report. When those readings drift apart, the system is closing. A closed system has stopped correcting itself from feedback. It then runs up resource debt and slides toward its point of no return.
+
+Sound is a C-CT for fish stocks. Tell is a C-CT for colleges. They are the same tool used in two different domains, with a third, Trust, to follow. If the tool works in all three, the theory works across domains.
+
+In a fishery, a seasonal or area closure is an anchor: it holds the stock upright for a time. A closure or moratorium of the whole fishery is the collapse.
+
 ## RICD in brief
 
 Formally, RICD is a model of feedback divergence. It defines how far a system's official, operational and meta layers of information diverge, how the cost of maintaining that divergence accumulates as resource debt, and how an outside anchor moves the point of no return.
