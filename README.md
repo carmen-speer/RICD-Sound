@@ -8,7 +8,7 @@ Sound is a tracker of collapse risk in fish stocks, built on the theory Recursiv
 
 Sound puts the same mathematics to work on fish stocks and the fisheries coupled to them, using the [RAM Legacy Stock Assessment Database](https://www.ramlegacy.org/), a compilation of stock assessments for exploited marine populations worldwide.
 
-**Status:** in construction. The RAM Legacy field check is complete and has mapped the tables, fields and assessment versions every later script is written against. The stock crosswalk, which matches each assessed stock to its management unit across sources, is reviewed and frozen ([`reports/stock_crosswalk_frozen.csv`](reports/stock_crosswalk_frozen.csv)), with every decision recorded in its review ledger. The channel-selection protocol ([`protocols/`](protocols/)) is in its seventh draft and specifies a full three-layer design. Every test will be registered, with its protocol committed, before any outcome is looked up.
+**Status:** in construction. The RAM Legacy field check is complete and has mapped the tables, fields and assessment versions every later script is written against. The stock crosswalk, which matches each assessed stock to its management unit across sources, is reviewed and frozen ([`reports/stock_crosswalk_frozen.csv`](reports/stock_crosswalk_frozen.csv)), with every decision recorded in its review ledger. The channel-selection protocol ([`protocols/`](protocols/)) is in its eighth draft and specifies a full three-layer design. Every test will be registered, with its protocol committed, before any outcome is looked up.
 
 ## How Sound relates to RICD
 
@@ -39,9 +39,9 @@ RICD reads every system through three layers of information. Sound reads two qua
 
 Messenger alignment is itself a signal. Where a system is divergent, its messengers act as a firewall between the layers; where it is aligned, as a membrane. Reading how the messengers split, and with whom, shows where a system's entropy went.
 
-The two triangles combine by one rule from the RICD Spine (protocol draft 7, §9). For each stock and year, the official–operational divergence is the larger of the two triangles' readings; each meta divergence is the larger across the triangles that have meta readings; and the total divergence is the sum of the three. Each triangle's own readings are reported as well, so a result always shows which triangle carried it.
+The two triangles combine by one rule from the RICD Spine (protocol draft 8, §9). For each stock and year, the official–operational divergence is the larger of the two triangles' readings; each meta divergence is the larger across the triangles that have meta readings; and the total divergence is the sum of the three. Each triangle's own readings are reported as well, so a result always shows which triangle carried it.
 
-The gap between what an assessment said at the time and what later assessments showed is the divergence Sound is built to measure. A stock assessment is itself an estimate, read through an opaque surface; that is what the name means.
+The gap between what an assessment said at the time and what later assessments showed is the divergence Sound is built to measure. A historical year enters that reading once later assessments have had at least five years to revise it, so every gap Sound reads has had time to show. A stock assessment is itself an estimate, read through an opaque surface; that is what the name means.
 
 ## Planned tests
 

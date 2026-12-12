@@ -14,12 +14,12 @@ In a fishery, a seasonal or area closure is an anchor: it holds the stock uprigh
 
 ## Status
 
-Sound is in construction. Done: the RAM Legacy field check, and the stock crosswalk, reviewed and frozen (reports/stock_crosswalk_frozen.csv, with every decision in reports/sound_crosswalk_review_ledger.csv). In progress: the channel-selection protocol, now at draft 7 (protocols/sound_channel_selection_protocol_draft_7.md). Every test is registered, with its protocol committed, before any outcome is looked up. Sound's first scored results come once those tests run, so for now the design is judged by its committed protocols.
+Sound is in construction. Done: the RAM Legacy field check, and the stock crosswalk, reviewed and frozen (reports/stock_crosswalk_frozen.csv, with every decision in reports/sound_crosswalk_review_ledger.csv). In progress: the channel-selection protocol, now at draft 8 (protocols/sound_channel_selection_protocol_draft_8.md). Every test is registered, with its protocol committed, before any outcome is looked up. Sound's first scored results come once those tests run, so for now the design is judged by its committed protocols.
 
 ## Read first
 - RICD 18.3 Spine (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/manuscript/RICD%2018.3%20Spine.docx, also .tex), in the RICD repository (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics): the theory's definitions and propositions.
 - README.md: what Sound measures and how.
-- protocols/sound_channel_selection_protocol_draft_7.md: the current three-layer design, sections 11 and 12.
+- protocols/sound_channel_selection_protocol_draft_8.md: the current three-layer design, sections 11 and 12.
 - AGENTS.md: rules for any AI summarizing or reviewing this repository.
 
 ## What Sound measures, in one line each
