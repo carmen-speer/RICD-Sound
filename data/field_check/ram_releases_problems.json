@@ -1,22 +1,634 @@
 [
   {
-    "attempt": 1,
-    "code": "request_failed",
-    "context": "search"
+    "code": "table_name_without_fields",
+    "record_id": "10357891",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
   },
   {
-    "attempt": 2,
-    "code": "request_failed",
-    "context": "search"
+    "code": "table_name_without_fields",
+    "record_id": "10357891",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
   },
   {
-    "attempt": 3,
-    "code": "request_failed",
-    "context": "search"
+    "code": "table_name_without_fields",
+    "record_id": "10357891",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
   },
   {
-    "attempt": 4,
-    "code": "request_failed",
-    "context": "search"
+    "code": "table_name_without_fields",
+    "record_id": "10357891",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.63].RData",
+    "record_id": "10357891"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.63].rdata",
+    "record_id": "10357891"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "10499086",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "10499086",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "10499086",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "10499086",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.64].RData",
+    "record_id": "10499086"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.64].rdata",
+    "record_id": "10499086"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "11995054",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "11995054",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "11995054",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "11995054",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.65].RData",
+    "record_id": "11995054"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.65].rdata",
+    "record_id": "11995054"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043031",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043031",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043031",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043031",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.2"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043031",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.3"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.66/R Data/DBdata[asmt][v4.66].RData",
+    "record_id": "14043031"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043038",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043038",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043038",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043038",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.2"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "14043038",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.3"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.66 (extended)/R Data/DBdata[mdl][v4.66].RData",
+    "record_id": "14043038"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542919",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542919",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542919",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.44/DB Files With Assessment Data/DBdata.RData",
+    "record_id": "2542919"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542927",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542927",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542927",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.41/DB Files With Assessment Data/DBdata (assessment data only).RData",
+    "record_id": "2542927"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542935",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542935",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "2542935",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.40/DB Files With Assessment Data/DBdata.RData",
+    "record_id": "2542935"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676083",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676083",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676083",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676083",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.46/DB Files With Assessment Data/R Data/DBdata.RData",
+    "record_id": "3676083"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.46/DB Files With Assessment Data/RAMCore/RAMCore.rdata",
+    "record_id": "3676083"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676088",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676088",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676088",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3676088",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.491/DB Files With Assessment Data/R Data/DBdata[asmt][v4.491].RData",
+    "record_id": "3676088"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.491/DB Files With Assessment Data/RAMCore/RAMCore[asmt][v4.491].rdata",
+    "record_id": "3676088"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3877545",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3877545",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3877545",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3877545",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/R Data/DBdata[mdl][v4.491].RData",
+    "record_id": "3877545"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/RAMCore/RAMCore[mdl][v4.491].rdata",
+    "record_id": "3877545"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3879051",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3879051",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3879051",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/DBdata (model fits included).RData",
+    "record_id": "3879051"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3998656",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3998656",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3998656",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "3998656",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/R Data/DBdata (model fits included).RData",
+    "record_id": "3998656"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/RAMCore/RAMCore (model fits included).rdata",
+    "record_id": "3998656"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458244",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458244",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458244",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458244",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.493].RData",
+    "record_id": "4458244"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore.rdata",
+    "record_id": "4458244"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458275",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458275",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458275",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4458275",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.493].RData",
+    "record_id": "4458275"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.493].rdata",
+    "record_id": "4458275"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4823686",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4823686",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4823686",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4823686",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.494].RData",
+    "record_id": "4823686"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.494].rdata",
+    "record_id": "4823686"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4824192",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4824192",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4824192",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4824192",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.495].RData",
+    "record_id": "4824192"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.495].rdata",
+    "record_id": "4824192"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4825876",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4825876",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4825876",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "4825876",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.494].RData",
+    "record_id": "4825876"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.494].rdata",
+    "record_id": "4825876"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "5709081",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "5709081",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "5709081",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "5709081",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.495].RData",
+    "record_id": "5709081"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.495].rdata",
+    "record_id": "5709081"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814638",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814638",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814638",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814638",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.61].RData",
+    "record_id": "7814638"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.61].rdata",
+    "record_id": "7814638"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814645",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814645",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814645",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "7814645",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.61].RData",
+    "record_id": "7814645"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.61].rdata",
+    "record_id": "7814645"
+  },
+  {
+    "code": "archive_read_failed",
+    "path": "RAM Geography.zip",
+    "record_id": "834755"
+  },
+  {
+    "code": "missing_release_metadata",
+    "record_id": "834755"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "8404379",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "8404379",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "8404379",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "record_id": "8404379",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.62].RData",
+    "record_id": "8404379"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.62].rdata",
+    "record_id": "8404379"
+  },
+  {
+    "code": "STOP_duplicate_release_labels"
   }
 ]
