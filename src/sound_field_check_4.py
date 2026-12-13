@@ -90,7 +90,7 @@ def discover():
         if not isinstance(batch,list): stop('search_schema')
         for r in batch:
             title=str(r.get('metadata',{}).get('title',''))
-            if 'ram legacy' in title.casefold(): records.setdefault(str(r['id']),r)
+            if 'ram legacy' in title.casefold() and 'stock assessment database' in title.casefold() and 'geospatial' not in title.casefold(): records.setdefault(str(r['id']),r)
             else: problem('search_hit_skipped',record_id=r.get('id'))
         url=page.get('links',{}).get('next')
     return concept,records
@@ -228,7 +228,9 @@ def inspect(path,key,data,entry,tmp):
     else: problem('format_unparsed',path=key); entry['formats'].append(dict(path=key,format=PurePosixPath(key).suffix,parsed=False))
 
 def release(r,tmp):
-    md=r['metadata']; rid=str(r['id']); label=md.get('version'); day=md.get('publication_date')
+    md=r['metadata']; rid=str(r['id']); day=md.get('publication_date')
+    # Standard and extended editions share a version label, so the edition is part of the release label.
+    label=md.get('version'); label=(label+(' extended' if 'extended' in str(md.get('title','')).casefold() else '')) if label else label
     info=dict(record_id=rid,doi=md.get('doi',r.get('doi')),release_label=label,publication_date=day,title=md.get('title'),files=[],retrieval_start=now(),status='incomplete')
     data=ReleaseData(); failed=False
     for f in sorted(r.get('files',[]),key=lambda x:x['key']):
