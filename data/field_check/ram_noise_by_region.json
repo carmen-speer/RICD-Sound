@@ -11192,7 +11192,3365 @@
       "regions_pooled_small": []
     }
   },
-  "method": "Field check 5: ordinary reporting noise in catch and catch-limit series, by region.\nPooled statistics only: no stock-level or year-level value leaves this script.\nNo outcome data (closures, moratoria, collapse) is read.\nWritten by Claude, December 14, 2026, reusing the release machinery of field check 4.\n\nTwo noise measures, both in the registered distance d = g/(1+g), g = |ln x - ln y|:\n  A. across assessments: the same stock, series (tsid, which fixes family and unit) and year,\n     reported by two different assessments (each assessment's value taken from the latest\n     release that carries it); this matches the Stock SMART check of December 13.\n  B. across releases: the same assessment, series and year in two consecutive parsed\n     releases (pure curation and correction noise).\nPrimary statistics exclude each series' terminal year (often provisional); a sensitivity\nset includes it. Families: Cpair (the catch paired with the limit, the removals reading),\nTC and TL (total catch and landings, sensitivity) and TAC (the limit itself: limit-side noise).",
+  "measure_C_level_shift_removed": {
+    "Cpair": {
+      "overall": {
+        "all": {
+          "comparisons": 2609,
+          "median_of_stock_p95": 0.10028457549704085,
+          "p50": 0.0041085923519937045,
+          "p75": 0.044160388460338575,
+          "p90": 0.16340101469930862,
+          "p95": 0.2705095283899346,
+          "p99": 0.49677025112806444,
+          "share_at_or_above": {
+            "10pct": 0.18091222690686087,
+            "20pct": 0.10502108087389804,
+            "30pct": 0.07934074357991568
+          },
+          "share_exactly_zero": 0.15753162131084708,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.39655172413793105,
+          "stocks": 58
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 2609,
+          "median_of_stock_p95": 0.10028457549704085,
+          "p50": 0.0041085923519937045,
+          "p75": 0.044160388460338575,
+          "p90": 0.16340101469930862,
+          "p95": 0.2705095283899346,
+          "p99": 0.49677025112806444,
+          "share_at_or_above": {
+            "10pct": 0.18091222690686087,
+            "20pct": 0.10502108087389804,
+            "30pct": 0.07934074357991568
+          },
+          "share_exactly_zero": 0.15753162131084708,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.39655172413793105,
+          "stocks": 58
+        }
+      },
+      "panel_only": {
+        "all": {
+          "comparisons": 1466,
+          "median_of_stock_p95": 0.04605864816490671,
+          "p50": 0.001757375142459706,
+          "p75": 0.02757133897472911,
+          "p90": 0.1406432294088275,
+          "p95": 0.2571547679916151,
+          "p99": 0.42304797050260395,
+          "share_at_or_above": {
+            "10pct": 0.14870395634379263,
+            "20pct": 0.09549795361527967,
+            "30pct": 0.07435197817189632
+          },
+          "share_exactly_zero": 0.21487039563437926,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.28125,
+          "stocks": 32
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 1466,
+          "median_of_stock_p95": 0.04605864816490671,
+          "p50": 0.001757375142459706,
+          "p75": 0.02757133897472911,
+          "p90": 0.1406432294088275,
+          "p95": 0.2571547679916151,
+          "p99": 0.42304797050260395,
+          "share_at_or_above": {
+            "10pct": 0.14870395634379263,
+            "20pct": 0.09549795361527967,
+            "30pct": 0.07435197817189632
+          },
+          "share_exactly_zero": 0.21487039563437926,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.28125,
+          "stocks": 32
+        }
+      },
+      "regions": {
+        "Canada East Coast": {
+          "all": {
+            "comparisons": 596,
+            "median_of_stock_p95": 0.18117765307128875,
+            "p50": 0.01088192692701152,
+            "p75": 0.056595229116620904,
+            "p90": 0.2457034560434344,
+            "p95": 0.3886069979139604,
+            "p99": 0.6457675103283919,
+            "share_at_or_above": {
+              "10pct": 0.20302013422818793,
+              "20pct": 0.14429530201342283,
+              "30pct": 0.1325503355704698
+            },
+            "share_exactly_zero": 0.016778523489932886,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.5238095238095238,
+            "stocks": 21
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 65,
+              "median_of_stock_p95": 0.017268783755590076,
+              "p50": 0.003086359862059682,
+              "p75": 0.009102024578439259,
+              "p90": 0.02065853204644301,
+              "p95": 0.026937207796605644,
+              "p99": 0.05744880389558831,
+              "share_at_or_above": {
+                "10pct": 0.015384615384615385,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.015384615384615385,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 65,
+              "median_of_stock_p95": 0.017268783755590076,
+              "p50": 0.003086359862059682,
+              "p75": 0.009102024578439259,
+              "p90": 0.02065853204644301,
+              "p95": 0.026937207796605644,
+              "p99": 0.05744880389558831,
+              "share_at_or_above": {
+                "10pct": 0.015384615384615385,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.015384615384615385,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 596,
+            "median_of_stock_p95": 0.18117765307128875,
+            "p50": 0.01088192692701152,
+            "p75": 0.056595229116620904,
+            "p90": 0.2457034560434344,
+            "p95": 0.3886069979139604,
+            "p99": 0.6457675103283919,
+            "share_at_or_above": {
+              "10pct": 0.20302013422818793,
+              "20pct": 0.14429530201342283,
+              "30pct": 0.1325503355704698
+            },
+            "share_exactly_zero": 0.016778523489932886,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.5238095238095238,
+            "stocks": 21
+          }
+        },
+        "New Zealand": {
+          "all": {
+            "comparisons": 773,
+            "median_of_stock_p95": 0.11217530579291499,
+            "p50": 0.0037061336191757323,
+            "p75": 0.041191361281900575,
+            "p90": 0.17835734817626522,
+            "p95": 0.30809932736066425,
+            "p99": 0.44086861097144214,
+            "share_at_or_above": {
+              "10pct": 0.16946959896507116,
+              "20pct": 0.11254851228978008,
+              "30pct": 0.09184993531694696
+            },
+            "share_exactly_zero": 0.18240620957309184,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.38461538461538464,
+            "stocks": 13
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 735,
+              "median_of_stock_p95": 0.09098683752728617,
+              "p50": 0.0032621828896682134,
+              "p75": 0.03917690380287634,
+              "p90": 0.16703843425104106,
+              "p95": 0.29913119854123554,
+              "p99": 0.4356920604464583,
+              "share_at_or_above": {
+                "10pct": 0.15782312925170067,
+                "20pct": 0.10612244897959183,
+                "30pct": 0.08435374149659863
+              },
+              "share_exactly_zero": 0.19183673469387755,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 735,
+              "median_of_stock_p95": 0.09098683752728617,
+              "p50": 0.0032621828896682134,
+              "p75": 0.03917690380287634,
+              "p90": 0.16703843425104106,
+              "p95": 0.29913119854123554,
+              "p99": 0.4356920604464583,
+              "share_at_or_above": {
+                "10pct": 0.15782312925170067,
+                "20pct": 0.10612244897959183,
+                "30pct": 0.08435374149659863
+              },
+              "share_exactly_zero": 0.19183673469387755,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 773,
+            "median_of_stock_p95": 0.11217530579291499,
+            "p50": 0.0037061336191757323,
+            "p75": 0.041191361281900575,
+            "p90": 0.17835734817626522,
+            "p95": 0.30809932736066425,
+            "p99": 0.44086861097144214,
+            "share_at_or_above": {
+              "10pct": 0.16946959896507116,
+              "20pct": 0.11254851228978008,
+              "30pct": 0.09184993531694696
+            },
+            "share_exactly_zero": 0.18240620957309184,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.38461538461538464,
+            "stocks": 13
+          }
+        },
+        "Other": {
+          "all": {
+            "comparisons": 221,
+            "median_of_stock_p95": 0.0029830402494378347,
+            "p50": 0.00019980468241819198,
+            "p75": 0.0011566507553048295,
+            "p90": 0.002724529858402153,
+            "p95": 0.026624543289757743,
+            "p99": 0.08892258529255541,
+            "share_at_or_above": {
+              "10pct": 0.013574660633484163,
+              "20pct": 0.00904977375565611,
+              "30pct": 0.00904977375565611
+            },
+            "share_exactly_zero": 0.47058823529411764,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 3
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 221,
+              "median_of_stock_p95": 0.0029830402494378347,
+              "p50": 0.00019980468241819198,
+              "p75": 0.0011566507553048295,
+              "p90": 0.002724529858402153,
+              "p95": 0.026624543289757743,
+              "p99": 0.08892258529255541,
+              "share_at_or_above": {
+                "10pct": 0.013574660633484163,
+                "20pct": 0.00904977375565611,
+                "30pct": 0.00904977375565611
+              },
+              "share_exactly_zero": 0.47058823529411764,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 221,
+              "median_of_stock_p95": 0.0029830402494378347,
+              "p50": 0.00019980468241819198,
+              "p75": 0.0011566507553048295,
+              "p90": 0.002724529858402153,
+              "p95": 0.026624543289757743,
+              "p99": 0.08892258529255541,
+              "share_at_or_above": {
+                "10pct": 0.013574660633484163,
+                "20pct": 0.00904977375565611,
+                "30pct": 0.00904977375565611
+              },
+              "share_exactly_zero": 0.47058823529411764,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 221,
+            "median_of_stock_p95": 0.0029830402494378347,
+            "p50": 0.00019980468241819198,
+            "p75": 0.0011566507553048295,
+            "p90": 0.002724529858402153,
+            "p95": 0.026624543289757743,
+            "p99": 0.08892258529255541,
+            "share_at_or_above": {
+              "10pct": 0.013574660633484163,
+              "20pct": 0.00904977375565611,
+              "30pct": 0.00904977375565611
+            },
+            "share_exactly_zero": 0.47058823529411764,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 3
+          }
+        },
+        "South America": {
+          "all": {
+            "comparisons": 445,
+            "median_of_stock_p95": 0.005344795789602818,
+            "p50": 0.002103999927840302,
+            "p75": 0.06297392010641283,
+            "p90": 0.20687919110831268,
+            "p95": 0.24119276227917974,
+            "p99": 0.4264508877542833,
+            "share_at_or_above": {
+              "10pct": 0.2202247191011236,
+              "20pct": 0.1348314606741573,
+              "30pct": 0.10112359550561797
+            },
+            "share_exactly_zero": 0.1550561797752809,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+            "stocks": 15
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 445,
+              "median_of_stock_p95": 0.005344795789602818,
+              "p50": 0.002103999927840302,
+              "p75": 0.06297392010641283,
+              "p90": 0.20687919110831268,
+              "p95": 0.24119276227917974,
+              "p99": 0.4264508877542833,
+              "share_at_or_above": {
+                "10pct": 0.2202247191011236,
+                "20pct": 0.1348314606741573,
+                "30pct": 0.10112359550561797
+              },
+              "share_exactly_zero": 0.1550561797752809,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 15
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 445,
+              "median_of_stock_p95": 0.005344795789602818,
+              "p50": 0.002103999927840302,
+              "p75": 0.06297392010641283,
+              "p90": 0.20687919110831268,
+              "p95": 0.24119276227917974,
+              "p99": 0.4264508877542833,
+              "share_at_or_above": {
+                "10pct": 0.2202247191011236,
+                "20pct": 0.1348314606741573,
+                "30pct": 0.10112359550561797
+              },
+              "share_exactly_zero": 0.1550561797752809,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 15
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 445,
+            "median_of_stock_p95": 0.005344795789602818,
+            "p50": 0.002103999927840302,
+            "p75": 0.06297392010641283,
+            "p90": 0.20687919110831268,
+            "p95": 0.24119276227917974,
+            "p99": 0.4264508877542833,
+            "share_at_or_above": {
+              "10pct": 0.2202247191011236,
+              "20pct": 0.1348314606741573,
+              "30pct": 0.10112359550561797
+            },
+            "share_exactly_zero": 0.1550561797752809,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+            "stocks": 15
+          }
+        },
+        "Southern Africa": {
+          "all": {
+            "comparisons": 574,
+            "median_of_stock_p95": 0.11475131380246306,
+            "p50": 0.006035274940708842,
+            "p75": 0.06041261429691031,
+            "p90": 0.12391928119407991,
+            "p95": 0.17193083590907035,
+            "p99": 0.22711269140432405,
+            "share_at_or_above": {
+              "10pct": 0.2073170731707317,
+              "20pct": 0.06794425087108014,
+              "30pct": 0.017421602787456445
+            },
+            "share_exactly_zero": 0.15156794425087108,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+            "stocks": 6
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 574,
+            "median_of_stock_p95": 0.11475131380246306,
+            "p50": 0.006035274940708842,
+            "p75": 0.06041261429691031,
+            "p90": 0.12391928119407991,
+            "p95": 0.17193083590907035,
+            "p99": 0.22711269140432405,
+            "share_at_or_above": {
+              "10pct": 0.2073170731707317,
+              "20pct": 0.06794425087108014,
+              "30pct": 0.017421602787456445
+            },
+            "share_exactly_zero": 0.15156794425087108,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+            "stocks": 6
+          }
+        }
+      },
+      "regions_pooled_small": []
+    },
+    "TAC": {
+      "overall": {
+        "all": {
+          "comparisons": 2055,
+          "median_of_stock_p95": 0.019554913949655823,
+          "p50": 0.0,
+          "p75": 0.005165912539908454,
+          "p90": 0.05443533942203976,
+          "p95": 0.1845143787038012,
+          "p99": 0.4093838908503585,
+          "share_at_or_above": {
+            "10pct": 0.08905109489051095,
+            "20pct": 0.0681265206812652,
+            "30pct": 0.04671532846715328
+          },
+          "share_exactly_zero": 0.5586374695863747,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.2807017543859649,
+          "stocks": 57
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 2055,
+          "median_of_stock_p95": 0.019554913949655823,
+          "p50": 0.0,
+          "p75": 0.005165912539908454,
+          "p90": 0.05443533942203976,
+          "p95": 0.1845143787038012,
+          "p99": 0.4093838908503585,
+          "share_at_or_above": {
+            "10pct": 0.08905109489051095,
+            "20pct": 0.0681265206812652,
+            "30pct": 0.04671532846715328
+          },
+          "share_exactly_zero": 0.5586374695863747,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.2807017543859649,
+          "stocks": 57
+        }
+      },
+      "panel_only": {
+        "all": {
+          "comparisons": 1128,
+          "median_of_stock_p95": 0.00035881263370387596,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.01784261198610221,
+          "p95": 0.1715093116843193,
+          "p99": 0.4093838908503585,
+          "share_at_or_above": {
+            "10pct": 0.08156028368794327,
+            "20pct": 0.0700354609929078,
+            "30pct": 0.040780141843971635
+          },
+          "share_exactly_zero": 0.7641843971631206,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+          "stocks": 28
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 1128,
+          "median_of_stock_p95": 0.00035881263370387596,
+          "p50": 0.0,
+          "p75": 0.0,
+          "p90": 0.01784261198610221,
+          "p95": 0.1715093116843193,
+          "p99": 0.4093838908503585,
+          "share_at_or_above": {
+            "10pct": 0.08156028368794327,
+            "20pct": 0.0700354609929078,
+            "30pct": 0.040780141843971635
+          },
+          "share_exactly_zero": 0.7641843971631206,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+          "stocks": 28
+        }
+      },
+      "regions": {
+        "Canada East Coast": {
+          "all": {
+            "comparisons": 766,
+            "median_of_stock_p95": 0.11050700699113586,
+            "p50": 0.0060790565332205495,
+            "p75": 0.02510401799025886,
+            "p90": 0.10522236671723609,
+            "p95": 0.27184255157277215,
+            "p99": 0.4008901842923086,
+            "share_at_or_above": {
+              "10pct": 0.11879895561357702,
+              "20pct": 0.08093994778067885,
+              "30pct": 0.06788511749347259
+            },
+            "share_exactly_zero": 0.14490861618798956,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.375,
+            "stocks": 24
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 48,
+              "median_of_stock_p95": 0.3212966832031231,
+              "p50": 0.006911736894815592,
+              "p75": 0.0285495621044791,
+              "p90": 0.09885582149070532,
+              "p95": 0.26290376005856314,
+              "p99": 0.3796896063476831,
+              "share_at_or_above": {
+                "10pct": 0.10416666666666667,
+                "20pct": 0.10416666666666667,
+                "30pct": 0.10416666666666667
+              },
+              "share_exactly_zero": 0.2916666666666667,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 48,
+              "median_of_stock_p95": 0.3212966832031231,
+              "p50": 0.006911736894815592,
+              "p75": 0.0285495621044791,
+              "p90": 0.09885582149070532,
+              "p95": 0.26290376005856314,
+              "p99": 0.3796896063476831,
+              "share_at_or_above": {
+                "10pct": 0.10416666666666667,
+                "20pct": 0.10416666666666667,
+                "30pct": 0.10416666666666667
+              },
+              "share_exactly_zero": 0.2916666666666667,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 766,
+            "median_of_stock_p95": 0.11050700699113586,
+            "p50": 0.0060790565332205495,
+            "p75": 0.02510401799025886,
+            "p90": 0.10522236671723609,
+            "p95": 0.27184255157277215,
+            "p99": 0.4008901842923086,
+            "share_at_or_above": {
+              "10pct": 0.11879895561357702,
+              "20pct": 0.08093994778067885,
+              "30pct": 0.06788511749347259
+            },
+            "share_exactly_zero": 0.14490861618798956,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.375,
+            "stocks": 24
+          }
+        },
+        "New Zealand": {
+          "all": {
+            "comparisons": 658,
+            "median_of_stock_p95": 0.00030576364708552293,
+            "p50": 0.0,
+            "p75": 9.899519881430933e-05,
+            "p90": 0.16667620158806365,
+            "p95": 0.39939085148427517,
+            "p99": 0.4187862311542325,
+            "share_at_or_above": {
+              "10pct": 0.12158054711246201,
+              "20pct": 0.11246200607902736,
+              "30pct": 0.06231003039513678
+            },
+            "share_exactly_zero": 0.7112462006079028,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3076923076923077,
+            "stocks": 13
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 643,
+              "median_of_stock_p95": 0.00015288182354276147,
+              "p50": 0.0,
+              "p75": 9.899519881430933e-05,
+              "p90": 0.1659271659952421,
+              "p95": 0.39939085148427517,
+              "p99": 0.4187870135059047,
+              "share_at_or_above": {
+                "10pct": 0.12130637636080871,
+                "20pct": 0.1119751166407465,
+                "30pct": 0.06220839813374806
+              },
+              "share_exactly_zero": 0.7169517884914464,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 643,
+              "median_of_stock_p95": 0.00015288182354276147,
+              "p50": 0.0,
+              "p75": 9.899519881430933e-05,
+              "p90": 0.1659271659952421,
+              "p95": 0.39939085148427517,
+              "p99": 0.4187870135059047,
+              "share_at_or_above": {
+                "10pct": 0.12130637636080871,
+                "20pct": 0.1119751166407465,
+                "30pct": 0.06220839813374806
+              },
+              "share_exactly_zero": 0.7169517884914464,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 658,
+            "median_of_stock_p95": 0.00030576364708552293,
+            "p50": 0.0,
+            "p75": 9.899519881430933e-05,
+            "p90": 0.16667620158806365,
+            "p95": 0.39939085148427517,
+            "p99": 0.4187862311542325,
+            "share_at_or_above": {
+              "10pct": 0.12158054711246201,
+              "20pct": 0.11246200607902736,
+              "30pct": 0.06231003039513678
+            },
+            "share_exactly_zero": 0.7112462006079028,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3076923076923077,
+            "stocks": 13
+          }
+        },
+        "Other": {
+          "all": {
+            "comparisons": 174,
+            "median_of_stock_p95": 0.0009995003331670362,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.000865538328369448,
+            "p95": 0.0026990569735983825,
+            "p99": 0.04648845938838566,
+            "share_at_or_above": {
+              "10pct": 0.0,
+              "20pct": 0.0,
+              "30pct": 0.0
+            },
+            "share_exactly_zero": 0.8275862068965517,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 3
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 174,
+              "median_of_stock_p95": 0.0009995003331670362,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.000865538328369448,
+              "p95": 0.0026990569735983825,
+              "p99": 0.04648845938838566,
+              "share_at_or_above": {
+                "10pct": 0.0,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.8275862068965517,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 174,
+              "median_of_stock_p95": 0.0009995003331670362,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.000865538328369448,
+              "p95": 0.0026990569735983825,
+              "p99": 0.04648845938838566,
+              "share_at_or_above": {
+                "10pct": 0.0,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.8275862068965517,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 174,
+            "median_of_stock_p95": 0.0009995003331670362,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.000865538328369448,
+            "p95": 0.0026990569735983825,
+            "p99": 0.04648845938838566,
+            "share_at_or_above": {
+              "10pct": 0.0,
+              "20pct": 0.0,
+              "30pct": 0.0
+            },
+            "share_exactly_zero": 0.8275862068965517,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 3
+          }
+        },
+        "South America": {
+          "all": {
+            "comparisons": 263,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.029655557231719663,
+            "p99": 0.14363457478774933,
+            "share_at_or_above": {
+              "10pct": 0.034220532319391636,
+              "20pct": 0.0076045627376425855,
+              "30pct": 0.0038022813688212928
+            },
+            "share_exactly_zero": 0.9239543726235742,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.18181818181818182,
+            "stocks": 11
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 263,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.029655557231719663,
+              "p99": 0.14363457478774933,
+              "share_at_or_above": {
+                "10pct": 0.034220532319391636,
+                "20pct": 0.0076045627376425855,
+                "30pct": 0.0038022813688212928
+              },
+              "share_exactly_zero": 0.9239543726235742,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.18181818181818182,
+              "stocks": 11
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 263,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.029655557231719663,
+              "p99": 0.14363457478774933,
+              "share_at_or_above": {
+                "10pct": 0.034220532319391636,
+                "20pct": 0.0076045627376425855,
+                "30pct": 0.0038022813688212928
+              },
+              "share_exactly_zero": 0.9239543726235742,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.18181818181818182,
+              "stocks": 11
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 263,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.029655557231719663,
+            "p99": 0.14363457478774933,
+            "share_at_or_above": {
+              "10pct": 0.034220532319391636,
+              "20pct": 0.0076045627376425855,
+              "30pct": 0.0038022813688212928
+            },
+            "share_exactly_zero": 0.9239543726235742,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.18181818181818182,
+            "stocks": 11
+          }
+        },
+        "Southern Africa": {
+          "all": {
+            "comparisons": 194,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0004486743190148004,
+            "p99": 0.15534322030119238,
+            "share_at_or_above": {
+              "10pct": 0.015463917525773196,
+              "20pct": 0.010309278350515464,
+              "30pct": 0.010309278350515464
+            },
+            "share_exactly_zero": 0.9381443298969072,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.16666666666666666,
+            "stocks": 6
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 194,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0004486743190148004,
+            "p99": 0.15534322030119238,
+            "share_at_or_above": {
+              "10pct": 0.015463917525773196,
+              "20pct": 0.010309278350515464,
+              "30pct": 0.010309278350515464
+            },
+            "share_exactly_zero": 0.9381443298969072,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.16666666666666666,
+            "stocks": 6
+          }
+        }
+      },
+      "regions_pooled_small": []
+    },
+    "TC": {
+      "overall": {
+        "all": {
+          "comparisons": 117713,
+          "median_of_stock_p95": 0.0772803734855538,
+          "p50": 0.0006021445792184655,
+          "p75": 0.010285750613659167,
+          "p90": 0.09205688894837738,
+          "p95": 0.1949736867474695,
+          "p99": 0.4469166696680141,
+          "share_at_or_above": {
+            "10pct": 0.10444046112154137,
+            "20pct": 0.06510750724219075,
+            "30pct": 0.04624807795230773
+          },
+          "share_exactly_zero": 0.3925564720973894,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.36009174311926606,
+          "stocks": 436
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 117713,
+          "median_of_stock_p95": 0.0772803734855538,
+          "p50": 0.0006021445792184655,
+          "p75": 0.010285750613659167,
+          "p90": 0.09205688894837738,
+          "p95": 0.1949736867474695,
+          "p99": 0.4469166696680141,
+          "share_at_or_above": {
+            "10pct": 0.10444046112154137,
+            "20pct": 0.06510750724219075,
+            "30pct": 0.04624807795230773
+          },
+          "share_exactly_zero": 0.3925564720973894,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.36009174311926606,
+          "stocks": 436
+        }
+      },
+      "panel_only": {
+        "all": {
+          "comparisons": 80029,
+          "median_of_stock_p95": 0.09801049105757507,
+          "p50": 0.0008249367034707979,
+          "p75": 0.013528932998143828,
+          "p90": 0.09274534367565451,
+          "p95": 0.1809242381683145,
+          "p99": 0.43856724648337314,
+          "share_at_or_above": {
+            "10pct": 0.10499943770383235,
+            "20pct": 0.06174011920678754,
+            "30pct": 0.04328430943782879
+          },
+          "share_exactly_zero": 0.3635931974659186,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.3788546255506608,
+          "stocks": 227
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 80029,
+          "median_of_stock_p95": 0.09801049105757507,
+          "p50": 0.0008249367034707979,
+          "p75": 0.013528932998143828,
+          "p90": 0.09274534367565451,
+          "p95": 0.1809242381683145,
+          "p99": 0.43856724648337314,
+          "share_at_or_above": {
+            "10pct": 0.10499943770383235,
+            "20pct": 0.06174011920678754,
+            "30pct": 0.04328430943782879
+          },
+          "share_exactly_zero": 0.3635931974659186,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.3788546255506608,
+          "stocks": 227
+        }
+      },
+      "regions": {
+        "Atlantic Ocean": {
+          "all": {
+            "comparisons": 286,
+            "median_of_stock_p95": 0.0489797744294149,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.02727556943712878,
+            "p95": 0.8735418630546294,
+            "p99": 0.8739317630478638,
+            "share_at_or_above": {
+              "10pct": 0.07692307692307693,
+              "20pct": 0.06293706293706294,
+              "30pct": 0.06293706293706294
+            },
+            "share_exactly_zero": 0.7727272727272727,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 139,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.012869150137079241,
+              "p95": 0.03136119883344629,
+              "p99": 0.08209072907967035,
+              "share_at_or_above": {
+                "10pct": 0.014388489208633094,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.8633093525179856,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 139,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.012869150137079241,
+              "p95": 0.03136119883344629,
+              "p99": 0.08209072907967035,
+              "share_at_or_above": {
+                "10pct": 0.014388489208633094,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 0.8633093525179856,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 3
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 286,
+            "median_of_stock_p95": 0.0489797744294149,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.02727556943712878,
+            "p95": 0.8735418630546294,
+            "p99": 0.8739317630478638,
+            "share_at_or_above": {
+              "10pct": 0.07692307692307693,
+              "20pct": 0.06293706293706294,
+              "30pct": 0.06293706293706294
+            },
+            "share_exactly_zero": 0.7727272727272727,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          }
+        },
+        "Canada East Coast": {
+          "all": {
+            "comparisons": 1733,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.003307090647049188,
+            "p75": 0.1784831252354737,
+            "p90": 0.3456151844208153,
+            "p95": 0.45564444455748565,
+            "p99": 0.5694430689561661,
+            "share_at_or_above": {
+              "10pct": 0.3537218695903058,
+              "20pct": 0.2671667628390075,
+              "30pct": 0.19907674552798615
+            },
+            "share_exactly_zero": 0.36064627813040967,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2222222222222222,
+            "stocks": 9
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 95,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "share_at_or_above": {
+                "10pct": 0.0,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 1.0,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 95,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "share_at_or_above": {
+                "10pct": 0.0,
+                "20pct": 0.0,
+                "30pct": 0.0
+              },
+              "share_exactly_zero": 1.0,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1733,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.003307090647049188,
+            "p75": 0.1784831252354737,
+            "p90": 0.3456151844208153,
+            "p95": 0.45564444455748565,
+            "p99": 0.5694430689561661,
+            "share_at_or_above": {
+              "10pct": 0.3537218695903058,
+              "20pct": 0.2671667628390075,
+              "30pct": 0.19907674552798615
+            },
+            "share_exactly_zero": 0.36064627813040967,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2222222222222222,
+            "stocks": 9
+          }
+        },
+        "Canada West Coast": {
+          "all": {
+            "comparisons": 379,
+            "median_of_stock_p95": 0.026823291154975178,
+            "p50": 0.0,
+            "p75": 0.010544914217962907,
+            "p90": 0.5303388416502266,
+            "p95": 0.6342183254589467,
+            "p99": 0.7947132638119608,
+            "share_at_or_above": {
+              "10pct": 0.20052770448548812,
+              "20pct": 0.17941952506596306,
+              "30pct": 0.17150395778364116
+            },
+            "share_exactly_zero": 0.6781002638522428,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.14285714285714285,
+            "stocks": 7
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 77,
+              "median_of_stock_p95": 0.794702736032778,
+              "p50": 0.530291815956595,
+              "p75": 0.6340646160334089,
+              "p90": 0.7174948813657235,
+              "p95": 0.794702736032778,
+              "p99": 0.8011790347787702,
+              "share_at_or_above": {
+                "10pct": 0.922077922077922,
+                "20pct": 0.8441558441558441,
+                "30pct": 0.8051948051948052
+              },
+              "share_exactly_zero": 0.012987012987012988,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 1
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 77,
+              "median_of_stock_p95": 0.794702736032778,
+              "p50": 0.530291815956595,
+              "p75": 0.6340646160334089,
+              "p90": 0.7174948813657235,
+              "p95": 0.794702736032778,
+              "p99": 0.8011790347787702,
+              "share_at_or_above": {
+                "10pct": 0.922077922077922,
+                "20pct": 0.8441558441558441,
+                "30pct": 0.8051948051948052
+              },
+              "share_exactly_zero": 0.012987012987012988,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 1
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 379,
+            "median_of_stock_p95": 0.026823291154975178,
+            "p50": 0.0,
+            "p75": 0.010544914217962907,
+            "p90": 0.5303388416502266,
+            "p95": 0.6342183254589467,
+            "p99": 0.7947132638119608,
+            "share_at_or_above": {
+              "10pct": 0.20052770448548812,
+              "20pct": 0.17941952506596306,
+              "30pct": 0.17150395778364116
+            },
+            "share_exactly_zero": 0.6781002638522428,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.14285714285714285,
+            "stocks": 7
+          }
+        },
+        "Europe non EU": {
+          "all": {
+            "comparisons": 12012,
+            "median_of_stock_p95": 0.0030057589496045724,
+            "p50": 1.943089409415717e-06,
+            "p75": 0.001154812041761477,
+            "p90": 0.003906254986542305,
+            "p95": 0.012361098793504497,
+            "p99": 0.056221775115033235,
+            "share_at_or_above": {
+              "10pct": 0.005078255078255078,
+              "20pct": 0.000999000999000999,
+              "30pct": 0.000999000999000999
+            },
+            "share_exactly_zero": 0.4994172494172494,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 30
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 7644,
+              "median_of_stock_p95": 0.0034252389077311387,
+              "p50": 1.4444647355583632e-05,
+              "p75": 0.0015863803152368291,
+              "p90": 0.005350010954253177,
+              "p95": 0.01646205846355371,
+              "p99": 0.07488549868795194,
+              "share_at_or_above": {
+                "10pct": 0.00771847200418629,
+                "20pct": 0.0015698587127158557,
+                "30pct": 0.0015698587127158557
+              },
+              "share_exactly_zero": 0.4985609628466771,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 7644,
+              "median_of_stock_p95": 0.0034252389077311387,
+              "p50": 1.4444647355583632e-05,
+              "p75": 0.0015863803152368291,
+              "p90": 0.005350010954253177,
+              "p95": 0.01646205846355371,
+              "p99": 0.07488549868795194,
+              "share_at_or_above": {
+                "10pct": 0.00771847200418629,
+                "20pct": 0.0015698587127158557,
+                "30pct": 0.0015698587127158557
+              },
+              "share_exactly_zero": 0.4985609628466771,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 12012,
+            "median_of_stock_p95": 0.0030057589496045724,
+            "p50": 1.943089409415717e-06,
+            "p75": 0.001154812041761477,
+            "p90": 0.003906254986542305,
+            "p95": 0.012361098793504497,
+            "p99": 0.056221775115033235,
+            "share_at_or_above": {
+              "10pct": 0.005078255078255078,
+              "20pct": 0.000999000999000999,
+              "30pct": 0.000999000999000999
+            },
+            "share_exactly_zero": 0.4994172494172494,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 30
+          }
+        },
+        "European Union": {
+          "all": {
+            "comparisons": 45609,
+            "median_of_stock_p95": 0.021819066703227277,
+            "p50": 7.490160525446163e-05,
+            "p75": 0.004965049096150226,
+            "p90": 0.06459454190060777,
+            "p95": 0.1382860828242621,
+            "p99": 0.3730832153836395,
+            "share_at_or_above": {
+              "10pct": 0.07836172685215637,
+              "20pct": 0.04529807713389901,
+              "30pct": 0.030498366550461533
+            },
+            "share_exactly_zero": 0.48444385976452015,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25263157894736843,
+            "stocks": 95
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 25699,
+              "median_of_stock_p95": 0.05995944472551369,
+              "p50": 0.0003091217825424297,
+              "p75": 0.010908879258413473,
+              "p90": 0.07232911675548663,
+              "p95": 0.12297736436594812,
+              "p99": 0.26807820736802496,
+              "share_at_or_above": {
+                "10pct": 0.08015876104128565,
+                "20pct": 0.035059729950581736,
+                "30pct": 0.020895754698626406
+              },
+              "share_exactly_zero": 0.46215806062492704,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.2777777777777778,
+              "stocks": 36
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 25699,
+              "median_of_stock_p95": 0.05995944472551369,
+              "p50": 0.0003091217825424297,
+              "p75": 0.010908879258413473,
+              "p90": 0.07232911675548663,
+              "p95": 0.12297736436594812,
+              "p99": 0.26807820736802496,
+              "share_at_or_above": {
+                "10pct": 0.08015876104128565,
+                "20pct": 0.035059729950581736,
+                "30pct": 0.020895754698626406
+              },
+              "share_exactly_zero": 0.46215806062492704,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.2777777777777778,
+              "stocks": 36
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 45609,
+            "median_of_stock_p95": 0.021819066703227277,
+            "p50": 7.490160525446163e-05,
+            "p75": 0.004965049096150226,
+            "p90": 0.06459454190060777,
+            "p95": 0.1382860828242621,
+            "p99": 0.3730832153836395,
+            "share_at_or_above": {
+              "10pct": 0.07836172685215637,
+              "20pct": 0.04529807713389901,
+              "30pct": 0.030498366550461533
+            },
+            "share_exactly_zero": 0.48444385976452015,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25263157894736843,
+            "stocks": 95
+          }
+        },
+        "Indian Ocean": {
+          "all": {
+            "comparisons": 384,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.008236613369254901,
+            "p99": 0.09569313002574979,
+            "share_at_or_above": {
+              "10pct": 0.013020833333333334,
+              "20pct": 0.0078125,
+              "30pct": 0.005208333333333333
+            },
+            "share_exactly_zero": 0.9322916666666666,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 6
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 384,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.008236613369254901,
+              "p99": 0.09569313002574979,
+              "share_at_or_above": {
+                "10pct": 0.013020833333333334,
+                "20pct": 0.0078125,
+                "30pct": 0.005208333333333333
+              },
+              "share_exactly_zero": 0.9322916666666666,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 6
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 384,
+              "median_of_stock_p95": 0.0,
+              "p50": 0.0,
+              "p75": 0.0,
+              "p90": 0.0,
+              "p95": 0.008236613369254901,
+              "p99": 0.09569313002574979,
+              "share_at_or_above": {
+                "10pct": 0.013020833333333334,
+                "20pct": 0.0078125,
+                "30pct": 0.005208333333333333
+              },
+              "share_exactly_zero": 0.9322916666666666,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 6
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 384,
+            "median_of_stock_p95": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.008236613369254901,
+            "p99": 0.09569313002574979,
+            "share_at_or_above": {
+              "10pct": 0.013020833333333334,
+              "20pct": 0.0078125,
+              "30pct": 0.005208333333333333
+            },
+            "share_exactly_zero": 0.9322916666666666,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 6
+          }
+        },
+        "Japan": {
+          "all": {
+            "comparisons": 1626,
+            "median_of_stock_p95": 0.004056800718276719,
+            "p50": 0.0006540959452037949,
+            "p75": 0.011849172267091158,
+            "p90": 0.07176250157477625,
+            "p95": 0.15953854736014003,
+            "p99": 0.31717199300697435,
+            "share_at_or_above": {
+              "10pct": 0.08425584255842558,
+              "20pct": 0.055350553505535055,
+              "30pct": 0.03567035670356704
+            },
+            "share_exactly_zero": 0.42558425584255843,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.13793103448275862,
+            "stocks": 29
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 1144,
+              "median_of_stock_p95": 0.04494430209278181,
+              "p50": 0.0007013344487408241,
+              "p75": 0.015854751324171266,
+              "p90": 0.07315127467621131,
+              "p95": 0.14121931770935192,
+              "p99": 0.23547750808484172,
+              "share_at_or_above": {
+                "10pct": 0.08041958041958042,
+                "20pct": 0.04195804195804196,
+                "30pct": 0.02097902097902098
+              },
+              "share_exactly_zero": 0.4659090909090909,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.15384615384615385,
+              "stocks": 13
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 1144,
+              "median_of_stock_p95": 0.04494430209278181,
+              "p50": 0.0007013344487408241,
+              "p75": 0.015854751324171266,
+              "p90": 0.07315127467621131,
+              "p95": 0.14121931770935192,
+              "p99": 0.23547750808484172,
+              "share_at_or_above": {
+                "10pct": 0.08041958041958042,
+                "20pct": 0.04195804195804196,
+                "30pct": 0.02097902097902098
+              },
+              "share_exactly_zero": 0.4659090909090909,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.15384615384615385,
+              "stocks": 13
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1626,
+            "median_of_stock_p95": 0.004056800718276719,
+            "p50": 0.0006540959452037949,
+            "p75": 0.011849172267091158,
+            "p90": 0.07176250157477625,
+            "p95": 0.15953854736014003,
+            "p99": 0.31717199300697435,
+            "share_at_or_above": {
+              "10pct": 0.08425584255842558,
+              "20pct": 0.055350553505535055,
+              "30pct": 0.03567035670356704
+            },
+            "share_exactly_zero": 0.42558425584255843,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.13793103448275862,
+            "stocks": 29
+          }
+        },
+        "Mediterranean-Black Sea": {
+          "all": {
+            "comparisons": 1349,
+            "median_of_stock_p95": 0.18825245507109672,
+            "p50": 0.03824255707811949,
+            "p75": 0.11338801793872968,
+            "p90": 0.20643945612879866,
+            "p95": 0.27246995253109013,
+            "p99": 0.36101506880694023,
+            "share_at_or_above": {
+              "10pct": 0.3202372127501853,
+              "20pct": 0.16456634544106746,
+              "30pct": 0.09933283914010378
+            },
+            "share_exactly_zero": 0.0904373610081542,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.6764705882352942,
+            "stocks": 34
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 42,
+              "median_of_stock_p95": 0.3326355780874131,
+              "p50": 0.08170339463492884,
+              "p75": 0.1563006085554516,
+              "p90": 0.2808988490074478,
+              "p95": 0.353352378945923,
+              "p99": 0.3694313877322635,
+              "share_at_or_above": {
+                "10pct": 0.47619047619047616,
+                "20pct": 0.2619047619047619,
+                "30pct": 0.16666666666666666
+              },
+              "share_exactly_zero": 0.09523809523809523,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 42,
+              "median_of_stock_p95": 0.3326355780874131,
+              "p50": 0.08170339463492884,
+              "p75": 0.1563006085554516,
+              "p90": 0.2808988490074478,
+              "p95": 0.353352378945923,
+              "p99": 0.3694313877322635,
+              "share_at_or_above": {
+                "10pct": 0.47619047619047616,
+                "20pct": 0.2619047619047619,
+                "30pct": 0.16666666666666666
+              },
+              "share_exactly_zero": 0.09523809523809523,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1349,
+            "median_of_stock_p95": 0.18825245507109672,
+            "p50": 0.03824255707811949,
+            "p75": 0.11338801793872968,
+            "p90": 0.20643945612879866,
+            "p95": 0.27246995253109013,
+            "p99": 0.36101506880694023,
+            "share_at_or_above": {
+              "10pct": 0.3202372127501853,
+              "20pct": 0.16456634544106746,
+              "30pct": 0.09933283914010378
+            },
+            "share_exactly_zero": 0.0904373610081542,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.6764705882352942,
+            "stocks": 34
+          }
+        },
+        "New Zealand": {
+          "all": {
+            "comparisons": 3100,
+            "median_of_stock_p95": 0.14688169689119543,
+            "p50": 0.006912479287147576,
+            "p75": 0.05863042594074513,
+            "p90": 0.16405623543093692,
+            "p95": 0.24597502809107824,
+            "p99": 0.4450393335278369,
+            "share_at_or_above": {
+              "10pct": 0.19096774193548388,
+              "20pct": 0.1064516129032258,
+              "30pct": 0.0703225806451613
+            },
+            "share_exactly_zero": 0.277741935483871,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.45454545454545453,
+            "stocks": 33
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 2549,
+              "median_of_stock_p95": 0.14688169689119543,
+              "p50": 0.0028556761708820374,
+              "p75": 0.053139692171333616,
+              "p90": 0.15155329703527354,
+              "p95": 0.24340537211606128,
+              "p99": 0.4533567562268203,
+              "share_at_or_above": {
+                "10pct": 0.1777167516673205,
+                "20pct": 0.09925460965084347,
+                "30pct": 0.06865437426441742
+              },
+              "share_exactly_zero": 0.32561788936837976,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.43478260869565216,
+              "stocks": 23
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 2549,
+              "median_of_stock_p95": 0.14688169689119543,
+              "p50": 0.0028556761708820374,
+              "p75": 0.053139692171333616,
+              "p90": 0.15155329703527354,
+              "p95": 0.24340537211606128,
+              "p99": 0.4533567562268203,
+              "share_at_or_above": {
+                "10pct": 0.1777167516673205,
+                "20pct": 0.09925460965084347,
+                "30pct": 0.06865437426441742
+              },
+              "share_exactly_zero": 0.32561788936837976,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.43478260869565216,
+              "stocks": 23
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 3100,
+            "median_of_stock_p95": 0.14688169689119543,
+            "p50": 0.006912479287147576,
+            "p75": 0.05863042594074513,
+            "p90": 0.16405623543093692,
+            "p95": 0.24597502809107824,
+            "p99": 0.4450393335278369,
+            "share_at_or_above": {
+              "10pct": 0.19096774193548388,
+              "20pct": 0.1064516129032258,
+              "30pct": 0.0703225806451613
+            },
+            "share_exactly_zero": 0.277741935483871,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.45454545454545453,
+            "stocks": 33
+          }
+        },
+        "Other": {
+          "all": {
+            "comparisons": 261,
+            "median_of_stock_p95": 0.16243526754014373,
+            "p50": 0.002534890193217051,
+            "p75": 0.0131369628319638,
+            "p90": 0.08788101958339971,
+            "p95": 0.17565322840842415,
+            "p99": 0.29345531483278203,
+            "share_at_or_above": {
+              "10pct": 0.10727969348659004,
+              "20pct": 0.06896551724137931,
+              "30pct": 0.03065134099616858
+            },
+            "share_exactly_zero": 0.4482758620689655,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.6666666666666666,
+            "stocks": 3
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 261,
+              "median_of_stock_p95": 0.16243526754014373,
+              "p50": 0.002534890193217051,
+              "p75": 0.0131369628319638,
+              "p90": 0.08788101958339971,
+              "p95": 0.17565322840842415,
+              "p99": 0.29345531483278203,
+              "share_at_or_above": {
+                "10pct": 0.10727969348659004,
+                "20pct": 0.06896551724137931,
+                "30pct": 0.03065134099616858
+              },
+              "share_exactly_zero": 0.4482758620689655,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.6666666666666666,
+              "stocks": 3
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 261,
+              "median_of_stock_p95": 0.16243526754014373,
+              "p50": 0.002534890193217051,
+              "p75": 0.0131369628319638,
+              "p90": 0.08788101958339971,
+              "p95": 0.17565322840842415,
+              "p99": 0.29345531483278203,
+              "share_at_or_above": {
+                "10pct": 0.10727969348659004,
+                "20pct": 0.06896551724137931,
+                "30pct": 0.03065134099616858
+              },
+              "share_exactly_zero": 0.4482758620689655,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.6666666666666666,
+              "stocks": 3
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 261,
+            "median_of_stock_p95": 0.16243526754014373,
+            "p50": 0.002534890193217051,
+            "p75": 0.0131369628319638,
+            "p90": 0.08788101958339971,
+            "p95": 0.17565322840842415,
+            "p99": 0.29345531483278203,
+            "share_at_or_above": {
+              "10pct": 0.10727969348659004,
+              "20pct": 0.06896551724137931,
+              "30pct": 0.03065134099616858
+            },
+            "share_exactly_zero": 0.4482758620689655,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.6666666666666666,
+            "stocks": 3
+          }
+        },
+        "Pacific Ocean": {
+          "all": {
+            "comparisons": 731,
+            "median_of_stock_p95": 0.23958054201781323,
+            "p50": 0.03783053315579107,
+            "p75": 0.11979771277645904,
+            "p90": 0.2140059568796074,
+            "p95": 0.2479195099134618,
+            "p99": 0.3332472848046187,
+            "share_at_or_above": {
+              "10pct": 0.3378932968536252,
+              "20pct": 0.18604651162790697,
+              "30pct": 0.11354309165526676
+            },
+            "share_exactly_zero": 0.3023255813953488,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7,
+            "stocks": 10
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 731,
+              "median_of_stock_p95": 0.23958054201781323,
+              "p50": 0.03783053315579107,
+              "p75": 0.11979771277645904,
+              "p90": 0.2140059568796074,
+              "p95": 0.2479195099134618,
+              "p99": 0.3332472848046187,
+              "share_at_or_above": {
+                "10pct": 0.3378932968536252,
+                "20pct": 0.18604651162790697,
+                "30pct": 0.11354309165526676
+              },
+              "share_exactly_zero": 0.3023255813953488,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7,
+              "stocks": 10
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 731,
+              "median_of_stock_p95": 0.23958054201781323,
+              "p50": 0.03783053315579107,
+              "p75": 0.11979771277645904,
+              "p90": 0.2140059568796074,
+              "p95": 0.2479195099134618,
+              "p99": 0.3332472848046187,
+              "share_at_or_above": {
+                "10pct": 0.3378932968536252,
+                "20pct": 0.18604651162790697,
+                "30pct": 0.11354309165526676
+              },
+              "share_exactly_zero": 0.3023255813953488,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7,
+              "stocks": 10
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 731,
+            "median_of_stock_p95": 0.23958054201781323,
+            "p50": 0.03783053315579107,
+            "p75": 0.11979771277645904,
+            "p90": 0.2140059568796074,
+            "p95": 0.2479195099134618,
+            "p99": 0.3332472848046187,
+            "share_at_or_above": {
+              "10pct": 0.3378932968536252,
+              "20pct": 0.18604651162790697,
+              "30pct": 0.11354309165526676
+            },
+            "share_exactly_zero": 0.3023255813953488,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7,
+            "stocks": 10
+          }
+        },
+        "South America": {
+          "all": {
+            "comparisons": 530,
+            "median_of_stock_p95": 0.034571467371225004,
+            "p50": 0.0007699185177634923,
+            "p75": 0.005066669683763876,
+            "p90": 0.05153029558957684,
+            "p95": 0.2184778366033159,
+            "p99": 0.6971870961331583,
+            "share_at_or_above": {
+              "10pct": 0.0830188679245283,
+              "20pct": 0.062264150943396226,
+              "30pct": 0.05471698113207547
+            },
+            "share_exactly_zero": 0.2528301886792453,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.1111111111111111,
+            "stocks": 9
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 530,
+              "median_of_stock_p95": 0.034571467371225004,
+              "p50": 0.0007699185177634923,
+              "p75": 0.005066669683763876,
+              "p90": 0.05153029558957684,
+              "p95": 0.2184778366033159,
+              "p99": 0.6971870961331583,
+              "share_at_or_above": {
+                "10pct": 0.0830188679245283,
+                "20pct": 0.062264150943396226,
+                "30pct": 0.05471698113207547
+              },
+              "share_exactly_zero": 0.2528301886792453,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.1111111111111111,
+              "stocks": 9
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 530,
+              "median_of_stock_p95": 0.034571467371225004,
+              "p50": 0.0007699185177634923,
+              "p75": 0.005066669683763876,
+              "p90": 0.05153029558957684,
+              "p95": 0.2184778366033159,
+              "p99": 0.6971870961331583,
+              "share_at_or_above": {
+                "10pct": 0.0830188679245283,
+                "20pct": 0.062264150943396226,
+                "30pct": 0.05471698113207547
+              },
+              "share_exactly_zero": 0.2528301886792453,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.1111111111111111,
+              "stocks": 9
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 530,
+            "median_of_stock_p95": 0.034571467371225004,
+            "p50": 0.0007699185177634923,
+            "p75": 0.005066669683763876,
+            "p90": 0.05153029558957684,
+            "p95": 0.2184778366033159,
+            "p99": 0.6971870961331583,
+            "share_at_or_above": {
+              "10pct": 0.0830188679245283,
+              "20pct": 0.062264150943396226,
+              "30pct": 0.05471698113207547
+            },
+            "share_exactly_zero": 0.2528301886792453,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.1111111111111111,
+            "stocks": 9
+          }
+        },
+        "Southern Africa": {
+          "all": {
+            "comparisons": 1414,
+            "median_of_stock_p95": 0.09189602428890468,
+            "p50": 0.004907646436114226,
+            "p75": 0.03396760638596589,
+            "p90": 0.1094870342367738,
+            "p95": 0.14401383854122662,
+            "p99": 0.39189717705063787,
+            "share_at_or_above": {
+              "10pct": 0.15487977369165487,
+              "20pct": 0.04738330975954738,
+              "30pct": 0.028995756718528994
+            },
+            "share_exactly_zero": 0.22842998585572843,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2857142857142857,
+            "stocks": 14
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 697,
+              "median_of_stock_p95": 0.041572462335257965,
+              "p50": 0.00349031260815228,
+              "p75": 0.04463090672376207,
+              "p90": 0.107563768154725,
+              "p95": 0.11280993217921997,
+              "p99": 0.16469539297777322,
+              "share_at_or_above": {
+                "10pct": 0.1793400286944046,
+                "20pct": 0.01291248206599713,
+                "30pct": 0.00860832137733142
+              },
+              "share_exactly_zero": 0.2682926829268293,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 6
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 697,
+              "median_of_stock_p95": 0.041572462335257965,
+              "p50": 0.00349031260815228,
+              "p75": 0.04463090672376207,
+              "p90": 0.107563768154725,
+              "p95": 0.11280993217921997,
+              "p99": 0.16469539297777322,
+              "share_at_or_above": {
+                "10pct": 0.1793400286944046,
+                "20pct": 0.01291248206599713,
+                "30pct": 0.00860832137733142
+              },
+              "share_exactly_zero": 0.2682926829268293,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 6
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1414,
+            "median_of_stock_p95": 0.09189602428890468,
+            "p50": 0.004907646436114226,
+            "p75": 0.03396760638596589,
+            "p90": 0.1094870342367738,
+            "p95": 0.14401383854122662,
+            "p99": 0.39189717705063787,
+            "share_at_or_above": {
+              "10pct": 0.15487977369165487,
+              "20pct": 0.04738330975954738,
+              "30pct": 0.028995756718528994
+            },
+            "share_exactly_zero": 0.22842998585572843,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2857142857142857,
+            "stocks": 14
+          }
+        },
+        "US Alaska": {
+          "all": {
+            "comparisons": 24849,
+            "median_of_stock_p95": 0.048278275595519005,
+            "p50": 0.0006912345137889755,
+            "p75": 0.0038599960758443496,
+            "p90": 0.04872628580792753,
+            "p95": 0.1495897745618449,
+            "p99": 0.43907991573389554,
+            "share_at_or_above": {
+              "10pct": 0.0698619662763089,
+              "20pct": 0.04933800152923659,
+              "30pct": 0.037426053362308344
+            },
+            "share_exactly_zero": 0.3323272566300455,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2916666666666667,
+            "stocks": 48
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 23246,
+              "median_of_stock_p95": 0.05952887843371313,
+              "p50": 0.0007284544473049313,
+              "p75": 0.003928414153049266,
+              "p90": 0.04745944561417836,
+              "p95": 0.1415475024434229,
+              "p99": 0.44112430474309944,
+              "share_at_or_above": {
+                "10pct": 0.06822679170609998,
+                "20pct": 0.04762109610255528,
+                "30pct": 0.03592015830680547
+              },
+              "share_exactly_zero": 0.31743095586337433,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3142857142857143,
+              "stocks": 35
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 23246,
+              "median_of_stock_p95": 0.05952887843371313,
+              "p50": 0.0007284544473049313,
+              "p75": 0.003928414153049266,
+              "p90": 0.04745944561417836,
+              "p95": 0.1415475024434229,
+              "p99": 0.44112430474309944,
+              "share_at_or_above": {
+                "10pct": 0.06822679170609998,
+                "20pct": 0.04762109610255528,
+                "30pct": 0.03592015830680547
+              },
+              "share_exactly_zero": 0.31743095586337433,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3142857142857143,
+              "stocks": 35
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 24849,
+            "median_of_stock_p95": 0.048278275595519005,
+            "p50": 0.0006912345137889755,
+            "p75": 0.0038599960758443496,
+            "p90": 0.04872628580792753,
+            "p95": 0.1495897745618449,
+            "p99": 0.43907991573389554,
+            "share_at_or_above": {
+              "10pct": 0.0698619662763089,
+              "20pct": 0.04933800152923659,
+              "30pct": 0.037426053362308344
+            },
+            "share_exactly_zero": 0.3323272566300455,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2916666666666667,
+            "stocks": 48
+          }
+        },
+        "US East Coast": {
+          "all": {
+            "comparisons": 11259,
+            "median_of_stock_p95": 0.1304583869144617,
+            "p50": 0.0020677130835996,
+            "p75": 0.03522946836638771,
+            "p90": 0.11693307413392698,
+            "p95": 0.18517729250555115,
+            "p99": 0.3768225285440199,
+            "share_at_or_above": {
+              "10pct": 0.1341149302779998,
+              "20pct": 0.0649258371080913,
+              "30pct": 0.04209965361044498
+            },
+            "share_exactly_zero": 0.28776978417266186,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4090909090909091,
+            "stocks": 44
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 6803,
+              "median_of_stock_p95": 0.1304583869144617,
+              "p50": 0.002671997745866458,
+              "p75": 0.04150903379446785,
+              "p90": 0.1146367351371025,
+              "p95": 0.17008219221427046,
+              "p99": 0.36421013181415895,
+              "share_at_or_above": {
+                "10pct": 0.1359694252535646,
+                "20pct": 0.05967955313832133,
+                "30pct": 0.03571953549904454
+              },
+              "share_exactly_zero": 0.2256357489342937,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 24
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 6803,
+              "median_of_stock_p95": 0.1304583869144617,
+              "p50": 0.002671997745866458,
+              "p75": 0.04150903379446785,
+              "p90": 0.1146367351371025,
+              "p95": 0.17008219221427046,
+              "p99": 0.36421013181415895,
+              "share_at_or_above": {
+                "10pct": 0.1359694252535646,
+                "20pct": 0.05967955313832133,
+                "30pct": 0.03571953549904454
+              },
+              "share_exactly_zero": 0.2256357489342937,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 24
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 11259,
+            "median_of_stock_p95": 0.1304583869144617,
+            "p50": 0.0020677130835996,
+            "p75": 0.03522946836638771,
+            "p90": 0.11693307413392698,
+            "p95": 0.18517729250555115,
+            "p99": 0.3768225285440199,
+            "share_at_or_above": {
+              "10pct": 0.1341149302779998,
+              "20pct": 0.0649258371080913,
+              "30pct": 0.04209965361044498
+            },
+            "share_exactly_zero": 0.28776978417266186,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4090909090909091,
+            "stocks": 44
+          }
+        },
+        "US Southeast and Gulf": {
+          "all": {
+            "comparisons": 1672,
+            "median_of_stock_p95": 0.2770725875006624,
+            "p50": 0.011430582034797951,
+            "p75": 0.11211935710916698,
+            "p90": 0.3145847914252535,
+            "p95": 0.4198959547211944,
+            "p99": 0.5651325304988927,
+            "share_at_or_above": {
+              "10pct": 0.28827751196172247,
+              "20pct": 0.19198564593301434,
+              "30pct": 0.145933014354067
+            },
+            "share_exactly_zero": 0.09449760765550239,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7857142857142857,
+            "stocks": 14
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 1639,
+              "median_of_stock_p95": 0.23352019338508623,
+              "p50": 0.010300080755047665,
+              "p75": 0.10279177655640326,
+              "p90": 0.30840272163238086,
+              "p95": 0.41315005321001996,
+              "p99": 0.5627043989137307,
+              "share_at_or_above": {
+                "10pct": 0.2769981696156193,
+                "20pct": 0.18181818181818182,
+                "30pct": 0.13849908480780965
+              },
+              "share_exactly_zero": 0.09579011592434411,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7692307692307693,
+              "stocks": 13
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 1639,
+              "median_of_stock_p95": 0.23352019338508623,
+              "p50": 0.010300080755047665,
+              "p75": 0.10279177655640326,
+              "p90": 0.30840272163238086,
+              "p95": 0.41315005321001996,
+              "p99": 0.5627043989137307,
+              "share_at_or_above": {
+                "10pct": 0.2769981696156193,
+                "20pct": 0.18181818181818182,
+                "30pct": 0.13849908480780965
+              },
+              "share_exactly_zero": 0.09579011592434411,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7692307692307693,
+              "stocks": 13
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1672,
+            "median_of_stock_p95": 0.2770725875006624,
+            "p50": 0.011430582034797951,
+            "p75": 0.11211935710916698,
+            "p90": 0.3145847914252535,
+            "p95": 0.4198959547211944,
+            "p99": 0.5651325304988927,
+            "share_at_or_above": {
+              "10pct": 0.28827751196172247,
+              "20pct": 0.19198564593301434,
+              "30pct": 0.145933014354067
+            },
+            "share_exactly_zero": 0.09449760765550239,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7857142857142857,
+            "stocks": 14
+          }
+        },
+        "US West Coast": {
+          "all": {
+            "comparisons": 9186,
+            "median_of_stock_p95": 0.2770797277240098,
+            "p50": 0.00938974100376963,
+            "p75": 0.08919595890001053,
+            "p90": 0.26760022641350445,
+            "p95": 0.3967386694805193,
+            "p99": 0.7112968409416909,
+            "share_at_or_above": {
+              "10pct": 0.25146962769431747,
+              "20pct": 0.18408447637709557,
+              "30pct": 0.13672980622686698
+            },
+            "share_exactly_zero": 0.2111909427389506,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7058823529411765,
+            "stocks": 34
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 8349,
+              "median_of_stock_p95": 0.2909139812229595,
+              "p50": 0.010866919660153386,
+              "p75": 0.10096384550482328,
+              "p90": 0.27624924113179966,
+              "p95": 0.40457142123808887,
+              "p99": 0.7269918618069432,
+              "share_at_or_above": {
+                "10pct": 0.2673374056773266,
+                "20pct": 0.1965504850880345,
+                "30pct": 0.1454066355252126
+              },
+              "share_exactly_zero": 0.2082884177745838,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7586206896551724,
+              "stocks": 29
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 8349,
+              "median_of_stock_p95": 0.2909139812229595,
+              "p50": 0.010866919660153386,
+              "p75": 0.10096384550482328,
+              "p90": 0.27624924113179966,
+              "p95": 0.40457142123808887,
+              "p99": 0.7269918618069432,
+              "share_at_or_above": {
+                "10pct": 0.2673374056773266,
+                "20pct": 0.1965504850880345,
+                "30pct": 0.1454066355252126
+              },
+              "share_exactly_zero": 0.2082884177745838,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7586206896551724,
+              "stocks": 29
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 9186,
+            "median_of_stock_p95": 0.2770797277240098,
+            "p50": 0.00938974100376963,
+            "p75": 0.08919595890001053,
+            "p90": 0.26760022641350445,
+            "p95": 0.3967386694805193,
+            "p99": 0.7112968409416909,
+            "share_at_or_above": {
+              "10pct": 0.25146962769431747,
+              "20pct": 0.18408447637709557,
+              "30pct": 0.13672980622686698
+            },
+            "share_exactly_zero": 0.2111909427389506,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7058823529411765,
+            "stocks": 34
+          }
+        },
+        "West Africa": {
+          "all": {
+            "comparisons": 1322,
+            "median_of_stock_p95": 0.019587479120379295,
+            "p50": 0.00023877778728375717,
+            "p75": 0.015344689868602901,
+            "p90": 0.20845301896380256,
+            "p95": 0.3129880127900081,
+            "p99": 0.5777468479723196,
+            "share_at_or_above": {
+              "10pct": 0.15052950075642965,
+              "20pct": 0.12632375189107414,
+              "30pct": 0.10136157337367625
+            },
+            "share_exactly_zero": 0.44402420574886536,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4166666666666667,
+            "stocks": 12
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 0,
+              "median_of_stock_p95": null,
+              "p50": null,
+              "p75": null,
+              "p90": null,
+              "p95": null,
+              "p99": null,
+              "share_at_or_above": {
+                "10pct": null,
+                "20pct": null,
+                "30pct": null
+              },
+              "share_exactly_zero": null,
+              "share_of_stocks_with_p95_at_or_above_20pct": null,
+              "stocks": 0
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 1322,
+            "median_of_stock_p95": 0.019587479120379295,
+            "p50": 0.00023877778728375717,
+            "p75": 0.015344689868602901,
+            "p90": 0.20845301896380256,
+            "p95": 0.3129880127900081,
+            "p99": 0.5777468479723196,
+            "share_at_or_above": {
+              "10pct": 0.15052950075642965,
+              "20pct": 0.12632375189107414,
+              "30pct": 0.10136157337367625
+            },
+            "share_exactly_zero": 0.44402420574886536,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4166666666666667,
+            "stocks": 12
+          }
+        },
+        "other_small_regions_pooled": {
+          "all": {
+            "comparisons": 11,
+            "median_of_stock_p95": 0.45528398937118286,
+            "p50": 0.1015454063750437,
+            "p75": 0.12332599831594443,
+            "p90": 0.2480235796890937,
+            "p95": 0.45528398937118286,
+            "p99": 0.6210923171168544,
+            "share_at_or_above": {
+              "10pct": 0.6363636363636364,
+              "20pct": 0.18181818181818182,
+              "30pct": 0.18181818181818182
+            },
+            "share_exactly_zero": 0.09090909090909091,
+            "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+            "stocks": 1
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 11,
+            "median_of_stock_p95": 0.45528398937118286,
+            "p50": 0.1015454063750437,
+            "p75": 0.12332599831594443,
+            "p90": 0.2480235796890937,
+            "p95": 0.45528398937118286,
+            "p99": 0.6210923171168544,
+            "share_at_or_above": {
+              "10pct": 0.6363636363636364,
+              "20pct": 0.18181818181818182,
+              "30pct": 0.18181818181818182
+            },
+            "share_exactly_zero": 0.09090909090909091,
+            "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+            "stocks": 1
+          }
+        }
+      },
+      "regions_pooled_small": [
+        "US Hawaii"
+      ]
+    },
+    "TL": {
+      "overall": {
+        "all": {
+          "comparisons": 130475,
+          "median_of_stock_p95": 0.03033196269270578,
+          "p50": 0.0,
+          "p75": 0.0027409793361393045,
+          "p90": 0.050979412885379986,
+          "p95": 0.13165728298441878,
+          "p99": 0.3588164420137263,
+          "share_at_or_above": {
+            "10pct": 0.07091780034489366,
+            "20pct": 0.042031040429201,
+            "30pct": 0.028649166506993676
+          },
+          "share_exactly_zero": 0.536577888484384,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.26843657817109146,
+          "stocks": 339
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 130475,
+          "median_of_stock_p95": 0.03033196269270578,
+          "p50": 0.0,
+          "p75": 0.0027409793361393045,
+          "p90": 0.050979412885379986,
+          "p95": 0.13165728298441878,
+          "p99": 0.3588164420137263,
+          "share_at_or_above": {
+            "10pct": 0.07091780034489366,
+            "20pct": 0.042031040429201,
+            "30pct": 0.028649166506993676
+          },
+          "share_exactly_zero": 0.536577888484384,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.26843657817109146,
+          "stocks": 339
+        }
+      },
+      "panel_only": {
+        "all": {
+          "comparisons": 70128,
+          "median_of_stock_p95": 0.062330501560730736,
+          "p50": 0.0,
+          "p75": 0.004234976689300843,
+          "p90": 0.05462926677319918,
+          "p95": 0.11565840342442675,
+          "p99": 0.28140696352577793,
+          "share_at_or_above": {
+            "10pct": 0.06924480949121606,
+            "20pct": 0.03279717088751996,
+            "30pct": 0.018965320556696325
+          },
+          "share_exactly_zero": 0.5298882044261921,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.28205128205128205,
+          "stocks": 117
+        },
+        "unit_artifact_count": 0,
+        "unit_artifacts_removed": {
+          "comparisons": 70128,
+          "median_of_stock_p95": 0.062330501560730736,
+          "p50": 0.0,
+          "p75": 0.004234976689300843,
+          "p90": 0.05462926677319918,
+          "p95": 0.11565840342442675,
+          "p99": 0.28140696352577793,
+          "share_at_or_above": {
+            "10pct": 0.06924480949121606,
+            "20pct": 0.03279717088751996,
+            "30pct": 0.018965320556696325
+          },
+          "share_exactly_zero": 0.5298882044261921,
+          "share_of_stocks_with_p95_at_or_above_20pct": 0.28205128205128205,
+          "stocks": 117
+        }
+      },
+      "regions": {
+        "Atlantic Ocean": {
+          "all": {
+            "comparisons": 321,
+            "median_of_stock_p95": 0.06174175056758937,
+            "p50": 0.0014384890023093422,
+            "p75": 0.004042192972657627,
+            "p90": 0.029107957734815258,
+            "p95": 0.05544140826628833,
+            "p99": 0.13078153637907006,
+            "share_at_or_above": {
+              "10pct": 0.018691588785046728,
+              "20pct": 0.006230529595015576,
+              "30pct": 0.003115264797507788
+            },
+            "share_exactly_zero": 0.0778816199376947,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 5
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 321,
+              "median_of_stock_p95": 0.06174175056758937,
+              "p50": 0.0014384890023093422,
+              "p75": 0.004042192972657627,
+              "p90": 0.029107957734815258,
+              "p95": 0.05544140826628833,
+              "p99": 0.13078153637907006,
+              "share_at_or_above": {
+                "10pct": 0.018691588785046728,
+                "20pct": 0.006230529595015576,
+                "30pct": 0.003115264797507788
+              },
+              "share_exactly_zero": 0.0778816199376947,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 5
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 321,
+              "median_of_stock_p95": 0.06174175056758937,
+              "p50": 0.0014384890023093422,
+              "p75": 0.004042192972657627,
+              "p90": 0.029107957734815258,
+              "p95": 0.05544140826628833,
+              "p99": 0.13078153637907006,
+              "share_at_or_above": {
+                "10pct": 0.018691588785046728,
+                "20pct": 0.006230529595015576,
+                "30pct": 0.003115264797507788
+              },
+              "share_exactly_zero": 0.0778816199376947,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 5
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 321,
+            "median_of_stock_p95": 0.06174175056758937,
+            "p50": 0.0014384890023093422,
+            "p75": 0.004042192972657627,
+            "p90": 0.029107957734815258,
+            "p95": 0.05544140826628833,
+            "p99": 0.13078153637907006,
+            "share_at_or_above": {
+              "10pct": 0.018691588785046728,
+              "20pct": 0.006230529595015576,
+              "30pct": 0.003115264797507788
+            },
+            "share_exactly_zero": 0.0778816199376947,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+            "stocks": 5
+          }
+        },
+        "Australia": {
+          "all": {
+            "comparisons": 724,
+            "median_of_stock_p95": 0.008190630796349371,
+            "p50": 0.0008948469127322375,
+            "p75": 0.008403411215468833,
+            "p90": 0.13886780320819722,
+            "p95": 0.15244934568377033,
+            "p99": 0.22304011238491311,
+            "share_at_or_above": {
+              "10pct": 0.13535911602209943,
+              "20pct": 0.027624309392265192,
+              "30pct": 0.013812154696132596
+            },
+            "share_exactly_zero": 0.3798342541436464,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.07142857142857142,
+            "stocks": 14
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 652,
+              "median_of_stock_p95": 0.013423898646370551,
+              "p50": 0.0009087641001997775,
+              "p75": 0.011954331964909425,
+              "p90": 0.14257301404173944,
+              "p95": 0.15244934568377033,
+              "p99": 0.22985121532319555,
+              "share_at_or_above": {
+                "10pct": 0.15030674846625766,
+                "20pct": 0.03067484662576687,
+                "30pct": 0.015337423312883436
+              },
+              "share_exactly_zero": 0.4217791411042945,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.08333333333333333,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 652,
+              "median_of_stock_p95": 0.013423898646370551,
+              "p50": 0.0009087641001997775,
+              "p75": 0.011954331964909425,
+              "p90": 0.14257301404173944,
+              "p95": 0.15244934568377033,
+              "p99": 0.22985121532319555,
+              "share_at_or_above": {
+                "10pct": 0.15030674846625766,
+                "20pct": 0.03067484662576687,
+                "30pct": 0.015337423312883436
+              },
+              "share_exactly_zero": 0.4217791411042945,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.08333333333333333,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 724,
+            "median_of_stock_p95": 0.008190630796349371,
+            "p50": 0.0008948469127322375,
+            "p75": 0.008403411215468833,
+            "p90": 0.13886780320819722,
+            "p95": 0.15244934568377033,
+            "p99": 0.22304011238491311,
+            "share_at_or_above": {
+              "10pct": 0.13535911602209943,
+              "20pct": 0.027624309392265192,
+              "30pct": 0.013812154696132596
+            },
+            "share_exactly_zero": 0.3798342541436464,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.07142857142857142,
+            "stocks": 14
+          }
+        },
+        "Canada East Coast": {
+          "all": {
+            "comparisons": 2851,
+            "median_of_stock_p95": 0.1234592786243192,
+            "p50": 0.010259633271344971,
+            "p75": 0.05497568474885098,
+            "p90": 0.2126475170158362,
+            "p95": 0.33257275016004506,
+            "p99": 0.5537371084398053,
+            "share_at_or_above": {
+              "10pct": 0.18204138898632058,
+              "20pct": 0.1269729919326552,
+              "30pct": 0.10242020343739039
+            },
+            "share_exactly_zero": 0.15608558400561207,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4411764705882353,
+            "stocks": 34
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 207,
+              "median_of_stock_p95": 0.10253756730536678,
+              "p50": 0.009102024578439259,
+              "p75": 0.02793355944183915,
+              "p90": 0.05907124370427257,
+              "p95": 0.08732755407821327,
+              "p99": 0.16664451806143413,
+              "share_at_or_above": {
+                "10pct": 0.05314009661835749,
+                "20pct": 0.01932367149758454,
+                "30pct": 0.004830917874396135
+              },
+              "share_exactly_zero": 0.014492753623188406,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 207,
+              "median_of_stock_p95": 0.10253756730536678,
+              "p50": 0.009102024578439259,
+              "p75": 0.02793355944183915,
+              "p90": 0.05907124370427257,
+              "p95": 0.08732755407821327,
+              "p99": 0.16664451806143413,
+              "share_at_or_above": {
+                "10pct": 0.05314009661835749,
+                "20pct": 0.01932367149758454,
+                "30pct": 0.004830917874396135
+              },
+              "share_exactly_zero": 0.014492753623188406,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 2851,
+            "median_of_stock_p95": 0.1234592786243192,
+            "p50": 0.010259633271344971,
+            "p75": 0.05497568474885098,
+            "p90": 0.2126475170158362,
+            "p95": 0.33257275016004506,
+            "p99": 0.5537371084398053,
+            "share_at_or_above": {
+              "10pct": 0.18204138898632058,
+              "20pct": 0.1269729919326552,
+              "30pct": 0.10242020343739039
+            },
+            "share_exactly_zero": 0.15608558400561207,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.4411764705882353,
+            "stocks": 34
+          }
+        },
+        "Canada West Coast": {
+          "all": {
+            "comparisons": 224,
+            "median_of_stock_p95": 0.10265695178956155,
+            "p50": 0.0005644954035052843,
+            "p75": 0.022054444039159696,
+            "p90": 0.07535888233645426,
+            "p95": 0.15017712786553836,
+            "p99": 0.2752129158266823,
+            "share_at_or_above": {
+              "10pct": 0.09821428571428571,
+              "20pct": 0.049107142857142856,
+              "30pct": 0.03125
+            },
+            "share_exactly_zero": 0.48660714285714285,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 90,
+              "median_of_stock_p95": 0.14393355220035,
+              "p50": 0.02269308225250809,
+              "p75": 0.058555695311876044,
+              "p90": 0.13599541835915832,
+              "p95": 0.22015925874992687,
+              "p99": 0.27282137909469173,
+              "share_at_or_above": {
+                "10pct": 0.17777777777777778,
+                "20pct": 0.08888888888888889,
+                "30pct": 0.05555555555555555
+              },
+              "share_exactly_zero": 0.022222222222222223,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.5,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 90,
+              "median_of_stock_p95": 0.14393355220035,
+              "p50": 0.02269308225250809,
+              "p75": 0.058555695311876044,
+              "p90": 0.13599541835915832,
+              "p95": 0.22015925874992687,
+              "p99": 0.27282137909469173,
+              "share_at_or_above": {
+                "10pct": 0.17777777777777778,
+                "20pct": 0.08888888888888889,
+                "30pct": 0.05555555555555555
+              },
+              "share_exactly_zero": 0.022222222222222223,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.5,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 224,
+            "median_of_stock_p95": 0.10265695178956155,
+            "p50": 0.0005644954035052843,
+            "p75": 0.022054444039159696,
+            "p90": 0.07535888233645426,
+            "p95": 0.15017712786553836,
+            "p99": 0.2752129158266823,
+            "share_at_or_above": {
+              "10pct": 0.09821428571428571,
+              "20pct": 0.049107142857142856,
+              "30pct": 0.03125
+            },
+            "share_exactly_zero": 0.48660714285714285,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          }
+        },
+        "Europe non EU": {
+          "all": {
+            "comparisons": 26290,
+            "median_of_stock_p95": 0.0072532682664535365,
+            "p50": 0.0,
+            "p75": 0.0009082549707416102,
+            "p90": 0.004811414290525077,
+            "p95": 0.014479247129503447,
+            "p99": 0.11643041446306919,
+            "share_at_or_above": {
+              "10pct": 0.01209585393685812,
+              "20pct": 0.008101939901103082,
+              "30pct": 0.006504374286801065
+            },
+            "share_exactly_zero": 0.5563712438189425,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.10714285714285714,
+            "stocks": 28
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 16264,
+              "median_of_stock_p95": 0.01285314356475339,
+              "p50": 0.0,
+              "p75": 0.000992706711190054,
+              "p90": 0.005221055296735876,
+              "p95": 0.010869673412973976,
+              "p99": 0.08799616610279697,
+              "share_at_or_above": {
+                "10pct": 0.01014510575504181,
+                "20pct": 0.006394490900147565,
+                "30pct": 0.005656665027053615
+              },
+              "share_exactly_zero": 0.55853418593212,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.08333333333333333,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 16264,
+              "median_of_stock_p95": 0.01285314356475339,
+              "p50": 0.0,
+              "p75": 0.000992706711190054,
+              "p90": 0.005221055296735876,
+              "p95": 0.010869673412973976,
+              "p99": 0.08799616610279697,
+              "share_at_or_above": {
+                "10pct": 0.01014510575504181,
+                "20pct": 0.006394490900147565,
+                "30pct": 0.005656665027053615
+              },
+              "share_exactly_zero": 0.55853418593212,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.08333333333333333,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 26290,
+            "median_of_stock_p95": 0.0072532682664535365,
+            "p50": 0.0,
+            "p75": 0.0009082549707416102,
+            "p90": 0.004811414290525077,
+            "p95": 0.014479247129503447,
+            "p99": 0.11643041446306919,
+            "share_at_or_above": {
+              "10pct": 0.01209585393685812,
+              "20pct": 0.008101939901103082,
+              "30pct": 0.006504374286801065
+            },
+            "share_exactly_zero": 0.5563712438189425,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.10714285714285714,
+            "stocks": 28
+          }
+        },
+        "European Union": {
+          "all": {
+            "comparisons": 94423,
+            "median_of_stock_p95": 0.012448423380308264,
+            "p50": 0.0,
+            "p75": 0.002833995921222516,
+            "p90": 0.05915196636683227,
+            "p95": 0.14342265945249677,
+            "p99": 0.3718035283861313,
+            "share_at_or_above": {
+              "10pct": 0.07699395274456436,
+              "20pct": 0.045698611567097,
+              "30pct": 0.030426908698092624
+            },
+            "share_exactly_zero": 0.5608167501562119,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.21465968586387435,
+            "stocks": 191
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 49203,
+              "median_of_stock_p95": 0.05218640533338776,
+              "p50": 0.0,
+              "p75": 0.0066234031924305315,
+              "p90": 0.0642002076724782,
+              "p95": 0.12320410390459197,
+              "p99": 0.27211791830793636,
+              "share_at_or_above": {
+                "10pct": 0.07706847143466862,
+                "20pct": 0.035932768327134525,
+                "30pct": 0.01928744182265309
+              },
+              "share_exactly_zero": 0.550352620775156,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.20930232558139536,
+              "stocks": 43
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 49203,
+              "median_of_stock_p95": 0.05218640533338776,
+              "p50": 0.0,
+              "p75": 0.0066234031924305315,
+              "p90": 0.0642002076724782,
+              "p95": 0.12320410390459197,
+              "p99": 0.27211791830793636,
+              "share_at_or_above": {
+                "10pct": 0.07706847143466862,
+                "20pct": 0.035932768327134525,
+                "30pct": 0.01928744182265309
+              },
+              "share_exactly_zero": 0.550352620775156,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.20930232558139536,
+              "stocks": 43
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 94423,
+            "median_of_stock_p95": 0.012448423380308264,
+            "p50": 0.0,
+            "p75": 0.002833995921222516,
+            "p90": 0.05915196636683227,
+            "p95": 0.14342265945249677,
+            "p99": 0.3718035283861313,
+            "share_at_or_above": {
+              "10pct": 0.07699395274456436,
+              "20pct": 0.045698611567097,
+              "30pct": 0.030426908698092624
+            },
+            "share_exactly_zero": 0.5608167501562119,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.21465968586387435,
+            "stocks": 191
+          }
+        },
+        "Mediterranean-Black Sea": {
+          "all": {
+            "comparisons": 287,
+            "median_of_stock_p95": 0.052159759739683516,
+            "p50": 0.0007404665277493522,
+            "p75": 0.011048384920834868,
+            "p90": 0.08681037698403343,
+            "p95": 0.17690037089728924,
+            "p99": 0.32597533486658525,
+            "share_at_or_above": {
+              "10pct": 0.10104529616724739,
+              "20pct": 0.059233449477351915,
+              "30pct": 0.0313588850174216
+            },
+            "share_exactly_zero": 0.27526132404181186,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3,
+            "stocks": 10
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 129,
+              "median_of_stock_p95": 0.04890509225714775,
+              "p50": 0.0005386480065662749,
+              "p75": 0.0014838163513457108,
+              "p90": 0.0028644350742824372,
+              "p95": 0.006432122989576983,
+              "p99": 0.19527846621673123,
+              "share_at_or_above": {
+                "10pct": 0.03875968992248062,
+                "20pct": 0.031007751937984496,
+                "30pct": 0.007751937984496124
+              },
+              "share_exactly_zero": 0.20155038759689922,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 129,
+              "median_of_stock_p95": 0.04890509225714775,
+              "p50": 0.0005386480065662749,
+              "p75": 0.0014838163513457108,
+              "p90": 0.0028644350742824372,
+              "p95": 0.006432122989576983,
+              "p99": 0.19527846621673123,
+              "share_at_or_above": {
+                "10pct": 0.03875968992248062,
+                "20pct": 0.031007751937984496,
+                "30pct": 0.007751937984496124
+              },
+              "share_exactly_zero": 0.20155038759689922,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.0,
+              "stocks": 2
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 287,
+            "median_of_stock_p95": 0.052159759739683516,
+            "p50": 0.0007404665277493522,
+            "p75": 0.011048384920834868,
+            "p90": 0.08681037698403343,
+            "p95": 0.17690037089728924,
+            "p99": 0.32597533486658525,
+            "share_at_or_above": {
+              "10pct": 0.10104529616724739,
+              "20pct": 0.059233449477351915,
+              "30pct": 0.0313588850174216
+            },
+            "share_exactly_zero": 0.27526132404181186,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.3,
+            "stocks": 10
+          }
+        },
+        "New Zealand": {
+          "all": {
+            "comparisons": 874,
+            "median_of_stock_p95": 0.33160102433848815,
+            "p50": 0.03609947632745934,
+            "p75": 0.10782687561482612,
+            "p90": 0.22359905960468388,
+            "p95": 0.30911496229851704,
+            "p99": 0.5238991322572413,
+            "share_at_or_above": {
+              "10pct": 0.2951945080091533,
+              "20pct": 0.14988558352402745,
+              "30pct": 0.11098398169336385
+            },
+            "share_exactly_zero": 0.13958810068649885,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.8,
+            "stocks": 10
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 836,
+              "median_of_stock_p95": 0.2879050684135184,
+              "p50": 0.036260998755185306,
+              "p75": 0.10559099283191592,
+              "p90": 0.22011698515304387,
+              "p95": 0.30426809888213513,
+              "p99": 0.5270456639542178,
+              "share_at_or_above": {
+                "10pct": 0.29066985645933013,
+                "20pct": 0.145933014354067,
+                "30pct": 0.10526315789473684
+              },
+              "share_exactly_zero": 0.145933014354067,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7777777777777778,
+              "stocks": 9
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 836,
+              "median_of_stock_p95": 0.2879050684135184,
+              "p50": 0.036260998755185306,
+              "p75": 0.10559099283191592,
+              "p90": 0.22011698515304387,
+              "p95": 0.30426809888213513,
+              "p99": 0.5270456639542178,
+              "share_at_or_above": {
+                "10pct": 0.29066985645933013,
+                "20pct": 0.145933014354067,
+                "30pct": 0.10526315789473684
+              },
+              "share_exactly_zero": 0.145933014354067,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.7777777777777778,
+              "stocks": 9
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 874,
+            "median_of_stock_p95": 0.33160102433848815,
+            "p50": 0.03609947632745934,
+            "p75": 0.10782687561482612,
+            "p90": 0.22359905960468388,
+            "p95": 0.30911496229851704,
+            "p99": 0.5238991322572413,
+            "share_at_or_above": {
+              "10pct": 0.2951945080091533,
+              "20pct": 0.14988558352402745,
+              "30pct": 0.11098398169336385
+            },
+            "share_exactly_zero": 0.13958810068649885,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.8,
+            "stocks": 10
+          }
+        },
+        "Pacific Ocean": {
+          "all": {
+            "comparisons": 243,
+            "median_of_stock_p95": 0.008280681928751324,
+            "p50": 0.001558383414562861,
+            "p75": 0.008050335506180391,
+            "p90": 0.23886467217134116,
+            "p95": 0.33613802107777047,
+            "p99": 0.551173998133994,
+            "share_at_or_above": {
+              "10pct": 0.16872427983539096,
+              "20pct": 0.14814814814814814,
+              "30pct": 0.11522633744855967
+            },
+            "share_exactly_zero": 0.01646090534979424,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 243,
+              "median_of_stock_p95": 0.008280681928751324,
+              "p50": 0.001558383414562861,
+              "p75": 0.008050335506180391,
+              "p90": 0.23886467217134116,
+              "p95": 0.33613802107777047,
+              "p99": 0.551173998133994,
+              "share_at_or_above": {
+                "10pct": 0.16872427983539096,
+                "20pct": 0.14814814814814814,
+                "30pct": 0.11522633744855967
+              },
+              "share_exactly_zero": 0.01646090534979424,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+              "stocks": 4
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 243,
+              "median_of_stock_p95": 0.008280681928751324,
+              "p50": 0.001558383414562861,
+              "p75": 0.008050335506180391,
+              "p90": 0.23886467217134116,
+              "p95": 0.33613802107777047,
+              "p99": 0.551173998133994,
+              "share_at_or_above": {
+                "10pct": 0.16872427983539096,
+                "20pct": 0.14814814814814814,
+                "30pct": 0.11522633744855967
+              },
+              "share_exactly_zero": 0.01646090534979424,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+              "stocks": 4
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 243,
+            "median_of_stock_p95": 0.008280681928751324,
+            "p50": 0.001558383414562861,
+            "p75": 0.008050335506180391,
+            "p90": 0.23886467217134116,
+            "p95": 0.33613802107777047,
+            "p99": 0.551173998133994,
+            "share_at_or_above": {
+              "10pct": 0.16872427983539096,
+              "20pct": 0.14814814814814814,
+              "30pct": 0.11522633744855967
+            },
+            "share_exactly_zero": 0.01646090534979424,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.25,
+            "stocks": 4
+          }
+        },
+        "South America": {
+          "all": {
+            "comparisons": 958,
+            "median_of_stock_p95": 0.10479159035288516,
+            "p50": 0.01585600713120803,
+            "p75": 0.07925538654802046,
+            "p90": 0.20493549138586628,
+            "p95": 0.2804623305493473,
+            "p99": 0.4527883074238191,
+            "share_at_or_above": {
+              "10pct": 0.23903966597077245,
+              "20pct": 0.13778705636743216,
+              "30pct": 0.08977035490605428
+            },
+            "share_exactly_zero": 0.14926931106471816,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.46153846153846156,
+            "stocks": 13
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 833,
+              "median_of_stock_p95": 0.14453560306845273,
+              "p50": 0.021199504858752213,
+              "p75": 0.09155710089705534,
+              "p90": 0.20996962427986565,
+              "p95": 0.29995219558113617,
+              "p99": 0.4590389854412029,
+              "share_at_or_above": {
+                "10pct": 0.2605042016806723,
+                "20pct": 0.15126050420168066,
+                "30pct": 0.10084033613445378
+              },
+              "share_exactly_zero": 0.17046818727490998,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.5,
+              "stocks": 12
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 833,
+              "median_of_stock_p95": 0.14453560306845273,
+              "p50": 0.021199504858752213,
+              "p75": 0.09155710089705534,
+              "p90": 0.20996962427986565,
+              "p95": 0.29995219558113617,
+              "p99": 0.4590389854412029,
+              "share_at_or_above": {
+                "10pct": 0.2605042016806723,
+                "20pct": 0.15126050420168066,
+                "30pct": 0.10084033613445378
+              },
+              "share_exactly_zero": 0.17046818727490998,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.5,
+              "stocks": 12
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 958,
+            "median_of_stock_p95": 0.10479159035288516,
+            "p50": 0.01585600713120803,
+            "p75": 0.07925538654802046,
+            "p90": 0.20493549138586628,
+            "p95": 0.2804623305493473,
+            "p99": 0.4527883074238191,
+            "share_at_or_above": {
+              "10pct": 0.23903966597077245,
+              "20pct": 0.13778705636743216,
+              "30pct": 0.08977035490605428
+            },
+            "share_exactly_zero": 0.14926931106471816,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.46153846153846156,
+            "stocks": 13
+          }
+        },
+        "Southern Africa": {
+          "all": {
+            "comparisons": 2511,
+            "median_of_stock_p95": 0.0971189599838142,
+            "p50": 0.0014483973014168742,
+            "p75": 0.01941809793987569,
+            "p90": 0.10856514308710875,
+            "p95": 0.1742972793008296,
+            "p99": 0.3455233935830471,
+            "share_at_or_above": {
+              "10pct": 0.12903225806451613,
+              "20pct": 0.05973715651135006,
+              "30pct": 0.037037037037037035
+            },
+            "share_exactly_zero": 0.37873357228195936,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.42857142857142855,
+            "stocks": 14
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 775,
+              "median_of_stock_p95": 0.0971189599838142,
+              "p50": 0.0025525742972001097,
+              "p75": 0.0484051134944264,
+              "p90": 0.11227132280112961,
+              "p95": 0.12167108771283483,
+              "p99": 0.21141254476535887,
+              "share_at_or_above": {
+                "10pct": 0.1896774193548387,
+                "20pct": 0.03741935483870968,
+                "30pct": 0.01806451612903226
+              },
+              "share_exactly_zero": 0.30838709677419357,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 6
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 775,
+              "median_of_stock_p95": 0.0971189599838142,
+              "p50": 0.0025525742972001097,
+              "p75": 0.0484051134944264,
+              "p90": 0.11227132280112961,
+              "p95": 0.12167108771283483,
+              "p99": 0.21141254476535887,
+              "share_at_or_above": {
+                "10pct": 0.1896774193548387,
+                "20pct": 0.03741935483870968,
+                "30pct": 0.01806451612903226
+              },
+              "share_exactly_zero": 0.30838709677419357,
+              "share_of_stocks_with_p95_at_or_above_20pct": 0.3333333333333333,
+              "stocks": 6
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 2511,
+            "median_of_stock_p95": 0.0971189599838142,
+            "p50": 0.0014483973014168742,
+            "p75": 0.01941809793987569,
+            "p90": 0.10856514308710875,
+            "p95": 0.1742972793008296,
+            "p99": 0.3455233935830471,
+            "share_at_or_above": {
+              "10pct": 0.12903225806451613,
+              "20pct": 0.05973715651135006,
+              "30pct": 0.037037037037037035
+            },
+            "share_exactly_zero": 0.37873357228195936,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.42857142857142855,
+            "stocks": 14
+          }
+        },
+        "US East Coast": {
+          "all": {
+            "comparisons": 369,
+            "median_of_stock_p95": 0.19930588219256437,
+            "p50": 0.01887827054422395,
+            "p75": 0.0849562012113759,
+            "p90": 0.19968776052132134,
+            "p95": 0.2785868543283181,
+            "p99": 0.4211715040358338,
+            "share_at_or_above": {
+              "10pct": 0.24932249322493225,
+              "20pct": 0.15447154471544716,
+              "30pct": 0.0948509485094851
+            },
+            "share_exactly_zero": 0.25745257452574527,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7142857142857143,
+            "stocks": 7
+          },
+          "panel_only": {
+            "all": {
+              "comparisons": 248,
+              "median_of_stock_p95": 0.23683812402059412,
+              "p50": 0.03358889601062648,
+              "p75": 0.09189911067587983,
+              "p90": 0.19528937700526447,
+              "p95": 0.25672342729901615,
+              "p99": 0.39636663817428686,
+              "share_at_or_above": {
+                "10pct": 0.27419354838709675,
+                "20pct": 0.15725806451612903,
+                "30pct": 0.0846774193548387
+              },
+              "share_exactly_zero": 0.13709677419354838,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 4
+            },
+            "unit_artifact_count": 0,
+            "unit_artifacts_removed": {
+              "comparisons": 248,
+              "median_of_stock_p95": 0.23683812402059412,
+              "p50": 0.03358889601062648,
+              "p75": 0.09189911067587983,
+              "p90": 0.19528937700526447,
+              "p95": 0.25672342729901615,
+              "p99": 0.39636663817428686,
+              "share_at_or_above": {
+                "10pct": 0.27419354838709675,
+                "20pct": 0.15725806451612903,
+                "30pct": 0.0846774193548387
+              },
+              "share_exactly_zero": 0.13709677419354838,
+              "share_of_stocks_with_p95_at_or_above_20pct": 1.0,
+              "stocks": 4
+            }
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 369,
+            "median_of_stock_p95": 0.19930588219256437,
+            "p50": 0.01887827054422395,
+            "p75": 0.0849562012113759,
+            "p90": 0.19968776052132134,
+            "p95": 0.2785868543283181,
+            "p99": 0.4211715040358338,
+            "share_at_or_above": {
+              "10pct": 0.24932249322493225,
+              "20pct": 0.15447154471544716,
+              "30pct": 0.0948509485094851
+            },
+            "share_exactly_zero": 0.25745257452574527,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.7142857142857143,
+            "stocks": 7
+          }
+        },
+        "other_small_regions_pooled": {
+          "all": {
+            "comparisons": 400,
+            "median_of_stock_p95": 0.015714868817978424,
+            "p50": 0.0003002438170075061,
+            "p75": 0.009770208321787587,
+            "p90": 0.13468408453016975,
+            "p95": 0.28475642824865005,
+            "p99": 0.45202343162638126,
+            "share_at_or_above": {
+              "10pct": 0.1175,
+              "20pct": 0.095,
+              "30pct": 0.09
+            },
+            "share_exactly_zero": 0.4525,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2,
+            "stocks": 5
+          },
+          "unit_artifact_count": 0,
+          "unit_artifacts_removed": {
+            "comparisons": 400,
+            "median_of_stock_p95": 0.015714868817978424,
+            "p50": 0.0003002438170075061,
+            "p75": 0.009770208321787587,
+            "p90": 0.13468408453016975,
+            "p95": 0.28475642824865005,
+            "p99": 0.45202343162638126,
+            "share_at_or_above": {
+              "10pct": 0.1175,
+              "20pct": 0.095,
+              "30pct": 0.09
+            },
+            "share_exactly_zero": 0.4525,
+            "share_of_stocks_with_p95_at_or_above_20pct": 0.2,
+            "stocks": 5
+          }
+        }
+      },
+      "regions_pooled_small": [
+        "Indian Ocean",
+        "US Alaska",
+        "US Southeast and Gulf"
+      ]
+    }
+  },
+  "method": "Field check 5: ordinary reporting noise in catch and catch-limit series, by region.\nPooled statistics only: no stock-level or year-level value leaves this script.\nNo outcome data (closures, moratoria, collapse) is read.\nWritten by Claude, December 14, 2026, reusing the release machinery of field check 4.\n\nTwo noise measures, both in the registered distance d = g/(1+g), g = |ln x - ln y|:\n  A. across assessments: the same stock, series (tsid, which fixes family and unit) and year,\n     reported by two different assessments (each assessment's value taken from the latest\n     release that carries it); this matches the Stock SMART check of December 13.\n  B. across releases: the same assessment, series and year in two consecutive parsed\n     releases (pure curation and correction noise).\n  C. across assessments with each pair's constant level shift removed (added December 14, 2026,\n     second run): for two assessments of the same stock and series sharing at least three\n     non-terminal years, the median log ratio between them (a change of definition, unit basis\n     or stock boundary shifts the whole series by a constant factor) is subtracted, and the\n     residual year-to-year scatter is the noise. The removals test compares a limit and a catch\n     from the same assessment, so only this scatter can enter it.\nPrimary statistics exclude each series' terminal year (often provisional); a sensitivity\nset includes it. Families: Cpair (the catch paired with the limit, the removals reading),\nTC and TL (total catch and landings, sensitivity) and TAC (the limit itself: limit-side noise).",
   "releases_parsed": [
     {
       "record_id": "2542935",
@@ -11305,8 +14663,8 @@
       "release_label": "v4.66 extended"
     }
   ],
-  "retrieval_end": "2026-12-14T17:35:51.525971+00:00",
-  "retrieval_start": "2026-12-14T17:01:38.511294+00:00",
+  "retrieval_end": "2026-12-14T23:16:40.899339+00:00",
+  "retrieval_start": "2026-12-14T22:25:59.062372+00:00",
   "thresholds_d": {
     "10pct": 0.08701661096708871,
     "20pct": 0.15420640497188204,
