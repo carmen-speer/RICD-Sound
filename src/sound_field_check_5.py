@@ -9,6 +9,12 @@ Two noise measures, both in the registered distance d = g/(1+g), g = |ln x - ln 
      release that carries it); this matches the Stock SMART check of December 13.
   B. across releases: the same assessment, series and year in two consecutive parsed
      releases (pure curation and correction noise).
+  C. across assessments with each pair's constant level shift removed (added December 14, 2026,
+     second run): for two assessments of the same stock and series sharing at least three
+     non-terminal years, the median log ratio between them (a change of definition, unit basis
+     or stock boundary shifts the whole series by a constant factor) is subtracted, and the
+     residual year-to-year scatter is the noise. The removals test compares a limit and a catch
+     from the same assessment, so only this scatter can enter it.
 Primary statistics exclude each series' terminal year (often provisional); a sensitivity
 set includes it. Families: Cpair (the catch paired with the limit, the removals reading),
 TC and TL (total catch and landings, sensitivity) and TAC (the limit itself: limit-side noise).
@@ -210,6 +216,30 @@ def main():
             measure_a[family] = dict(terminal_years_excluded=by_region(primary, region_of, panel),
                                      terminal_years_included=by_region(with_terminal, region_of, panel))
         report['measure_A_across_assessments'] = measure_a
+
+        # Measure C: per pair of assessments, residual scatter after removing the median log ratio.
+        series = defaultdict(dict)  # (stockid, tsid, assessid) -> {year: value}, non-terminal, positive
+        for (a, s, t, y), v in latest.items():
+            if v > 0 and y != last[(a, s, t)]:
+                series[(s, t, a)][y] = v
+        by_st = defaultdict(list)
+        for (s, t, a), ys in series.items(): by_st[(s, t)].append(ys)
+        measure_c = {}
+        for family in FAMILIES:
+            comps = []
+            for (s, t), lst in by_st.items():
+                if fc4.series_family(t) != family or len(lst) < 2: continue
+                for i in range(len(lst)):
+                    for j in range(i + 1, len(lst)):
+                        shared = sorted(set(lst[i]) & set(lst[j]))
+                        if len(shared) < 3: continue
+                        logs = sorted(math.log(lst[i][y]) - math.log(lst[j][y]) for y in shared)
+                        n = len(logs); shift = logs[n // 2] if n % 2 else (logs[n // 2 - 1] + logs[n // 2]) / 2
+                        for y in shared:
+                            g = abs(math.log(lst[i][y]) - math.log(lst[j][y]) - shift)
+                            comps.append((s, g / (1 + g), False))
+            measure_c[family] = by_region(comps, region_of, panel)
+        report['measure_C_level_shift_removed'] = measure_c
         del cells
 
         # Measure B: the same assessment, series and year in consecutive parsed releases.
