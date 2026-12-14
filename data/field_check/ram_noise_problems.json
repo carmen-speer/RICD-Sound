@@ -1,0 +1,502 @@
+[
+  {
+    "code": "search_hit_skipped",
+    "record_id": 834755
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.63].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.63].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.64].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.64].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.65].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.65].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.2"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.3"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.66/R Data/DBdata[asmt][v4.66].RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.2"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.66 (extended)/DB Documents/Database Table Fields (2024-11-3).xlsx::timeseries.3"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.66 (extended)/R Data/DBdata[mdl][v4.66].RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.44/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.44/DB Files With Assessment Data/DBdata.RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.41/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.41/DB Files With Assessment Data/DBdata (assessment data only).RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RLSADB v4.40/DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RLSADB v4.40/DB Files With Assessment Data/DBdata.RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.46/DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.46/DB Files With Assessment Data/R Data/DBdata.RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.46/DB Files With Assessment Data/RAMCore/RAMCore.rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "RAMLDB v4.491/DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.491/DB Files With Assessment Data/R Data/DBdata[asmt][v4.491].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMLDB v4.491/DB Files With Assessment Data/RAMCore/RAMCore[asmt][v4.491].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/R Data/DBdata[mdl][v4.491].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/RAMCore/RAMCore[mdl][v4.491].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (6-4-18).xlsx::timeseries"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/DBdata (model fits included).RData"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (7-3-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/R Data/DBdata (model fits included).RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "DB Files With Model Fit Data/RAMCore/RAMCore (model fits included).rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.493].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore.rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (12-6-19).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.493].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.493].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.494].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.494].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.495].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.495].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.494].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.494].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-9-21).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.495].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.495].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.61].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.61].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[mdl][v4.61].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[mdl][v4.61].rdata"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::assessment"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::stock"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.1"
+  },
+  {
+    "code": "table_name_without_fields",
+    "table": "DB Documents/Database Table Fields (3-6-23).xlsx::timeseries.2"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "R Data/DBdata[asmt][v4.62].RData"
+  },
+  {
+    "code": "format_unparsed",
+    "path": "RAMCore/RAMCore[asmt][v4.62].rdata"
+  }
+]
