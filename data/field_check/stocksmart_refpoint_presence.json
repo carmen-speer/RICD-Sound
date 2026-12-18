@@ -1,0 +1,86 @@
+{
+  "run_utc": "2026-12-18 04:49:14 UTC",
+  "stocksmart_version": "1.1.21",
+  "r_version": "R version 4.6.2 (2026-10-29)",
+  "columns": ["Stock ID", "Stock Name", "Jurisdiction", "FMP", "Science Center", "Regional Ecosystem", "FSSI Stock?", "ITIS Taxon Serial Number", "Scientific Name", "Common Name", "Stock Area", "Assessment ID", "Assessment Year", "Assessment Month", "Last Data Year", "Review Result", "Assessment Model", "Model Version", "Lead Lab", "Citation", "Final Assessment Report 1", "Final Assessment Report 2", "Point of Contact", "Life History Data", "Abundance Data", "Catch Data", "Assessment Level", "Assessment Frequency", "Model Category", "Catch Input Data", "Abundance Input Data", "Biological Input Data", "Ecosystem Linkage", "Composition Input Data", "F Year", "Estimated F", "F Unit", "F Basis", "Flimit", "Flimit Basis", "Fmsy", "Fmsy Basis", "F/Flimit", "F/Fmsy", "Ftarget", "Ftarget Basis", "F/Ftarget", "B Year", "Estimated B", "B Unit", "B Basis", "Blimit", "Blimit Basis", "Bmsy", "Bmsy Basis", "B/Blimit", "B/Bmsy", "MSY", "MSY Unit", "Assessment Type"],
+  "rows": 3542,
+  "stocks": 432,
+  "dating": {
+    "assessment_year_present": 3542,
+    "assessment_month_present": 3542
+  },
+  "fields": {
+    "blimit": {
+      "column": "Blimit",
+      "column_found": true,
+      "rows_present": 1430,
+      "stocks_any": 241,
+      "stocks_two_or_more_dated_assessments": 181,
+      "stocks_three_or_more_dated_assessments": 145
+    },
+    "bmsy": {
+      "column": "Bmsy",
+      "column_found": true,
+      "rows_present": 2328,
+      "stocks_any": 306,
+      "stocks_two_or_more_dated_assessments": 237,
+      "stocks_three_or_more_dated_assessments": 198
+    },
+    "flimit": {
+      "column": "Flimit",
+      "column_found": true,
+      "rows_present": 2316,
+      "stocks_any": 350,
+      "stocks_two_or_more_dated_assessments": 251,
+      "stocks_three_or_more_dated_assessments": 213
+    },
+    "fmsy": {
+      "column": "Fmsy",
+      "column_found": true,
+      "rows_present": 2120,
+      "stocks_any": 320,
+      "stocks_two_or_more_dated_assessments": 246,
+      "stocks_three_or_more_dated_assessments": 210
+    },
+    "ftarget": {
+      "column": "Ftarget",
+      "column_found": true,
+      "rows_present": 770,
+      "stocks_any": 160,
+      "stocks_two_or_more_dated_assessments": 114,
+      "stocks_three_or_more_dated_assessments": 86
+    },
+    "msy": {
+      "column": "MSY",
+      "column_found": true,
+      "rows_present": 628,
+      "stocks_any": 197,
+      "stocks_two_or_more_dated_assessments": 125,
+      "stocks_three_or_more_dated_assessments": 83
+    },
+    "b_over_blimit": {
+      "column": "B/Blimit",
+      "column_found": true,
+      "rows_present": 1445,
+      "stocks_any": 248,
+      "stocks_two_or_more_dated_assessments": 185,
+      "stocks_three_or_more_dated_assessments": 149
+    },
+    "b_over_bmsy": {
+      "column": "B/Bmsy",
+      "column_found": true,
+      "rows_present": 2365,
+      "stocks_any": 312,
+      "stocks_two_or_more_dated_assessments": 243,
+      "stocks_three_or_more_dated_assessments": 204
+    },
+    "estimated_b": {
+      "column": "Estimated B",
+      "column_found": true,
+      "rows_present": 3095,
+      "stocks_any": 371,
+      "stocks_two_or_more_dated_assessments": 284,
+      "stocks_three_or_more_dated_assessments": 239
+    }
+  }
+}
