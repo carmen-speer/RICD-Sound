@@ -1,0 +1,38 @@
+# Field check 7: reference-point presence per Stock SMART assessment (metadata only).
+# Reads only whether reference-point cells are filled; no value is written, printed or committed.
+# Commits only the one registered output file.
+# Estimated runtime: 5 to 10 minutes (installing R packages).
+name: sound field check 7 - stock smart reference-point presence
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install packages
+        run: Rscript -e 'install.packages(c("stocksmart", "jsonlite"))'
+      - name: Count reference-point presence
+        run: Rscript src/sound_field_check_7.R
+      - name: Commit registered output only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=data/field_check/stocksmart_refpoint_presence.json
+          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -F "$path" || true)
+          if [ -n "$other" ]; then echo "Unexpected changed path; refusing commit"; exit 1; fi
+          if [ ! -f "$path" ]; then exit 0; fi
+          git add -- "$path"
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record Stock SMART reference-point presence (metadata only)'
+          git pull --rebase origin main
+          git push
