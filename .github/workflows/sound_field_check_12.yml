@@ -1,0 +1,46 @@
+# Field check 12: coverage of dated scientific advice beside catch limits (metadata only: years with filled advice and limit cells, two whitelisted families).
+# No value, outcome, closure or score is written, printed or committed.
+# Commits only the two registered output files.
+# Estimated runtime: 10 to 20 minutes (one RAM release and the Alaska specification files).
+name: sound field check 12 - advice coverage
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Count advice coverage
+        run: python src/sound_field_check_12.py
+      - name: Commit registered outputs only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          allowed = {b'data/field_check/' + n for n in (b'advice_coverage_check.csv', b'advice_coverage_check.json')}
+          for item in subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0'):
+              if not item: continue
+              if b'R' in item[:2] or b'C' in item[:2] or item[3:] not in allowed:
+                  raise SystemExit('Unexpected changed path; refusing commit')
+          PY
+          for file in advice_coverage_check.csv advice_coverage_check.json; do
+            path="data/field_check/$file"
+            if [ -f "$path" ]; then git add -- "$path"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record advice coverage (metadata only)'
+          git pull --rebase origin main
+          git push
