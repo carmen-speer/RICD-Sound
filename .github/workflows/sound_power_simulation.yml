@@ -1,0 +1,104 @@
+# Blind, metadata-only identifiability and power simulation.
+# All specified grids and resample counts retained; independent jobs split
+# the computational work. Only the final two pooled outputs are committed.
+name: sound power simulation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5
+      - name: Time synthetic bootstrap
+        run: python src/sound_power_simulation.py --mode benchmark --scratch "${{ runner.temp }}/sound-power-simulation"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sound-power-benchmark
+          path: ${{ runner.temp }}/sound-power-simulation/benchmark.json
+          if-no-files-found: error
+  grids:
+    needs: benchmark
+    strategy:
+      fail-fast: false
+      matrix:
+        population: [pop42, pop81, pop152, pop169]
+        group: [event, power-low, power-central, power-high, sensitivity, r7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: sound-power-benchmark
+          path: ${{ runner.temp }}/sound-power-simulation
+      - name: Run registered scenarios
+        run: |
+          python src/sound_power_simulation.py --mode shard \
+            --population "${{ matrix.population }}" \
+            --group "${{ matrix.group }}" \
+            --scratch "${{ runner.temp }}/sound-power-simulation"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sound-power-${{ matrix.population }}-${{ matrix.group }}
+          path: ${{ runner.temp }}/sound-power-simulation/${{ matrix.population }}-${{ matrix.group }}.json
+          if-no-files-found: error
+  merge-and-commit:
+    needs: [benchmark, grids]
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sound-power-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/sound-power-simulation
+      - name: Validate shards and write pooled outputs
+        run: python src/sound_power_simulation.py --mode merge --scratch "${{ runner.temp }}/sound-power-simulation"
+      - name: Commit registered outputs only
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          allowed = {b'data/simulation/' + n for n in (b'power_simulation.json', b'power_simulation.csv')}
+          for item in subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0'):
+              if not item: continue
+              if b'R' in item[:2] or b'C' in item[:2] or item[3:] not in allowed:
+                  raise SystemExit('Unexpected changed path; refusing commit')
+          for path in allowed:
+              if not Path(path.decode()).is_file():
+                  raise SystemExit('Missing registered output; refusing commit')
+          PY
+          for file in power_simulation.json power_simulation.csv; do
+            git add -- "data/simulation/$file"
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record Sound identifiability and power simulation (metadata only)'
+          git pull --rebase origin main
+          git push
