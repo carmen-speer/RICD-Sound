@@ -3,48 +3,203 @@
     "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
   },
   "population_counts": {
-    "pop152": 148,
-    "pop169": 165,
-    "pop42": 42,
-    "pop81": 81
+    "pop152": 119,
+    "pop169": 135,
+    "pop42": 41,
+    "pop81": 80,
+    "stocks_with_gaps": 7
   },
   "problems": [
     {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "ARCSURF4RST"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "ARCSURFGB"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "ATHAL4RST"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "CAPE2J3KL"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "CAPE4RST"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "GHAL4RST"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "HAD3Ps"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "HERR4SFS"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "HERR4SSS"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "HERRNFLDESC"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "ILSCALL3Ps"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "LOBSTERLFA41"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALNUNE"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALNUNW"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALSFA10"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALSFA12"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALSFA4"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
       "reason": "no_eligible_prediction_year",
+      "stockid": "PANDALSFA5"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALSFA8"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "PANDALSFA9"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
       "stockid": "POLL3Ps"
     },
     {
-      "reason": "no_eligible_prediction_year",
-      "stockid": "SDOG4VWX5"
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "REDFISHSPPUT2"
     },
     {
-      "reason": "no_eligible_prediction_year",
-      "stockid": "SNOWCRABNENS"
+      "institution": "Canada-DFO-Pacific",
+      "reason": "no_biomass_series",
+      "stockid": "SARDBC"
     },
     {
-      "reason": "no_eligible_prediction_year",
-      "stockid": "SNOWCRABSENS"
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "SNOWCRAB2HJ"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "SNOWCRAB3LNO"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "SNOWCRAB4R3Pn"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "SNOWCRABSGSL"
+    },
+    {
+      "institution": "Canada-DFO-Pacific",
+      "reason": "no_biomass_series",
+      "stockid": "SSHRIMPSMAPRD"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "STRSHRIMPNUNE"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "STRSHRIMPNUNW"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "WITFLOUN2J3KL"
+    },
+    {
+      "institution": "Canada-DFO-Atlantic",
+      "reason": "no_biomass_series",
+      "stockid": "WITFLOUN3Ps"
+    },
+    {
+      "institution": "Russia-Rosrybolovstvo",
+      "reason": "no_biomass_series",
+      "stockid": "WPOLLWBS"
+    },
+    {
+      "institution": "US-NEFMC",
+      "reason": "no_biomass_series",
+      "stockid": "YELLGB"
     }
   ],
-  "rules": "Field check 11: inputs for the identifiability and power simulation (metadata only).\nWritten by Claude, December 18, 2026, under the simulation rulings of that night.\n\nFor each of the 169 removals-cohort stocks, writes its management institution, its membership of\nthe four simulated populations, its first and last eligible prediction years, and the year range\nover which its outcomes are taken as ascertainable. Reads only which years have a filled limit or\ncatch cell (presence, as in field checks 6 and 9). No measurement value, outcome, closure or score\nis read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).\n\nPrediction-year eligibility (from predictor eligibility and the temporal rules only, never from\noutcome ascertainability): year t is eligible when a limit is filled for t, catch is filled for\nt - 1, and at least ten jointly filled limit-and-catch years lie at or before t - 1 (the cohort's\nten-year minimum record). first_pred_year and last_pred_year are the first and last such years.\nOutcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,\nNew Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;\nCanada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock\npopulations, taken from the stock's first eligible year. ascertain_to is 2026 for every stock.\n",
+  "rules": "Field check 11: inputs for the identifiability and power simulation (metadata only).\nWritten by Claude, December 18, 2026, under the simulation rulings of that night.\n\nFor each of the 169 removals-cohort stocks, writes its management institution, its membership of\nthe four simulated populations, its first and last eligible prediction years, and the year range\nover which its outcomes are taken as ascertainable. Reads only which years have a filled limit or\ncatch cell (presence, as in field checks 6 and 9). No measurement value, outcome, closure or score\nis read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).\n\nPrediction-year eligibility (from predictor eligibility and the temporal rules only, never from\noutcome ascertainability; ruled December 18, 2026): year t is eligible when a limit is filled for t,\ncatch is filled for t - 1, and the registered biomass-route reading can be computed by t: five\nconsecutive years y0 to y0 + 4, ending at or before t - 1, with the stock's biomass series filled in\nall five and catch filled in y0 to y0 + 3 (four annual production estimates, enough for a three-year\nrunning mean of coverage and two consecutive confirmations). The biomass series is spawning biomass\nwhere the stock qualifies on it (field check 9), otherwise total biomass. Stocks with no biomass\nseries get no prediction year on this route (reason no_biomass_series); the advice-proxy route keeps\nits own requirements and is not simulated here. Revision 2 (December 18, 2026): replaces the first\nrun's ten-prior-years burn-in, which applied the cohort rule to individual predictions.\nfirst_pred_year and last_pred_year are the first and last eligible years; eligible_years lists every\neligible year (semicolon-separated), because eligibility can have gaps (revision 3, December 18, 2026),\nand the simulation scores only the listed years. Outcome ascertainability is continuous from\nascertain_from to ascertain_to by construction (jurisdiction-level coverage).\nOutcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,\nNew Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;\nCanada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock\npopulations, taken from the stock's first eligible year. ascertain_to is 2026 for every stock.\n",
   "run": {
     "alaska_bsai": {
       "md5": "6de3e977bde43e1886a9f89e57d3392a",
-      "retrieved": "2026-12-18T09:43:58.271693+00:00",
+      "retrieved": "2026-12-18T10:18:57.419352+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
     },
     "alaska_goa": {
       "md5": "f2c5cce63bfa702269e995b06e23e2a3",
-      "retrieved": "2026-12-18T09:43:58.200520+00:00",
+      "retrieved": "2026-12-18T10:18:57.326976+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
     },
-    "code_sha256": "ed4dc6d88f06c3edc06e41c11ac8392f9ca5b589313d2be65ceb6e368d792c2d",
+    "code_sha256": "42caf2c8ed40d136e4d0971d69068c7a3902c7e55ab19c82cca135aa12841fae",
     "openpyxl": "3.1.5",
     "python": "3.11.18",
     "ram": {
-      "retrieved": "2026-12-18T09:43:23.195529+00:00",
+      "retrieved": "2026-12-18T10:18:23.525314+00:00",
       "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
     },
-    "run_utc": "2026-12-18T09:41:37.946492+00:00"
+    "run_utc": "2026-12-18T10:16:45.968982+00:00"
   }
 }
