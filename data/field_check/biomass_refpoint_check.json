@@ -802,6 +802,17 @@
       "consequence": "this session is excluded from discretionary decisions on these stocks until independent adjudication"
     },
     "gap_kind_classifier": "unexposed (read structural lines only)",
-    "first_fetch_agent": "no exposure reported (3 stocks reached: SNOWCRABSGSL, HERRNFLDESC, YELLGB)"
+    "first_fetch_agent": "no exposure reported (3 stocks reached: SNOWCRABSGSL, HERRNFLDESC, YELLGB)",
+    "floor_definition_session": {
+      "stocks": [
+        "WPOLLGA"
+      ],
+      "kind": "a 2010 total allowable catch (limit value) for Gulf of Alaska pollock in one statistical area, shown in a web search result snippet",
+      "urls": "web search results for Federal Register rules (govinfo.gov, FR 2010-10-06 document 2010-25162)",
+      "when": "December 17, 2026, about 22:50 Pacific",
+      "cause": "web search used for the Alaska floor-definition source check, against CLAUDE.md rule 1",
+      "consequence": "the Claude session of December 17 late night (Alaska floor check) is excluded from discretionary decisions on WPOLLGA until independent adjudication; no decision on WPOLLGA was made after the exposure",
+      "also_seen": "the 2010 environmental assessment's system-wide statement that no groundfish stocks were known to be overfished (no stock named, no values; no stock excluded)"
+    }
   }
 }
