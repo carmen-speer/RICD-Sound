@@ -1,0 +1,50 @@
+{
+  "input_hashes": {
+    "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
+  },
+  "population_counts": {
+    "pop152": 148,
+    "pop169": 165,
+    "pop42": 42,
+    "pop81": 81
+  },
+  "problems": [
+    {
+      "reason": "no_eligible_prediction_year",
+      "stockid": "POLL3Ps"
+    },
+    {
+      "reason": "no_eligible_prediction_year",
+      "stockid": "SDOG4VWX5"
+    },
+    {
+      "reason": "no_eligible_prediction_year",
+      "stockid": "SNOWCRABNENS"
+    },
+    {
+      "reason": "no_eligible_prediction_year",
+      "stockid": "SNOWCRABSENS"
+    }
+  ],
+  "rules": "Field check 11: inputs for the identifiability and power simulation (metadata only).\nWritten by Claude, December 18, 2026, under the simulation rulings of that night.\n\nFor each of the 169 removals-cohort stocks, writes its management institution, its membership of\nthe four simulated populations, its first and last eligible prediction years, and the year range\nover which its outcomes are taken as ascertainable. Reads only which years have a filled limit or\ncatch cell (presence, as in field checks 6 and 9). No measurement value, outcome, closure or score\nis read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).\n\nPrediction-year eligibility (from predictor eligibility and the temporal rules only, never from\noutcome ascertainability): year t is eligible when a limit is filled for t, catch is filled for\nt - 1, and at least ten jointly filled limit-and-catch years lie at or before t - 1 (the cohort's\nten-year minimum record). first_pred_year and last_pred_year are the first and last such years.\nOutcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,\nNew Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;\nCanada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock\npopulations, taken from the stock's first eligible year. ascertain_to is 2026 for every stock.\n",
+  "run": {
+    "alaska_bsai": {
+      "md5": "6de3e977bde43e1886a9f89e57d3392a",
+      "retrieved": "2026-12-18T09:43:58.271693+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
+    },
+    "alaska_goa": {
+      "md5": "f2c5cce63bfa702269e995b06e23e2a3",
+      "retrieved": "2026-12-18T09:43:58.200520+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
+    },
+    "code_sha256": "ed4dc6d88f06c3edc06e41c11ac8392f9ca5b589313d2be65ceb6e368d792c2d",
+    "openpyxl": "3.1.5",
+    "python": "3.11.18",
+    "ram": {
+      "retrieved": "2026-12-18T09:43:23.195529+00:00",
+      "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
+    },
+    "run_utc": "2026-12-18T09:41:37.946492+00:00"
+  }
+}
