@@ -1,0 +1,1626 @@
+{
+  "input_hashes": {
+    "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
+  },
+  "run": {
+    "alaska_bsai": {
+      "md5": "6de3e977bde43e1886a9f89e57d3392a",
+      "retrieved": "2026-12-18T07:31:06.368085+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
+    },
+    "alaska_goa": {
+      "md5": "f2c5cce63bfa702269e995b06e23e2a3",
+      "retrieved": "2026-12-18T07:31:06.162913+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
+    },
+    "code_sha256": "b85b18194556e0bd8b402d27805d91af945c3ad9cd91afc169c809871414f32a",
+    "openpyxl": "3.1.5",
+    "python": "3.11.18",
+    "ram": {
+      "retrieved": "2026-12-18T07:30:33.214880+00:00",
+      "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
+    },
+    "run_utc": "2026-12-18T07:28:06.127797+00:00"
+  },
+  "stocks": [
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 15,
+      "region": "Atlantic Ocean",
+      "ssb_years": 0,
+      "stockid": "ALBANATL",
+      "tb_years": 86
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 17,
+      "region": "Atlantic Ocean",
+      "ssb_years": 0,
+      "stockid": "ALBASATL",
+      "tb_years": 59
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 8,
+      "region": "US Alaska",
+      "ssb_years": 47,
+      "stockid": "ALPLAICBSAI",
+      "tb_years": 40
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 25,
+      "limit_catch_tb_years": 34,
+      "region": "Canada East Coast",
+      "ssb_years": 25,
+      "stockid": "AMPL23K",
+      "tb_years": 34
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 30,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "AMPL3Ps",
+      "tb_years": 30
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 36,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 40,
+      "stockid": "AMPL4T",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 33,
+      "limit_catch_tb_years": 33,
+      "region": "Southern Africa",
+      "ssb_years": 36,
+      "stockid": "ANCHOSA",
+      "tb_years": 36
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "ARCSURF4RST",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "ARCSURFGB",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 45,
+      "stockid": "ARFLOUNDBSAI",
+      "tb_years": 40
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 61,
+      "stockid": "ARFLOUNDGA",
+      "tb_years": 55
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 26,
+      "limit_catch_tb_years": 26,
+      "region": "South America",
+      "ssb_years": 30,
+      "stockid": "ARGANCHONARG",
+      "tb_years": 30
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 22,
+      "limit_catch_tb_years": 22,
+      "region": "South America",
+      "ssb_years": 30,
+      "stockid": "ARGANCHOSARG",
+      "tb_years": 30
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 18,
+      "limit_catch_tb_years": 18,
+      "region": "South America",
+      "ssb_years": 33,
+      "stockid": "ARGHAKENARG",
+      "tb_years": 33
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 19,
+      "limit_catch_tb_years": 19,
+      "region": "South America",
+      "ssb_years": 29,
+      "stockid": "ARGHAKESARG",
+      "tb_years": 29
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "ATHAL4RST",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 13,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 44,
+      "stockid": "ATKABSAI",
+      "tb_years": 39
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 19,
+      "limit_catch_tb_years": 19,
+      "region": "South America",
+      "ssb_years": 37,
+      "stockid": "BSQLOBSTERCSCH",
+      "tb_years": 37
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 16,
+      "limit_catch_tb_years": 16,
+      "region": "South America",
+      "ssb_years": 31,
+      "stockid": "BSQLOBSTERNCH",
+      "tb_years": 31
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "CAPE2J3KL",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "CAPE4RST",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 42,
+      "limit_catch_tb_years": 32,
+      "region": "Canada East Coast",
+      "ssb_years": 60,
+      "stockid": "COD2J3KL",
+      "tb_years": 39
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 42,
+      "limit_catch_tb_years": 42,
+      "region": "Canada East Coast",
+      "ssb_years": 46,
+      "stockid": "COD3Pn4RS",
+      "tb_years": 46
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 35,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 36,
+      "stockid": "COD3Ps",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 45,
+      "limit_catch_tb_years": 45,
+      "region": "Canada East Coast",
+      "ssb_years": 69,
+      "stockid": "COD4TVn",
+      "tb_years": 69
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 36,
+      "limit_catch_tb_years": 35,
+      "region": "Canada East Coast",
+      "ssb_years": 39,
+      "stockid": "COD4X5Yb",
+      "tb_years": 35
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 40,
+      "limit_catch_tb_years": 40,
+      "region": "Southern Africa",
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA12",
+      "tb_years": 111
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 40,
+      "limit_catch_tb_years": 40,
+      "region": "Southern Africa",
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA34",
+      "tb_years": 111
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 40,
+      "limit_catch_tb_years": 40,
+      "region": "Southern Africa",
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA56",
+      "tb_years": 111
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 41,
+      "limit_catch_tb_years": 41,
+      "region": "Southern Africa",
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA7",
+      "tb_years": 111
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 40,
+      "limit_catch_tb_years": 40,
+      "region": "Southern Africa",
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA8",
+      "tb_years": 111
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 20,
+      "limit_catch_tb_years": 20,
+      "region": "South America",
+      "ssb_years": 31,
+      "stockid": "CSARDCSCH",
+      "tb_years": 31
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 18,
+      "limit_catch_tb_years": 18,
+      "region": "Southern Africa",
+      "ssb_years": 71,
+      "stockid": "CTRACSA",
+      "tb_years": 71
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 30,
+      "limit_catch_tb_years": 30,
+      "region": "Southern Africa",
+      "ssb_years": 121,
+      "stockid": "DEEPCHAKESA",
+      "tb_years": 121
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 47,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 107,
+      "stockid": "DOYSFS",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 13,
+      "region": "Southern Africa",
+      "ssb_years": 0,
+      "stockid": "DVANGSAWC",
+      "tb_years": 28
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 42,
+      "region": "Southern Africa",
+      "ssb_years": 0,
+      "stockid": "ECSOLESASC",
+      "tb_years": 101
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 11,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 40,
+      "stockid": "FLSOLEGA",
+      "tb_years": 38
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 36,
+      "limit_catch_tb_years": 20,
+      "region": "New Zealand",
+      "ssb_years": 73,
+      "stockid": "GEMFISHNZ",
+      "tb_years": 55
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "GHAL4RST",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 76,
+      "stockid": "GHALBSAI",
+      "tb_years": 56
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 18,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "HAD3LNO",
+      "tb_years": 18
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "HAD3Ps",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 46,
+      "limit_catch_tb_years": 45,
+      "region": "Canada East Coast",
+      "ssb_years": 47,
+      "stockid": "HAD4X5Y",
+      "tb_years": 45
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 41,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 53,
+      "stockid": "HERR4RFA",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 41,
+      "limit_catch_tb_years": 28,
+      "region": "Canada East Coast",
+      "ssb_years": 53,
+      "stockid": "HERR4RSP",
+      "tb_years": 40
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "HERR4SFS",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "HERR4SSS",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 27,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 41,
+      "stockid": "HERR4TFA",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 27,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 41,
+      "stockid": "HERR4TSP",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 30,
+      "limit_catch_tb_years": 30,
+      "region": "Canada East Coast",
+      "ssb_years": 42,
+      "stockid": "HERR4VWX",
+      "tb_years": 42
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "HERRNFLDESC",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "ILSCALL3Ps",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 13,
+      "region": "Southern Africa",
+      "ssb_years": 0,
+      "stockid": "KINGKLIPSAWC",
+      "tb_years": 34
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "LOBSTERLFA41",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 19,
+      "limit_catch_tb_years": 14,
+      "region": "Canada East Coast",
+      "ssb_years": 51,
+      "stockid": "MACKNWATLSA3-4",
+      "tb_years": 46
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 8,
+      "region": "US Alaska",
+      "ssb_years": 45,
+      "stockid": "NROCKBSAI",
+      "tb_years": 38
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 21,
+      "region": "South America",
+      "ssb_years": 72,
+      "stockid": "NSHRIMPCSCH",
+      "tb_years": 72
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 21,
+      "region": "South America",
+      "ssb_years": 56,
+      "stockid": "NSHRIMPNCH",
+      "tb_years": 56
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 35,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 55,
+      "stockid": "NZLINGLIN3-4",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 37,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 57,
+      "stockid": "NZLINGLIN5-6",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 36,
+      "limit_catch_tb_years": 22,
+      "region": "New Zealand",
+      "ssb_years": 55,
+      "stockid": "NZLINGLIN7WC",
+      "tb_years": 37
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 38,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 93,
+      "stockid": "NZSNAPNZ7",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 38,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 94,
+      "stockid": "NZSNAPNZ8",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 13,
+      "limit_catch_tb_years": 13,
+      "region": "South America",
+      "ssb_years": 13,
+      "stockid": "OROUGHYCH",
+      "tb_years": 13
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 25,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 107,
+      "stockid": "OROUGHYESCR",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 25,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 107,
+      "stockid": "OROUGHYNWCR",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 28,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 79,
+      "stockid": "OROUGHYNZ7A",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 27,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 117,
+      "stockid": "OROUGHYNZMEC",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 20,
+      "limit_catch_tb_years": 20,
+      "region": "South America",
+      "ssb_years": 36,
+      "stockid": "PANCHCCH",
+      "tb_years": 36
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 20,
+      "limit_catch_tb_years": 20,
+      "region": "South America",
+      "ssb_years": 31,
+      "stockid": "PANCHCSCH",
+      "tb_years": 31
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 22,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDAL4RST",
+      "tb_years": 22
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALNUNE",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALNUNW",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSFA10",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSFA12",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 24,
+      "limit_catch_tb_years": 18,
+      "region": "Canada East Coast",
+      "ssb_years": 24,
+      "stockid": "PANDALSFA13-15",
+      "tb_years": 18
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSFA4",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 11,
+      "limit_catch_tb_years": 11,
+      "region": "Canada East Coast",
+      "ssb_years": 11,
+      "stockid": "PANDALSFA5",
+      "tb_years": 11
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 17,
+      "limit_catch_tb_years": 17,
+      "region": "Canada East Coast",
+      "ssb_years": 17,
+      "stockid": "PANDALSFA6",
+      "tb_years": 17
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSFA8",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSFA9",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 13,
+      "region": "Canada West Coast",
+      "ssb_years": 0,
+      "stockid": "PANDALSMAPRD",
+      "tb_years": 14
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 16,
+      "limit_catch_tb_years": 16,
+      "region": "South America",
+      "ssb_years": 36,
+      "stockid": "PATGRENADIERCH",
+      "tb_years": 36
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 26,
+      "limit_catch_tb_years": 26,
+      "region": "South America",
+      "ssb_years": 34,
+      "stockid": "PATGRENADIERSARG",
+      "tb_years": 34
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 41,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 50,
+      "stockid": "PAUANPAU5A",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 18,
+      "limit_catch_tb_years": 12,
+      "region": "New Zealand",
+      "ssb_years": 51,
+      "stockid": "PAUAPAU5B",
+      "tb_years": 45
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 27,
+      "limit_catch_tb_years": 11,
+      "region": "New Zealand",
+      "ssb_years": 59,
+      "stockid": "PAUAPAU5D",
+      "tb_years": 43
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 29,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 51,
+      "stockid": "PAUAPAU7",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 29,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 50,
+      "stockid": "PAUASPAU5A",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 16,
+      "limit_catch_tb_years": 16,
+      "region": "South America",
+      "ssb_years": 34,
+      "stockid": "PCEELARGS",
+      "tb_years": 34
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 21,
+      "region": "South America",
+      "ssb_years": 43,
+      "stockid": "PCEELCSCH",
+      "tb_years": 43
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 21,
+      "region": "South America",
+      "ssb_years": 43,
+      "stockid": "PCEELSCH",
+      "tb_years": 43
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 16,
+      "region": "Canada West Coast",
+      "ssb_years": 0,
+      "stockid": "PCOD5AB",
+      "tb_years": 59
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 13,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 44,
+      "stockid": "PCODGA",
+      "tb_years": 39
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 21,
+      "region": "Canada West Coast",
+      "ssb_years": 0,
+      "stockid": "PCODHS",
+      "tb_years": 59
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 8,
+      "region": "US Alaska",
+      "ssb_years": 62,
+      "stockid": "PERCHEBSAI",
+      "tb_years": 55
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 34,
+      "limit_catch_tb_years": 34,
+      "region": "Canada West Coast",
+      "ssb_years": 78,
+      "stockid": "PERCHHG",
+      "tb_years": 78
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "POLL3Ps",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 61,
+      "stockid": "POPERCHGA",
+      "tb_years": 55
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 35,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 37,
+      "stockid": "PRGURNGUR3",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 35,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 35,
+      "stockid": "PRGURNGUR7",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 14,
+      "region": "South America",
+      "ssb_years": 42,
+      "stockid": "PTOOTHFISHCH",
+      "tb_years": 42
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 18,
+      "limit_catch_tb_years": 18,
+      "region": "Southern Africa",
+      "ssb_years": 60,
+      "stockid": "PTOOTHFISHPEI",
+      "tb_years": 60
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 35,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "REDFISHSPP3LN",
+      "tb_years": 50
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "REDFISHSPPUT2",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 11,
+      "limit_catch_tb_years": 10,
+      "region": "US Alaska",
+      "ssb_years": 37,
+      "stockid": "REXSOLEGA",
+      "tb_years": 35
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 24,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA1",
+      "tb_years": 70
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 23,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA2",
+      "tb_years": 69
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 24,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA3",
+      "tb_years": 70
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 21,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA4",
+      "tb_years": 67
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 25,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA5",
+      "tb_years": 71
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 25,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA7",
+      "tb_years": 53
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 25,
+      "region": "New Zealand",
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA8",
+      "tb_years": 53
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 25,
+      "limit_catch_tb_years": 0,
+      "region": "Canada West Coast",
+      "ssb_years": 70,
+      "stockid": "RSOLE5AB",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 26,
+      "limit_catch_tb_years": 15,
+      "region": "Canada West Coast",
+      "ssb_years": 70,
+      "stockid": "RSOLEHSTR",
+      "tb_years": 57
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 24,
+      "limit_catch_tb_years": 24,
+      "region": "South America",
+      "ssb_years": 48,
+      "stockid": "RSQLOBSTERCSCH",
+      "tb_years": 48
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 16,
+      "limit_catch_tb_years": 16,
+      "region": "South America",
+      "ssb_years": 18,
+      "stockid": "RSQLOBSTERNCH",
+      "tb_years": 18
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada West Coast",
+      "ssb_years": 0,
+      "stockid": "SARDBC",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 29,
+      "limit_catch_tb_years": 29,
+      "region": "Southern Africa",
+      "ssb_years": 33,
+      "stockid": "SARDSA",
+      "tb_years": 32
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 37,
+      "stockid": "SBWHITACIR",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 28,
+      "limit_catch_tb_years": 28,
+      "region": "South America",
+      "ssb_years": 33,
+      "stockid": "SBWHITARGS",
+      "tb_years": 33
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 21,
+      "region": "South America",
+      "ssb_years": 43,
+      "stockid": "SBWHITCH",
+      "tb_years": 43
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 28,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SCALLGB",
+      "tb_years": 33
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 30,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 37,
+      "stockid": "SCMPBP",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 13,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 29,
+      "stockid": "SCMPMB",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 15,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 29,
+      "stockid": "SCMPSCI6A",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 27,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 34,
+      "stockid": "SCMPWHB",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 10,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 92,
+      "stockid": "SDOG4VWX5",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 22,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SHAKE4VWX",
+      "tb_years": 23
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 31,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 59,
+      "stockid": "SMOOTHOREOCR",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB2HJ",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 14,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB3K",
+      "tb_years": 14
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB3LNO",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 12,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB3Ps",
+      "tb_years": 12
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB4R3Pn",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 12,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB4X",
+      "tb_years": 19
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 10,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRABNENS",
+      "tb_years": 19
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 10,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRABSENS",
+      "tb_years": 19
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "SNOWCRABSGSL",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 16,
+      "limit_catch_tb_years": 16,
+      "region": "South America",
+      "ssb_years": 43,
+      "stockid": "SOUTHHAKECH",
+      "tb_years": 43
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 26,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 39,
+      "stockid": "SOUTHHAKECR",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 35,
+      "limit_catch_tb_years": 0,
+      "region": "New Zealand",
+      "ssb_years": 48,
+      "stockid": "SOUTHHAKESA",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 36,
+      "limit_catch_tb_years": 36,
+      "region": "New Zealand",
+      "ssb_years": 50,
+      "stockid": "SOUTHHAKEWCSI",
+      "tb_years": 48
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 34,
+      "limit_catch_tb_years": 34,
+      "region": "South America",
+      "ssb_years": 81,
+      "stockid": "SPHAKECH",
+      "tb_years": 81
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 15,
+      "limit_catch_tb_years": 15,
+      "region": "South America",
+      "ssb_years": 19,
+      "stockid": "SSARDCH",
+      "tb_years": 19
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada West Coast",
+      "ssb_years": 0,
+      "stockid": "SSHRIMPSMAPRD",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 34,
+      "limit_catch_tb_years": 34,
+      "region": "Southern Africa",
+      "ssb_years": 47,
+      "stockid": "SSLOBSTERSASC",
+      "tb_years": 47
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "STRSHRIMPNUNE",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "STRSHRIMPNUNW",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 19,
+      "region": "Atlantic Ocean",
+      "ssb_years": 0,
+      "stockid": "SWORDNATL",
+      "tb_years": 66
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 15,
+      "region": "Atlantic Ocean",
+      "ssb_years": 0,
+      "stockid": "SWORDSATL",
+      "tb_years": 57
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 28,
+      "limit_catch_tb_years": 19,
+      "region": "New Zealand",
+      "ssb_years": 71,
+      "stockid": "TREVALLYTRE7",
+      "tb_years": 62
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 42,
+      "limit_catch_tb_years": 36,
+      "region": "Canada East Coast",
+      "ssb_years": 42,
+      "stockid": "WHAKE4T",
+      "tb_years": 36
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 21,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 44,
+      "stockid": "WINFLOUN4T",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "WITFLOUN2J3KL",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 0,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 0,
+      "stockid": "WITFLOUN3Ps",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 40,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 61,
+      "stockid": "WITFLOUN4RST",
+      "tb_years": 0
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 44,
+      "stockid": "WPOLLAI",
+      "tb_years": 38
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 58,
+      "stockid": "WPOLLEBS",
+      "tb_years": 52
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 52,
+      "stockid": "WPOLLGA",
+      "tb_years": 46
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 19,
+      "limit_catch_tb_years": 2,
+      "region": "Other",
+      "ssb_years": 30,
+      "stockid": "WPOLLNAVAR",
+      "tb_years": 11
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 38,
+      "limit_catch_tb_years": 29,
+      "region": "Other",
+      "ssb_years": 61,
+      "stockid": "WPOLLNSO",
+      "tb_years": 50
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 9,
+      "limit_catch_tb_years": 6,
+      "region": "Other",
+      "ssb_years": 43,
+      "stockid": "WPOLLWBS",
+      "tb_years": 39
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 31,
+      "limit_catch_tb_years": 37,
+      "region": "Canada East Coast",
+      "ssb_years": 31,
+      "stockid": "YELL3LNO",
+      "tb_years": 45
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 18,
+      "limit_catch_tb_years": 0,
+      "region": "Canada East Coast",
+      "ssb_years": 31,
+      "stockid": "YELL4T",
+      "tb_years": 0
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 4,
+      "limit_catch_tb_years": 5,
+      "region": "US East Coast",
+      "ssb_years": 35,
+      "stockid": "YELLGB",
+      "tb_years": 36
+    },
+    {
+      "group": "cohort_148",
+      "limit_catch_ssb_years": 17,
+      "limit_catch_tb_years": 17,
+      "region": "South America",
+      "ssb_years": 36,
+      "stockid": "YNOSESKACSCH",
+      "tb_years": 36
+    },
+    {
+      "group": "added_21",
+      "limit_catch_ssb_years": 14,
+      "limit_catch_tb_years": 9,
+      "region": "US Alaska",
+      "ssb_years": 68,
+      "stockid": "YSOLEBSAI",
+      "tb_years": 62
+    }
+  ],
+  "summary": {
+    "added_21": {
+      "by_region": {
+        "Atlantic Ocean": 4,
+        "Canada West Coast": 1,
+        "South America": 1,
+        "US Alaska": 15
+      },
+      "limit_catch_ssb_years": {
+        "at_least_10": 17,
+        "at_least_20": 1,
+        "at_least_5": 17
+      },
+      "limit_catch_tb_years": {
+        "at_least_10": 7,
+        "at_least_20": 1,
+        "at_least_5": 21
+      },
+      "ssb_at_10": 17,
+      "stocks": 21,
+      "tb_only_at_10": 4
+    },
+    "cohort_148": {
+      "by_region": {
+        "Canada East Coast": 63,
+        "Canada West Coast": 7,
+        "New Zealand": 35,
+        "Other": 3,
+        "South America": 25,
+        "Southern Africa": 14,
+        "US East Coast": 1
+      },
+      "limit_catch_ssb_years": {
+        "at_least_10": 91,
+        "at_least_20": 69,
+        "at_least_5": 92
+      },
+      "limit_catch_tb_years": {
+        "at_least_10": 82,
+        "at_least_20": 51,
+        "at_least_5": 84
+      },
+      "ssb_at_10": 91,
+      "stocks": 148,
+      "tb_only_at_10": 24
+    },
+    "cohort_169": {
+      "by_region": {
+        "Atlantic Ocean": 4,
+        "Canada East Coast": 63,
+        "Canada West Coast": 8,
+        "New Zealand": 35,
+        "Other": 3,
+        "South America": 26,
+        "Southern Africa": 14,
+        "US Alaska": 15,
+        "US East Coast": 1
+      },
+      "limit_catch_ssb_years": {
+        "at_least_10": 108,
+        "at_least_20": 70,
+        "at_least_5": 109
+      },
+      "limit_catch_tb_years": {
+        "at_least_10": 89,
+        "at_least_20": 52,
+        "at_least_5": 105
+      },
+      "ssb_at_10": 108,
+      "stocks": 169,
+      "tb_only_at_10": 28
+    },
+    "not_in_ram": [],
+    "notes": [
+      "A year counts when any assessment of the stock has a filled cell for a series of that family (presence only).",
+      "Whether each stock's limit reference point is defined in spawning or total biomass is not read here; for the US stocks it is read from Stock SMART labels in part A."
+    ]
+  }
+}
