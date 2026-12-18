@@ -1,0 +1,251 @@
+{
+  "run_utc": "2026-12-18 05:22:55 UTC",
+  "stocksmart_version": "1.1.21",
+  "stocks": {
+    "ALPLAICBSAI": [
+      {
+        "stocksmart_name": "Alaska plaice - Bering Sea / Aleutian Islands",
+        "dated_assessments": 21,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 21,
+        "estimated_b_assessments": 21
+      }
+    ],
+    "ARFLOUNDBSAI": [
+      {
+        "stocksmart_name": "Arrowtooth flounder - Bering Sea / Aleutian Islands",
+        "dated_assessments": 21,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      },
+      {
+        "stocksmart_name": "Kamchatka flounder - Bering Sea / Aleutian Islands",
+        "dated_assessments": 15,
+        "first_assessment_year": 2010,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 12,
+        "estimated_b_assessments": 15
+      }
+    ],
+    "ARFLOUNDGA": [
+      {
+        "stocksmart_name": "Arrowtooth flounder - Gulf of Alaska",
+        "dated_assessments": 20,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "ATKABSAI": [
+      {
+        "stocksmart_name": "Atka mackerel - Bering Sea / Aleutian Islands",
+        "dated_assessments": 17,
+        "first_assessment_year": 2008,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 17,
+        "estimated_b_assessments": 17
+      },
+      {
+        "stocksmart_name": "Kamchatka flounder - Bering Sea / Aleutian Islands",
+        "dated_assessments": 15,
+        "first_assessment_year": 2010,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 12,
+        "estimated_b_assessments": 15
+      }
+    ],
+    "FLSOLEGA": [
+      {
+        "stocksmart_name": "Flathead sole - Gulf of Alaska",
+        "dated_assessments": 21,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 21,
+        "estimated_b_assessments": 21
+      }
+    ],
+    "GHALBSAI": [
+      {
+        "stocksmart_name": "Greenland halibut - Bering Sea / Aleutian Islands",
+        "dated_assessments": 20,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 3,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "NROCKBSAI": [
+      {
+        "stocksmart_name": "Northern rockfish - Bering Sea / Aleutian Islands",
+        "dated_assessments": 17,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 17,
+        "estimated_b_assessments": 17
+      }
+    ],
+    "PCODGA": [
+      {
+        "stocksmart_name": "Pacific cod - Gulf of Alaska",
+        "dated_assessments": 21,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2026,
+        "blimit_assessments": 4,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 21
+      }
+    ],
+    "PERCHEBSAI": [
+      {
+        "stocksmart_name": "Pacific ocean perch - Bering Sea / Aleutian Islands",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "POPERCHGA": [
+      {
+        "stocksmart_name": "Pacific ocean perch - Gulf of Alaska",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "REXSOLEGA": [
+      {
+        "stocksmart_name": "Rex sole - Eastern Gulf of Alaska",
+        "dated_assessments": 3,
+        "first_assessment_year": 2021,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 3,
+        "estimated_b_assessments": 3
+      },
+      {
+        "stocksmart_name": "Rex sole - Gulf of Alaska",
+        "dated_assessments": 16,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2019,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 6,
+        "estimated_b_assessments": 16
+      },
+      {
+        "stocksmart_name": "Rex sole - Western / Central Gulf of Alaska",
+        "dated_assessments": 3,
+        "first_assessment_year": 2021,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 3,
+        "estimated_b_assessments": 3
+      }
+    ],
+    "WPOLLAI": [
+      {
+        "stocksmart_name": "Walleye pollock - Aleutian Islands",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 8,
+        "bmsy_assessments": 19,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "WPOLLEBS": [
+      {
+        "stocksmart_name": "Walleye pollock - Eastern Bering Sea",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 3,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "WPOLLGA": [
+      {
+        "stocksmart_name": "Walleye pollock - Southeast Gulf of Alaska",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 0,
+        "estimated_b_assessments": 20
+      },
+      {
+        "stocksmart_name": "Walleye pollock - Western / Central / West Yakutat Gulf of Alaska",
+        "dated_assessments": 20,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2024,
+        "blimit_assessments": 9,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "YSOLEBSAI": [
+      {
+        "stocksmart_name": "Yellowfin sole - Bering Sea / Aleutian Islands",
+        "dated_assessments": 20,
+        "first_assessment_year": 2004,
+        "last_assessment_year": 2023,
+        "blimit_assessments": 0,
+        "bmsy_assessments": 20,
+        "estimated_b_assessments": 20
+      }
+    ],
+    "YELLGB": [
+      {
+        "stocksmart_name": "Yellowtail flounder - Georges Bank",
+        "dated_assessments": 19,
+        "first_assessment_year": 2005,
+        "last_assessment_year": 2025,
+        "blimit_assessments": 8,
+        "bmsy_assessments": 8,
+        "estimated_b_assessments": 17
+      }
+    ],
+    "ALBANATL": [
+      {
+        "stocksmart_name": "Albacore - North Atlantic",
+        "dated_assessments": 6,
+        "first_assessment_year": 2007,
+        "last_assessment_year": 2023,
+        "blimit_assessments": 4,
+        "bmsy_assessments": 6,
+        "estimated_b_assessments": 6
+      }
+    ],
+    "ALBASATL": [],
+    "SWORDNATL": [
+      {
+        "stocksmart_name": "Swordfish - North Atlantic",
+        "dated_assessments": 5,
+        "first_assessment_year": 2006,
+        "last_assessment_year": 2022,
+        "blimit_assessments": 2,
+        "bmsy_assessments": 5,
+        "estimated_b_assessments": 4
+      }
+    ],
+    "SWORDSATL": []
+  }
+}
