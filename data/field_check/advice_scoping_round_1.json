@@ -102,8 +102,16 @@
         "stocks": "two stocks with rebuilding plans (names not passed to this session)",
         "kind": "status (rebuilding plans imply at or below the limit reference point); no numbers",
         "who": "Canada scoping agent"
+      },
+      {
+        "url": "not recorded (a search result seen by ChatGPT while verifying the Canadian prescription date)",
+        "stocks": "one Canadian stock (not named to this session)",
+        "kind": "stock-specific management statement (status type); not used in its rulings",
+        "who": "ChatGPT, reviewer"
       }
     ],
-    "exclusion": "The Canada scoping agent is excluded from discretionary decisions on Canadian stocks until independent adjudication. This session received no stock names or values from either agent."
+    "exclusion": "The Canada scoping agent is excluded from discretionary decisions on Canadian stocks until independent adjudication. This session received no stock names or values from either agent.",
+    "reviewer_exclusion": "ChatGPT is excluded from Canadian stock-specific discretionary decisions until independent adjudication (self-reported exposure, December 18, 2026).",
+    "canada_prescription_date": "First prescriptions under the fish stocks provisions in force April 4, 2022, with later batches (reported by ChatGPT; to be confirmed by a blind fetch before registration)."
   }
 }
