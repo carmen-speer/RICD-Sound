@@ -21,10 +21,13 @@ first_pred_year and last_pred_year are the first and last eligible years; eligib
 eligible year (semicolon-separated), because eligibility can have gaps (revision 3, December 18, 2026),
 and the simulation scores only the listed years. Outcome ascertainability is continuous from
 ascertain_from to ascertain_to by construction (jurisdiction-level coverage).
-Outcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,
-New Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;
-Canada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock
-populations, taken from the stock's first eligible year. ascertain_to is 2026 for every stock.
+Outcome ascertainability (revision 4, December 18, 2026, under the ruled biomass outcome):
+the primary outcome is operational biological collapse read from each stock's own biomass series,
+so it is ascertainable wherever that series continues: ascertain_from is the stock's first eligible
+prediction year and ascertain_to is the last year in which the stock's biomass series (spawning
+where it qualifies, otherwise total) has a filled cell, so observation ends stock by stock. The
+pop42, pop81, pop152 and pop169 flags are kept for the closure-based divergence test and for
+comparison with the first simulation; the headline biomass-outcome cohort is every row (pop169).
 """
 import csv
 import json
@@ -113,7 +116,7 @@ def main():
                      'pop42': int(inst in POP42), 'pop81': int(inst in POP81), 'pop152': int(inst in POP152), 'pop169': 1,
                      'first_pred_year': first, 'last_pred_year': last, 'n_eligible_years': len(elig), 'eligible_years': ';'.join(map(str, elig)),
                      'gaps_in_eligibility': int(len(elig) != last - first + 1),
-                     'ascertain_from': ASCERTAIN.get(inst, first), 'ascertain_to': ASCERTAIN_TO})
+                     'ascertain_from': first, 'ascertain_to': max(bio), 'biomass_series': btype[s]})
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / 'sim_inputs.csv').open('w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
