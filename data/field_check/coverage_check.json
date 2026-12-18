@@ -6,15 +6,15 @@
   "run": {
     "alaska_bsai": {
       "md5": "6de3e977bde43e1886a9f89e57d3392a",
-      "retrieved": "2026-12-18T03:43:32.160537+00:00",
+      "retrieved": "2026-12-18T04:00:30.862912+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
     },
     "alaska_goa": {
       "md5": "f2c5cce63bfa702269e995b06e23e2a3",
-      "retrieved": "2026-12-18T03:43:31.911914+00:00",
+      "retrieved": "2026-12-18T04:00:30.619256+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
     },
-    "code_sha256": "f3cf59e59ae677ea40539842d6f9dc8610a2eb9ebffcd011c96c04ebe266ccdd",
+    "code_sha256": "8937986a251b4972fa18eb6098b280b29bb8bc45ae02b600a12bee3ea93a3d21",
     "ices_years_sampled": [
       2005,
       2015,
@@ -23,15 +23,15 @@
     "openpyxl": "3.1.5",
     "python": "3.11.18",
     "ram": {
-      "retrieved": "2026-12-18T03:42:58.998475+00:00",
+      "retrieved": "2026-12-18T03:59:58.781249+00:00",
       "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
     },
-    "run_utc": "2026-12-18T03:41:21.806377+00:00"
+    "run_utc": "2026-12-18T03:58:32.851363+00:00"
   },
   "summary": {
     "candidates_all": {
       "abs_biomass_any": 249,
-      "advice_any": 2,
+      "advice_any": 20,
       "any_biomass_any": 254,
       "by_region": {
         "Atlantic Ocean": 12,
@@ -64,14 +64,14 @@
         "at_least_5": 27
       },
       "limit_catch_abs_biomass_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 2
+        "at_least_5": 20
       },
       "limit_catch_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 2
+        "at_least_5": 20
       },
       "limit_catch_any_biomass": {
         "at_least_10": 21,
@@ -79,9 +79,9 @@
         "at_least_5": 27
       },
       "limit_catch_any_biomass_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 2
+        "at_least_5": 20
       },
       "rel_status_any": 254,
       "stocks": 254
@@ -89,7 +89,7 @@
     "candidates_by_route": {
       "alaska": {
         "abs_biomass_any": 18,
-        "advice_any": 0,
+        "advice_any": 18,
         "any_biomass_any": 18,
         "by_region": {
           "US Alaska": 18
@@ -107,14 +107,14 @@
           "at_least_5": 18
         },
         "limit_catch_abs_biomass_advice": {
-          "at_least_10": 0,
+          "at_least_10": 15,
           "at_least_20": 0,
-          "at_least_5": 0
+          "at_least_5": 18
         },
         "limit_catch_advice": {
-          "at_least_10": 0,
+          "at_least_10": 15,
           "at_least_20": 0,
-          "at_least_5": 0
+          "at_least_5": 18
         },
         "limit_catch_any_biomass": {
           "at_least_10": 15,
@@ -122,9 +122,9 @@
           "at_least_5": 18
         },
         "limit_catch_any_biomass_advice": {
-          "at_least_10": 0,
+          "at_least_10": 15,
           "at_least_20": 0,
-          "at_least_5": 0
+          "at_least_5": 18
         },
         "rel_status_any": 18,
         "stocks": 18
@@ -232,7 +232,7 @@
     },
     "candidates_meeting_cohort_rule": {
       "abs_biomass_any": 21,
-      "advice_any": 1,
+      "advice_any": 16,
       "any_biomass_any": 21,
       "by_region": {
         "Atlantic Ocean": 4,
@@ -253,14 +253,14 @@
         "at_least_5": 21
       },
       "limit_catch_abs_biomass_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 1
+        "at_least_5": 16
       },
       "limit_catch_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 1
+        "at_least_5": 16
       },
       "limit_catch_any_biomass": {
         "at_least_10": 21,
@@ -268,9 +268,9 @@
         "at_least_5": 21
       },
       "limit_catch_any_biomass_advice": {
-        "at_least_10": 1,
+        "at_least_10": 16,
         "at_least_20": 0,
-        "at_least_5": 1
+        "at_least_5": 16
       },
       "rel_status_any": 21,
       "stocks": 21

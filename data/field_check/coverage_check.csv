@@ -7,7 +7,7 @@ ALBANATL,candidate,Atlantic Ocean,ram,15,87,86,85,86,0,15,15,15,0,0,0
 ALBANPAC,candidate,Pacific Ocean,ram,0,85,53,53,53,0,0,0,0,0,0,0
 ALBASATL,candidate,Atlantic Ocean,ram,18,69,59,60,60,0,18,17,17,0,0,0
 ALBASPAC,candidate,Pacific Ocean,ram,0,69,60,60,60,0,0,0,0,0,0,0
-ALPLAICBSAI,candidate,US Alaska,alaska,20,46,47,47,47,0,14,14,14,0,0,0
+ALPLAICBSAI,candidate,US Alaska,alaska,20,46,47,47,47,20,14,14,14,14,14,14
 ALSKABSAI,candidate,US Alaska,ram,0,70,71,71,71,0,0,0,0,0,0,0
 AMPL23K,cohort_148,Canada East Coast,ram,39,52,34,0,34,0,38,34,34,0,0,0
 AMPL3Ps,cohort_148,Canada East Coast,ram,40,54,30,0,30,0,40,30,30,0,0,0
@@ -19,15 +19,15 @@ ANCHOSA,cohort_148,Southern Africa,ram,33,71,36,0,36,26,33,33,33,26,26,26
 ANGLVIIIc-IXa,candidate,European Union,ram,0,43,42,41,42,0,0,0,0,0,0,0
 ARCSURF4RST,cohort_148,Canada East Coast,ram,21,22,0,0,0,0,21,0,0,0,0,0
 ARCSURFGB,cohort_148,Canada East Coast,ram,22,22,0,0,0,0,22,0,0,0,0,0
-ARFLOUNDBSAI,candidate,US Alaska,alaska,20,51,45,45,45,0,14,14,14,0,0,0
-ARFLOUNDGA,candidate,US Alaska,alaska,20,60,61,61,61,0,14,14,14,0,0,0
+ARFLOUNDBSAI,candidate,US Alaska,alaska,20,51,45,45,45,20,14,14,14,14,14,14
+ARFLOUNDGA,candidate,US Alaska,alaska,20,60,61,61,61,20,14,14,14,14,14,14
 ARFLOUNDPCOAST,candidate,US West Coast,ram,0,106,108,108,108,0,0,0,0,0,0,0
 ARGANCHONARG,cohort_148,South America,ram,26,30,30,30,30,26,26,26,26,26,26,26
 ARGANCHOSARG,cohort_148,South America,ram,22,30,30,30,30,17,22,22,22,16,16,16
 ARGHAKENARG,candidate,South America,ram,18,33,33,33,33,12,18,18,18,12,12,12
 ARGHAKESARG,cohort_148,South America,ram,20,33,29,29,29,14,19,19,19,13,13,13
 ATHAL4RST,cohort_148,Canada East Coast,ram,31,58,0,0,0,0,30,0,0,0,0,0
-ATKABSAI,candidate,US Alaska,alaska,20,43,44,44,44,0,13,13,13,0,0,0
+ATKABSAI,candidate,US Alaska,alaska,20,43,44,44,44,20,13,13,13,13,13,13
 ATLCROAKMATLC,candidate,US East Coast,ram,0,36,36,36,36,0,0,0,0,0,0,0
 AUSSALMONNZ,candidate,New Zealand,ram,9,84,85,85,85,0,9,9,9,0,0,0
 AWOLF5YZ,candidate,US East Coast,ram,0,52,52,52,52,0,0,0,0,0,0,0
@@ -104,19 +104,19 @@ DKROCKPCOAST,candidate,US West Coast,ram,0,107,107,107,107,0,0,0,0,0,0,0
 DOYSFS,cohort_148,New Zealand,ram,47,106,107,107,107,0,47,47,47,0,0,0
 DSOLEGA,candidate,US Alaska,ram,0,41,42,42,42,0,0,0,0,0,0,0
 DSOLEPCOAST,candidate,US West Coast,ram,0,111,111,111,111,0,0,0,0,0,0,0
-DUSROCKGA,candidate,US Alaska,alaska,15,44,44,44,44,0,9,9,9,0,0,0
+DUSROCKGA,candidate,US Alaska,alaska,15,44,44,44,44,15,9,9,9,9,9,9
 DVANGSAWC,cohort_148,Southern Africa,ram,13,28,28,28,28,0,13,13,13,0,0,0
 EBASSIVbc-VII,candidate,European Union,ram,0,36,37,36,37,0,0,0,0,0,0,0
 EBASSVIIIab,candidate,European Union,ices,0,36,37,36,37,0,0,0,0,0,0,0
 ECSOLESASC,cohort_148,Southern Africa,ram,42,100,101,101,101,0,42,42,42,0,0,0
 FLSOLEBSAI,candidate,US Alaska,ram,0,57,57,57,57,0,0,0,0,0,0,0
-FLSOLEGA,candidate,US Alaska,alaska,20,42,40,40,40,0,13,11,11,0,0,0
+FLSOLEGA,candidate,US Alaska,alaska,20,42,40,40,40,20,13,11,11,13,11,11
 FMEG8c9a,candidate,European Union,ram,0,35,36,35,36,0,0,0,0,0,0,0
 GAGGM,candidate,US Southeast and Gulf,ram,0,57,57,57,57,0,0,0,0,0,0,0
 GAGSATLC,candidate,US Southeast and Gulf,ram,0,58,58,58,58,0,0,0,0,0,0,0
 GEMFISHNZ,cohort_148,New Zealand,ram,36,73,73,73,73,0,36,36,36,0,0,0
 GHAL4RST,cohort_148,Canada East Coast,ram,41,53,0,33,33,0,41,0,33,0,0,0
-GHALBSAI,candidate,US Alaska,alaska,20,76,76,76,76,0,14,14,14,0,0,0
+GHALBSAI,candidate,US Alaska,alaska,20,76,76,76,76,20,14,14,14,14,14,14
 GHALV-VI-XII-XIV,candidate,European Union,ram,0,61,0,62,62,0,0,0,0,0,0,0
 GKCRABAIES,candidate,US Alaska,ram,0,28,32,32,32,0,0,0,0,0,0,0
 GKCRABAIWS,candidate,US Alaska,ram,0,28,32,32,32,0,0,0,0,0,0,0
@@ -162,7 +162,7 @@ JMACKTSST,candidate,Japan,ram,0,47,47,47,47,0,0,0,0,0,0,0
 KELPGREENLINGORECOAST,candidate,US West Coast,ram,0,100,101,101,101,0,0,0,0,0,0,0
 KINGKLIPSAWC,cohort_148,Southern Africa,ram,15,87,34,0,34,0,13,13,13,0,0,0
 KMACKGM,candidate,US Southeast and Gulf,ram,0,88,89,89,89,0,0,0,0,0,0,0
-KMFLOUNBSAI,candidate,US Alaska,alaska,16,29,30,30,30,0,9,9,9,0,0,0
+KMFLOUNBSAI,candidate,US Alaska,alaska,16,29,30,30,30,16,9,9,9,9,9,9
 LINGCODNPCOAST,candidate,US West Coast,ram,0,133,133,133,133,0,0,0,0,0,0,0
 LINGCODSPCOAST,candidate,US West Coast,ram,0,132,133,133,133,0,0,0,0,0,0,0
 LINGVa,candidate,Europe non EU,ram,0,39,40,38,40,0,0,0,0,0,0,0
@@ -179,7 +179,7 @@ MENATLAN,candidate,US East Coast,ram,5,82,67,67,67,0,5,5,5,0,0,0
 MORWONGESE,candidate,Australia,ram,0,106,106,106,106,0,0,0,0,0,0,0
 MORWONGWSE,candidate,Australia,ram,0,32,32,32,32,0,0,0,0,0,0,0
 MUTSNAPSATLCGM,candidate,US Southeast and Gulf,ram,0,33,33,33,33,0,0,0,0,0,0,0
-NROCKBSAI,candidate,US Alaska,alaska,20,44,45,45,45,0,14,14,14,0,0,0
+NROCKBSAI,candidate,US Alaska,alaska,20,44,45,45,45,20,14,14,14,14,14,14
 NROCKGA,candidate,US Alaska,ram,0,59,60,60,60,0,0,0,0,0,0,0
 NRSOLEEBSAI,candidate,US Alaska,ram,0,46,46,46,46,0,0,0,0,0,0,0
 NRSOLEGA,candidate,US Alaska,ram,0,43,42,42,42,0,0,0,0,0,0,0
@@ -227,11 +227,11 @@ PCEELARGS,cohort_148,South America,ram,17,35,34,34,34,14,17,16,16,14,13,13
 PCEELCSCH,cohort_148,South America,ram,21,43,43,43,43,5,21,21,21,5,5,5
 PCEELSCH,cohort_148,South America,ram,21,43,43,43,43,5,21,21,21,5,5,5
 PCOD5AB,cohort_148,Canada West Coast,ram,16,68,59,0,59,0,16,16,16,0,0,0
-PCODBS,candidate,US Alaska,alaska,13,44,45,45,45,0,7,7,7,0,0,0
-PCODGA,candidate,US Alaska,alaska,20,43,44,44,44,0,13,13,13,0,0,0
+PCODBS,candidate,US Alaska,alaska,13,44,45,45,45,13,7,7,7,7,7,7
+PCODGA,candidate,US Alaska,alaska,20,43,44,44,44,20,13,13,13,13,13,13
 PCODHS,cohort_148,Canada West Coast,ram,21,69,59,59,59,0,21,21,21,0,0,0
 PCODWCVANI,candidate,Canada West Coast,ram,0,65,64,64,64,0,0,0,0,0,0,0
-PERCHEBSAI,candidate,US Alaska,alaska,20,61,62,62,62,0,14,14,14,0,0,0
+PERCHEBSAI,candidate,US Alaska,alaska,20,61,62,62,62,20,14,14,14,14,14,14
 PERCHHG,candidate,Canada West Coast,ram,34,77,78,78,78,0,34,34,34,0,0,0
 PHAKEPCOAST,candidate,US West Coast,ram,0,55,56,56,56,0,0,0,0,0,0,0
 PHALNPAC,candidate,US Alaska,ram,0,132,29,29,29,0,0,0,0,0,0,0
@@ -246,7 +246,7 @@ POLL5YZ,candidate,US East Coast,ram,0,59,49,49,49,0,0,0,0,0,0,0
 POLLIEG,candidate,Europe non EU,ram,0,43,44,44,44,0,0,0,0,0,0,0
 POLLNEAR,candidate,Europe non EU,ices,0,61,62,62,62,0,0,0,0,0,0,0
 POLLNS-VI-IIIa,candidate,European Union,ram,0,54,55,49,55,0,0,0,0,0,0,0
-POPERCHGA,candidate,US Alaska,alaska,20,60,61,61,61,0,14,14,14,0,0,0
+POPERCHGA,candidate,US Alaska,alaska,20,60,61,61,61,20,14,14,14,14,14,14
 POPERCHPCOAST,candidate,US West Coast,ram,0,99,100,100,100,0,0,0,0,0,0,0
 PRGURNGUR3,cohort_148,New Zealand,ram,35,37,37,37,37,0,35,35,35,0,0,0
 PRGURNGUR7,cohort_148,New Zealand,ram,35,35,35,35,35,0,35,35,35,0,0,0
@@ -257,7 +257,7 @@ QUAHATLC,candidate,US East Coast,ram,0,39,39,39,39,0,0,0,0,0,0,0
 REDFEAUS,candidate,Australia,ram,0,42,42,42,42,0,0,0,0,0,0,0
 REDFISHSPP3LN,cohort_148,Canada East Coast,ram,40,55,50,55,55,0,40,35,40,0,0,0
 REDFISHSPPUT2,cohort_148,Canada East Coast,ram,12,58,0,0,0,0,12,0,0,0,0,0
-REXSOLEGA,candidate,US Alaska,alaska,20,36,37,36,37,0,11,11,11,0,0,0
+REXSOLEGA,candidate,US Alaska,alaska,20,36,37,36,37,20,11,11,11,11,11,11
 RGROUPGM,candidate,US Southeast and Gulf,ram,0,55,33,33,33,0,0,0,0,0,0,0
 RGROUPSATL,candidate,US Southeast and Gulf,ram,0,33,40,40,40,0,0,0,0,0,0,0
 RHERRTSST,candidate,Japan,ram,0,43,43,43,43,0,0,0,0,0,0,0
@@ -380,9 +380,9 @@ WITFLOUN4RST,cohort_148,Canada East Coast,ram,40,62,61,61,61,0,40,40,40,0,0,0
 WITFLOUN5Y,candidate,US East Coast,ram,0,85,54,33,54,0,0,0,0,0,0,0
 WITFLOUNIIIa-IV-VIId,candidate,European Union,ram,0,70,71,71,71,0,0,0,0,0,0,0
 WMARLINATL,candidate,Atlantic Ocean,ram,0,63,62,62,62,0,0,0,0,0,0,0
-WPOLLAI,candidate,US Alaska,alaska,20,44,44,44,44,0,14,14,14,0,0,0
-WPOLLEBS,candidate,US Alaska,alaska,20,57,58,58,58,0,14,14,14,0,0,0
-WPOLLGA,candidate,US Alaska,alaska,20,57,52,52,52,0,14,14,14,0,0,0
+WPOLLAI,candidate,US Alaska,alaska,20,44,44,44,44,20,14,14,14,14,14,14
+WPOLLEBS,candidate,US Alaska,alaska,20,57,58,58,58,20,14,14,14,14,14,14
+WPOLLGA,candidate,US Alaska,alaska,20,57,52,52,52,20,14,14,14,14,14,14
 WPOLLNAVAR,cohort_148,Other,ram,20,38,30,30,30,7,19,19,19,5,5,5
 WPOLLNSO,cohort_148,Other,ram,40,57,61,61,61,11,38,38,38,9,9,9
 WPOLLWBS,cohort_148,Other,ram,17,46,43,43,43,6,13,9,9,2,1,1
@@ -399,5 +399,5 @@ YFINCWPAC,candidate,Pacific Ocean,ram,0,71,67,67,67,0,0,0,0,0,0,0
 YFINEIO,candidate,Indian Ocean,ram,0,71,71,71,71,0,0,0,0,0,0,0
 YFINEPAC,candidate,Pacific Ocean,ram,0,101,42,45,45,0,0,0,0,0,0,0
 YNOSESKACSCH,cohort_148,South America,ram,17,36,36,36,36,0,17,17,17,0,0,0
-YSOLEBSAI,candidate,US Alaska,alaska,20,67,68,68,68,0,14,14,14,0,0,0
+YSOLEBSAI,candidate,US Alaska,alaska,20,67,68,68,68,20,14,14,14,14,14,14
 YTROCKNPCOAST,candidate,US West Coast,ram,0,128,129,129,129,0,0,0,0,0,0,0
