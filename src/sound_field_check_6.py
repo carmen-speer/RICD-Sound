@@ -1,5 +1,6 @@
 """Field check 6: joint channel coverage for the headline removals cohort and candidate expansion stocks.
 Written by Claude, December 17, 2026, under the Gate E coverage ruling.
+Revision 2 (same evening): Alaska ABC-cell presence counted as advice for Alaska-route stocks; the first run counted Alaska advice only where the eligibility run had selected it.
 
 Metadata only. Reads which RAM series exist for which years (a year counts when its cell is filled,
 as in the eligibility run), which years the Alaska specification files carry a TAC cell, and the
@@ -65,6 +66,7 @@ def advice_years():
 
 def alaska_tac_years(tmp, km, info):
     out = defaultdict(set)
+    abc = defaultdict(set)
     for file, url in ALASKA_FILES.items():
         path = tmp / (file + '.csv')
         download(url, path)
@@ -82,9 +84,12 @@ def alaska_tac_years(tmp, km, info):
                     y = integer_year(r['YEAR'])
                     if y is None:
                         problems.append({'stock': s, 'field': 'alaska_YEAR', 'row': n})
-                    elif str(r['TOTAL_ALLOWABLE_CATCH'] or '').strip():
+                        continue
+                    if str(r['TOTAL_ALLOWABLE_CATCH'] or '').strip():
                         out[s].add(y)
-    return out
+                    if str(r['ACCEPTABLE_BIOLOGICAL_CATCH'] or '').strip():
+                        abc[s].add(y)
+    return out, abc
 
 
 def ices_field_names(info):
@@ -111,7 +116,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         stocks, vintages, series, units = archive_ram(tmp, hashes, info)
-        ak_tac = alaska_tac_years(tmp, km, info)
+        ak_tac, ak_abc = alaska_tac_years(tmp, km, info)
     ices_fields = ices_field_names(info)
     candidates = (panel | set(km)) - c148
     records = []
@@ -130,7 +135,7 @@ def main():
             ys['limit_alaska'] = ak_tac.get(s, set())
             ys['limit'] = ys['limit'] | ys['limit_alaska']
         ys['any_biomass'] = ys['abs_biomass'] | ys['rel_status']
-        ys['advice'] = ys['advice_ram'] | adv.get(s, set())
+        ys['advice'] = ys['advice_ram'] | adv.get(s, set()) | (ak_abc.get(s, set()) if route == 'alaska' else set())
         rec = {'stockid': s, 'group': 'cohort_148' if s in c148 else 'candidate', 'region': stocks[s]['region'], 'external_route': route}
         for g in ('limit', 'catch', 'abs_biomass', 'rel_status', 'any_biomass', 'advice'):
             rec[g + '_years'] = len(ys[g])
