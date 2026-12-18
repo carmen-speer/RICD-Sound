@@ -1,4 +1,5 @@
-# Blind, metadata-only identifiability and power simulation.
+# Blind, metadata-only identifiability and power simulation, revision 2 (biomass outcome).
+# The benchmark refuses to start until collapse-probability scenarios are ruled.
 # All specified grids and resample counts retained; independent jobs split
 # the computational work. Only the final two pooled outputs are committed.
 name: sound power simulation
@@ -34,6 +35,7 @@ jobs:
       fail-fast: false
       matrix:
         population: [pop42, pop81, pop152, pop169]
+        # The primary-population r7 shard also runs the paired R7 sensitivity grid.
         group: [event, power-low, power-central, power-high, sensitivity, r7]
     runs-on: ubuntu-24.04
     timeout-minutes: 360
@@ -47,7 +49,7 @@ jobs:
         with:
           name: sound-power-benchmark
           path: ${{ runner.temp }}/sound-power-simulation
-      - name: Run registered scenarios
+      - name: Run registered collapse scenarios
         run: |
           python src/sound_power_simulation.py --mode shard \
             --population "${{ matrix.population }}" \

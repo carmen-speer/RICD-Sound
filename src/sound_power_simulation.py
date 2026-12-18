@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RICD-Sound blind power simulation, specification dated 2026-12-18.
+"""RICD-Sound blind power simulation, revision 2 (biomass outcome), 2026-12-18.
 
 Only input data: data/simulation/sim_inputs.csv. All outcomes and flags are
 synthetic. Run with no arguments for the complete serial simulation, or use
@@ -25,15 +25,20 @@ import numpy as np
 INPUT = Path("data/simulation/sim_inputs.csv")
 OUTPUT = Path("data/simulation")
 POPS = ("pop42", "pop81", "pop152", "pop169")
-PS = (0.10, 0.175, 0.25)
+# Collapse-probability settings, ruled December 18, 2026 after the blind literature check
+# (cumulative probability of operational biological collapse over the reference duration T).
+# Order: low, central, high, pessimistic. Adequacy gates are judged at the central value.
+P0 = 0.18
+PS = (0.10, P0, 0.30, 0.07)
 RHOS = (0.0, 0.1, 0.3)
 LAMBDAS = (0.2, 0.5, 0.8)
 PAIRS = ((0.30, 0.20), (0.40, 0.30), (0.50, 0.40),
          (0.40, 0.20), (0.50, 0.30), (0.60, 0.40),
          (0.50, 0.20), (0.60, 0.30), (0.70, 0.40))
-P0, RHO0, LAMBDA0 = 0.175, 0.1, 0.5
+RHO0, LAMBDA0 = 0.1, 0.5
 S0, F0 = 0.50, 0.30
 HORIZON = 5
+CONFIRMATION_YEARS = 1
 EXCLUDE_INCOMPLETE_HORIZONS = True
 REPLICATES = 2000
 ESCALATED_REPLICATES = 10000
@@ -43,6 +48,8 @@ BASE_SEED = 20261218
 MIN_EVENTS = 10
 GATE = 0.80
 R7_CORRELATION = 0.5
+R7_SENSITIVITY_CORRELATIONS = (0.25, 0.5, 0.75)
+R7_BASELINE_PAIRS = ((S0, F0), (0.40, 0.30), (0.30, 0.30))
 Z95 = 1.959963984540054
 NODES, WEIGHTS = np.polynomial.hermite.hermgauss(64)
 WEIGHTS = WEIGHTS / np.sqrt(np.pi)
@@ -50,7 +57,16 @@ GROUPS = ("event", "power-low", "power-central", "power-high",
           "sensitivity", "r7")
 REQUIRED = ("stockid", "institution", *POPS, "first_pred_year",
             "last_pred_year", "ascertain_from", "ascertain_to",
-            "n_eligible_years", "eligible_years", "gaps_in_eligibility")
+            "n_eligible_years", "eligible_years", "gaps_in_eligibility", "biomass_series")
+
+
+def check_collapse_scenarios():
+    if P0 is None or any(p is None for p in PS):
+        raise ValueError("The collapse scenarios have not been ruled.")
+    if (len(PS) != 4 or PS[1] != P0 or len(set(PS)) != 4
+            or any(not isinstance(p, (int, float)) or not 0 < p < 1 for p in PS)):
+        raise ValueError("Expected four distinct collapse probabilities in (0, 1), "
+                         "with the named central value in the second position")
 
 
 def stamp():
@@ -90,6 +106,11 @@ def read_inputs():
                 "first_pred_year", "last_pred_year", "ascertain_from", "ascertain_to"))
             if not (1 <= first <= last <= 9999 and 1 <= af <= at <= 9999):
                 raise ValueError("invalid year endpoints")
+            if af != first:
+                raise ValueError("ascertain_from must equal first_pred_year")
+            biomass_series = row["biomass_series"].strip()
+            if biomass_series not in ("ssb", "tb"):
+                raise ValueError("biomass_series must be ssb or tb")
             tokens = row["eligible_years"].split(";")
             if any(not token.strip().isdecimal() for token in tokens):
                 raise ValueError("eligible_years must be semicolon-separated integers")
@@ -102,13 +123,11 @@ def read_inputs():
             if gap not in (0, 1) or gap != int(len(years) != last - first + 1):
                 raise ValueError("gaps_in_eligibility inconsistent with listed years")
             ids.add(sid)
-            rows.append((sid, institution, membership, first, last, af, at, years))
+            rows.append((sid, institution, membership, first, last, af, at, years, biomass_series))
         except (ValueError, TypeError) as exc:
             raise ValueError(f"Malformed input at CSV line {lineno}: {exc}") from exc
     if not rows:
         raise ValueError("Input has no prediction-eligible stocks")
-    if len({r[6] for r in rows}) != 1:
-        raise ValueError("ascertain_to must be identical across all stocks")
     rows.sort(key=lambda row: row[0])
     duration = float(np.median([r[4] - r[3] + 1 for r in rows]))
     populations = {p: Population([r for r in rows if r[2][i]], p)
@@ -131,23 +150,31 @@ class Population:
         self.k = len(self.institutions)
         self.groups = [np.flatnonzero(self.inst == k) for k in range(self.k)]
         self.gap_count = sum(len(r[7]) != r[4] - r[3] + 1 for r in rows)
+        self.biomass_series_counts = {series: sum(r[8] == series for r in rows)
+                                      for series in ("ssb", "tb")}
         # Prefix sum over calendar offsets: list membership, never fill gaps.
         span = int(np.max(self.last - self.first + 1))
         mask = np.zeros((self.n, span), dtype=np.int64)
+        eligible_mask = np.zeros_like(mask)
         for i, row in enumerate(rows):
             years = np.asarray(row[7], dtype=np.int64)
             keep = years >= self.af[i]
+            eligible_mask[i, years[keep] - self.first[i]] = 1
             if EXCLUDE_INCOMPLETE_HORIZONS:
-                keep &= years + HORIZON <= self.at[i]
+                keep &= years + HORIZON + CONFIRMATION_YEARS <= self.at[i]
             mask[i, years[keep] - self.first[i]] = 1
         self.prefix = np.pad(np.cumsum(mask, axis=1), ((0, 0), (1, 0)))
+        self.eligible_prefix = np.pad(np.cumsum(eligible_mask, axis=1), ((0, 0), (1, 0)))
         self.span = span
         self.possible_years = int(mask.sum())
 
     def metadata(self):
         return {"population": self.label, "n_stocks": self.n,
                 "n_institutions": self.k, "n_stocks_with_eligibility_gaps": self.gap_count,
-                "potential_scored_stock_years_before_simulated_closures": self.possible_years}
+                "population_role": ("primary candidate biomass-outcome cohort" if self.label == "pop169"
+                                    else "comparison: closure-coverage population of the first simulation"),
+                "biomass_series_counts": self.biomass_series_counts,
+                "potential_scored_stock_years_before_simulated_collapse": self.possible_years}
 
 
 def logistic(x):
@@ -220,30 +247,37 @@ def simulated_truth(pop, p, rho, duration, n, rng):
     # exactly geometric waiting with hazard h in discrete annual intervals.
     # The underlying wait also permits the common-T check for fractional T.
     wait = rng.exponential(size=hz.shape) / -np.log1p(-hz)
-    fixed_t_closed = wait < duration
+    fixed_t_onset = wait < duration
     follow = pop.follow[None, :]
     occurred = wait < follow
-    # For a closure in first_pred_year, offset=0; it has no scored warnings.
+    # An onset in first_pred_year has offset=0 and no scored warnings.
     # For censored stocks, use follow as the exclusive year cutoff.
     offset = np.floor(np.minimum(wait, follow)).astype(np.int64)
+    confirmed = occurred & (offset + CONFIRMATION_YEARS < follow)
+    unconfirmed = occurred & ~confirmed
     stop = np.minimum(offset, pop.span)
     pos_start = np.clip(offset - HORIZON, 0, pop.span)
     stock_index = np.arange(pop.n)[None, :]
     scored = pop.prefix[stock_index, stop]
-    positives = np.where(occurred, scored - pop.prefix[stock_index, pos_start], 0)
+    # If no simulated onset occurs within observation, every remaining eligible
+    # year without a complete horizon is lost to that observation constraint,
+    # including listed prediction years after ascertain_to.
+    eligible_stop = np.where(occurred, stop, pop.span)
+    incomplete_horizons = pop.eligible_prefix[stock_index, eligible_stop] - scored
+    positives = np.where(confirmed, scored - pop.prefix[stock_index, pos_start], 0)
     negatives = scored - positives
     if np.any(positives < 0) or np.any(negatives < 0):
         raise AssertionError("Invalid scored-year counts")
     events = (positives > 0).sum(axis=1)
     # Pairwise Pearson correlations across replicates, within institutions.
-    # Ever closed refers to the simulated first-prediction through
-    # ascertain_to calendar window (including pre-ascertainment closures).
+    # Ever confirmed collapsed refers to the simulated first-prediction
+    # through ascertain_to calendar window.
     cors = []
     undefined_pairs = 0
     for group in pop.groups:
         if len(group) < 2:
             continue
-        arr = occurred[:, group].astype(float)
+        arr = confirmed[:, group].astype(float)
         ix, iy = np.triu_indices(len(group), k=1)
         var = arr.std(axis=0)
         valid = (var[ix] > 0) & (var[iy] > 0)
@@ -252,23 +286,24 @@ def simulated_truth(pop, p, rho, duration, n, rng):
             centered = arr - arr.mean(axis=0)
             cov = centered.T @ centered / n
             cors.extend((cov[ix[valid], iy[valid]] / (var[ix[valid]] * var[iy[valid]])).tolist())
-    # By exposure year, all stocks at risk until closure/censoring.
+    # By exposure year, all stocks at risk until onset/censoring. The onset
+    # hazard includes unconfirmed final-year onsets, not just confirmed events.
     risk_length = np.where(occurred, offset + 1, follow)
     max_follow = int(pop.follow.max())
     risk_hist = np.bincount(risk_length.ravel(), minlength=max_follow + 1)
     risk_counts = np.cumsum(risk_hist[::-1])[::-1][1:]
-    closure_counts = np.bincount((offset[occurred] + 1), minlength=max_follow + 1)[1:]
+    onset_counts = np.bincount((offset[occurred] + 1), minlength=max_follow + 1)[1:]
     annual = [{"exposure_year": i + 1, "at_risk": int(risk),
-               "closures": int(ev), "realised_hazard": float(ev / risk) if risk else None}
-              for i, (risk, ev) in enumerate(zip(risk_counts, closure_counts))]
+               "onsets": int(ev), "realised_hazard": float(ev / risk) if risk else None}
+              for i, (risk, ev) in enumerate(zip(risk_counts, onset_counts))]
     mean_inst_hazard = hz_inst.mean(axis=1)
-    cumulative = aggregate_check(fixed_t_closed.mean(axis=1), p if rho == 0 else None)
+    cumulative = aggregate_check(fixed_t_onset.mean(axis=1), p if rho == 0 else None)
     diagnostics = {
         "h0": h0, "a": a, "sigma": sigma,
         "quadrature_marginal_hazard": float(WEIGHTS @ logistic(a + math.sqrt(2)*sigma*NODES)),
         "calibrated_marginal_annual_hazard_check": aggregate_check(mean_inst_hazard, h0),
         "realised_hazard_by_exposure_year": annual,
-        "cumulative_closure_probability_over_T": cumulative,
+        "cumulative_collapse_onset_probability_over_T": cumulative,
         "implied_outcome_correlation": float(np.mean(cors)) if cors else None,
         "outcome_correlation_defined_pairs": len(cors),
         "outcome_correlation_undefined_pairs": undefined_pairs,
@@ -279,6 +314,9 @@ def simulated_truth(pop, p, rho, duration, n, rng):
         "E_p90": float(np.percentile(events, 90)),
         "mean_scored_stock_years": float(scored.sum(axis=1).mean()),
         "mean_positive_stock_years": float(positives.sum(axis=1).mean()),
+        "mean_confirmed_collapses": float(confirmed.sum(axis=1).mean()),
+        "mean_unconfirmed_final_year_onsets": float(unconfirmed.sum(axis=1).mean()),
+        "mean_stock_years_lost_to_incomplete_horizons": float(incomplete_horizons.sum(axis=1).mean()),
     }
     return positives, negatives, events, diagnostics
 
@@ -376,11 +414,11 @@ def power_stats(pop, positives, negatives, events, s, f, lam, rng, central):
     return result
 
 
-def r7_stats(positives, negatives, events, bs, bf, rng):
+def r7_stats(positives, negatives, events, bs, bf, rng, correlation):
     n = len(events)
     sd = sd_for_icc(LAMBDA0)
     v = rng.normal(0, sd, size=positives.shape)
-    w = R7_CORRELATION * v + math.sqrt(1 - R7_CORRELATION**2)*rng.normal(0, sd, size=v.shape)
+    w = correlation * v + math.sqrt(1 - correlation**2)*rng.normal(0, sd, size=v.shape)
     tp, fp, c, d = flag_counts(positives, negatives, v, S0, F0, sd, rng)
     bp, bfp, bc, bd = flag_counts(positives, negatives, w, bs, bf, sd, rng)
     data = np.stack((positives, negatives, tp, fp, bp, bfp), axis=-1)
@@ -405,7 +443,8 @@ def r7_stats(positives, negatives, events, bs, bf, rng):
         "realised_F_check": ratio_check(totals[:, 3], totals[:, 1], F0),
         "baseline_realised_S_check": ratio_check(totals[:, 4], totals[:, 0], bs),
         "baseline_realised_F_check": ratio_check(totals[:, 5], totals[:, 1], bf),
-        "persistent_stock_effect_correlation": R7_CORRELATION,
+        "persistent_stock_effect_correlation": correlation,
+        "r7_power_interpretation": "Illustrative under the stated model; not established or empirically calibrated power.",
     }
 
 
@@ -415,12 +454,14 @@ def central_settings(p, rho, s, f, lam):
 
 def scenario_table():
     """Fixed scenario order. Central power row is also the sensitivity row."""
+    check_collapse_scenarios()
     result = []
-    def add(pop, group, kind, p, rho, s=None, f=None, lam=None, bs=None, bf=None, grids=None):
+    def add(pop, group, kind, p, rho, s=None, f=None, lam=None, bs=None, bf=None,
+            grids=None, correlation=None):
         result.append({"scenario_index": len(result), "population": pop, "group": group,
                        "kind": kind, "p": p, "rho": rho, "S": s, "F": f,
                        "lambda": lam, "baseline_S": bs, "baseline_F": bf,
-                       "grids": grids or [kind]})
+                       "r7_correlation": correlation, "grids": grids or [kind]})
     for pop in POPS:
         for p in PS:
             for rho in RHOS:
@@ -433,8 +474,18 @@ def scenario_table():
             for rho in RHOS:
                 if (p, rho) != (P0, RHO0):
                     add(pop, "sensitivity", "power", p, rho, S0, F0, LAMBDA0, grids=["sensitivity"])
-        for bs, bf in ((S0, F0), (0.40, 0.30)):
-            add(pop, "r7", "r7", P0, RHO0, S0, F0, LAMBDA0, bs, bf)
+        for bs, bf in R7_BASELINE_PAIRS[:2]:
+            grids = ["r7", "r7_sensitivity"] if pop == "pop169" else ["r7"]
+            add(pop, "r7", "r7", P0, RHO0, S0, F0, LAMBDA0, bs, bf,
+                grids=grids, correlation=R7_CORRELATION)
+        if pop == "pop169":
+            # The two overlapping central-correlation R7 scenarios are reused.
+            for correlation in R7_SENSITIVITY_CORRELATIONS:
+                for bs, bf in R7_BASELINE_PAIRS:
+                    if correlation == R7_CORRELATION and (bs, bf) in R7_BASELINE_PAIRS[:2]:
+                        continue
+                    add(pop, "r7", "r7", P0, RHO0, S0, F0, LAMBDA0, bs, bf,
+                        grids=["r7_sensitivity"], correlation=correlation)
     return result
 
 
@@ -456,9 +507,11 @@ def run_one(spec, pop, duration, n, escalation=False):
         row.update(power_stats(pop, positives, negatives, events, s, f, lam, rng, central))
         row["true_J"] = round(s - f, 12)
     elif spec["kind"] == "r7":
-        row.update(r7_stats(positives, negatives, events, spec["baseline_S"], spec["baseline_F"], rng))
+        row.update(r7_stats(positives, negatives, events, spec["baseline_S"], spec["baseline_F"],
+                            rng, spec["r7_correlation"]))
         row["true_J"] = round(s - f, 12)
         row["true_baseline_J"] = round(spec["baseline_S"] - spec["baseline_F"], 12)
+        row["true_J_advantage"] = round(row["true_J"] - row["true_baseline_J"], 12)
     row["runtime_seconds"] = time.perf_counter() - started
     return row
 
@@ -550,11 +603,18 @@ def output_tables(rows, populations, duration, digest, bench, timing):
             "gate1_wilson95", "gate2_wilson95")}
         if label == "pop81":
             record["adequate_81"] = r["gate1_pass"] and r["gate2_pass"]
+        if label == "pop169":
+            record["adequate_primary"] = r["gate1_pass"] and r["gate2_pass"]
+        record["population_role"] = r["population_role"]
+        for key in ("mean_scored_stock_years", "mean_positive_stock_years",
+                    "mean_confirmed_collapses", "mean_unconfirmed_final_year_onsets",
+                    "mean_stock_years_lost_to_incomplete_horizons"):
+            record[key] = r[key]
         gates.append(record)
     checks = {
         "rho0_T_check_pop169": [
             {"scenario_index": r["scenario_index"], "p": r["p"],
-             **r["cumulative_closure_probability_over_T"]}
+             **r["cumulative_collapse_onset_probability_over_T"]}
             for r in rows if r["kind"] == "event" and r["population"] == "pop169" and r["rho"] == 0],
         "note": "Monte Carlo checks are reported (95% normal MC interval, not verdict gates). "
                 "Pooled ratios use replicate-level MCSE. Risk-set hazards are descriptive only.",
@@ -565,8 +625,10 @@ def output_tables(rows, populations, duration, digest, bench, timing):
                          "input_sha256": digest, **timing},
         "settings": {
             "T": duration, "p": list(PS), "rho": list(RHOS), "lambda": list(LAMBDAS),
+            "p_scenario_names": ["low", "central", "high", "pessimistic"],
+            "primary_population": "pop169",
             "central": {"p": P0, "rho": RHO0, "lambda": LAMBDA0, "S": S0, "F": F0},
-            "S_F_pairs": PAIRS, "horizon": HORIZON,
+            "S_F_pairs": PAIRS, "horizon": HORIZON, "confirmation_years": CONFIRMATION_YEARS,
             "exclude_incomplete_horizons": EXCLUDE_INCOMPLETE_HORIZONS,
             "replicates": REPLICATES, "escalated_replicates": ESCALATED_REPLICATES,
             "bootstrap_resamples": BOOTSTRAPS,
@@ -574,16 +636,34 @@ def output_tables(rows, populations, duration, digest, bench, timing):
             "interval": "95% percentile; 2,000 simulation resamples approximate the registered 10,000",
             "base_seed": BASE_SEED, "seed_scheme": "SeedSequence(BASE_SEED, spawn_key=(scenario_index, escalation_flag))",
             "scenario_order": "population order pop42,pop81,pop152,pop169; within each: event p/rho, power lambda/S-F, "
-                              "noncentral sensitivity p/rho, R7 equal then advantage",
+                              "noncentral sensitivity p/rho, R7 equal then advantage; "
+                              "primary population adds remaining R7 correlation/baseline-pair sensitivity scenarios",
             "event_minimum": MIN_EVENTS, "gate_probability": GATE, "quadrature_nodes": len(NODES),
             "r7_effect_correlation": R7_CORRELATION,
-            "r7_note": "Illustrative correlation between persistent stock effects. R7 is not a registration gate.",
-            "closure_rate_note": "Literature-informed scenarios, not established formal closure rates.",
-            "closure_model": "First qualifying closure only; reopening not simulated. Hazard accrues through "
-                             "calendar gaps. Score only explicitly listed eligible years.",
-            "implied_outcome_correlation_definition": "Mean within-institution Pearson correlation of ever-closed "
-                                                     "indicators during first prediction year through ascertain_to; "
-                                                     "undefined constant pairs omitted and counted.",
+            "r7_sensitivity_correlations": list(R7_SENSITIVITY_CORRELATIONS),
+            "r7_sensitivity_baseline_pairs": R7_BASELINE_PAIRS,
+            "r7_note": "Illustrative power to show superiority under the stated paired model, "
+                       "not established or empirically calibrated power. R7 is not a power-simulation adequacy gate; "
+                       "the binding R7 pass rule is unchanged.",
+            "collapse_rate_note": "Literature-informed low, central and high scenarios plus a pessimistic "
+                                  "scenario; not established empirical collapse rates.",
+            "collapse_model": "Operational biological collapse: biomass below 20% of its own peak "
+                              "for two consecutive years. Simulated onset is observed only when onset+1 "
+                              "is no later than ascertain_to. Hazard accrues through calendar gaps. "
+                              "Score only explicitly listed eligible years before onset with t+6 <= ascertain_to. "
+                              "Positive if confirmed onset in (t,t+5]; negative if no onset in that interval. "
+                              "E counts confirmed collapses within at least one scored horizon.",
+            "first_event_approximation_limitations": "Stocks enter at first eligible year not in collapse "
+                                                     "(no prevalent collapse at entry). Once an onset occurs "
+                                                     "collapse persists for at least the two confirming years; "
+                                                     "no recovery or re-entry is modelled, and each stock "
+                                                     "contributes at most one event.",
+            "incomplete_horizon_loss_definition": "Eligible prediction years before simulated onset "
+                                                  "(all listed eligible years if no onset occurs within observation) "
+                                                  "that lack the complete t+6 horizon, mean per replicate.",
+            "implied_outcome_correlation_definition": "Mean within-institution Pearson correlation of ever-confirmed "
+                                                     "collapse indicators during first prediction year through "
+                                                     "ascertain_to; undefined constant pairs omitted and counted.",
             "T_definition": "Median inclusive endpoint span among prediction-eligible full-cohort members. "
                             "Fixed-T check uses the equivalent exponential waiting time (also for fractional T).",
             "undefined_J": "Undefined replicates remain in every probability denominator, clear neither R1 nor R7; "
@@ -630,6 +710,7 @@ def main():
     parser.add_argument("--group", choices=GROUPS)
     parser.add_argument("--scratch", type=Path, default=Path("/tmp/sound-power-simulation"))
     args = parser.parse_args()
+    check_collapse_scenarios()
     started = time.perf_counter()
     pop, duration, digest = read_inputs()
     scenarios = scenario_table()
