@@ -1,0 +1,71 @@
+{
+  "record": "Advice-source scoping round 1 (blind agent, page fetches only, structural answers only), December 18, 2026",
+  "purpose": "Whether dated scientific catch advice exists outside RAM, and how each body's law ties catch limits to advice, before the comparative permeability hypothesis is frozen.",
+  "method": "Separate agent; no web search; fetch prompts restricted to structural content (titles, series, years, document types, legal wording); fixed answer format; the deciding session saw only the agent's structural report.",
+  "findings": {
+    "US-NPFMC": {
+      "advice_records": "yes",
+      "form": "ABC with OFL per stock in annual SAFE reports",
+      "years_online": "1998-2026 (pre-1998 not reached)",
+      "indexed": "partly",
+      "binding": "binding since 2007 reauthorization; pre-2007 not established by fetch (prior knowledge, unverified: TAC at or below ABC since the 1980s; tier system from Amendment 56, 1999)"
+    },
+    "US-NEFMC": {
+      "advice_records": "yes from SSC era",
+      "form": "SSC ABC recommendations",
+      "years_online": "2009-2026; pre-2010 NEFSC/GARM advice not reached",
+      "indexed": "partly",
+      "binding": "binding, MSA 302(h)(6), added 2007",
+      "note": "no NEFMC stocks are in the 135-stock simulation cohort"
+    },
+    "Canada-DFO": {
+      "advice_records": "unclear",
+      "note": "not reached: the fetch returned no links and the host is not reachable from this session's network; needs another route"
+    },
+    "ICCAT": {
+      "advice_records": "yes",
+      "form": "stock executive summaries in SCRS reports (form not established)",
+      "years_online": "SCRS biennial reports 1970-71 to 2026; current summaries cover latest assessments only",
+      "indexed": "partly",
+      "binding": "not established by fetch (prior knowledge, unverified: advisory)"
+    },
+    "NZ-MPI": {
+      "advice_records": "status summaries yes; explicit catch advice unclear",
+      "form": "stock status against Harvest Strategy Standard measures",
+      "years_online": "recent plenaries on MPI pages; earlier range not established",
+      "indexed": "partly",
+      "binding": "not established by fetch (prior knowledge, unverified: advisory, Fisheries Act 1996 s13)"
+    },
+    "SouthAfrica-DFFE": {
+      "binding": "not established; status-of-resources reports 2010-2025"
+    },
+    "Chile-Subpesca": {
+      "binding": "not established by fetch (prior knowledge, unverified: binding since Ley 20.657, 2013)"
+    },
+    "Argentina-CFP": {
+      "binding": "not reached (prior knowledge, unverified: Ley 24.922, 1998; likely mixed)"
+    }
+  },
+  "unverified_items": "Every item marked prior knowledge must be verified by fetch before use.",
+  "exposure_log": [
+    {
+      "url": "https://www.subpesca.cl",
+      "stocks": [
+        "Sardina austral",
+        "langostino amarillo",
+        "langostino colorado"
+      ],
+      "kind": "titles of 2027 quota decrees (no values seen)",
+      "who": "scoping agent; the deciding session saw only this description"
+    },
+    {
+      "url": "https://www.subpesca.cl",
+      "stocks": [
+        "Anchoveta (northern Chile)"
+      ],
+      "kind": "titles of seasonal closure (veda) reports for recruitment and spawning (closure information; no values seen)",
+      "who": "scoping agent; the deciding session saw only this description"
+    }
+  ],
+  "exclusion": "The scoping agent is excluded from discretionary decisions on these stocks until independent adjudication. This session saw only the agent's one-line descriptions above (stock names and document kinds, no values)."
+}
