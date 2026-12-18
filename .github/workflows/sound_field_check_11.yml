@@ -1,0 +1,46 @@
+# Field check 11: inputs for the power simulation (metadata only: years with filled limit and catch cells).
+# No value, outcome, closure or score is written, printed or committed.
+# Commits only the two registered output files.
+# Estimated runtime: 10 to 20 minutes (one RAM release and the Alaska specification files).
+name: sound field check 11 - simulation inputs
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Write simulation inputs
+        run: python src/sound_field_check_11.py
+      - name: Commit registered outputs only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          allowed = {b'data/simulation/' + n for n in (b'sim_inputs.csv', b'sim_inputs.json')}
+          for item in subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0'):
+              if not item: continue
+              if b'R' in item[:2] or b'C' in item[:2] or item[3:] not in allowed:
+                  raise SystemExit('Unexpected changed path; refusing commit')
+          PY
+          for file in sim_inputs.csv sim_inputs.json; do
+            path="data/simulation/$file"
+            if [ -f "$path" ]; then git add -- "$path"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record power simulation inputs (metadata only)'
+          git pull --rebase origin main
+          git push
