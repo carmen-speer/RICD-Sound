@@ -25,6 +25,7 @@ from sound_eligibility import rows, sha, now, ROOT
 OUT = ROOT / 'data/field_check'
 SSB_LIMIT, TB_LIMIT = ('SSBlim',), ('TBlim',)
 SSB_MSY, TB_MSY = ('SSBmsy',), ('TBmsy',)
+KEEP = {'SSBlim', 'TBlim', 'SSBmsy', 'TBmsy'}
 
 
 def scoreable():
@@ -79,7 +80,7 @@ def main():
             wb.close()
     records = []
     for s, kind in sorted(target.items()):
-        fams = sorted({b.split('-', 1)[0] for b in filled[s]})
+        fams = sorted({b.split('-', 1)[0] for b in filled[s]} & KEEP)  # whitelist: never list other families (December 18, 2026 exposure)
         rec = {'stockid': s, 'biomass_series': kind, 'bioid_families': fams,
                'ssb_limit': any(f in SSB_LIMIT for f in fams), 'tb_limit': any(f in TB_LIMIT for f in fams),
                'ssb_msy': any(f in SSB_MSY for f in fams), 'tb_msy': any(f in TB_MSY for f in fams)}
@@ -94,10 +95,10 @@ def main():
 
     summary = {'all_136': tally(records), 'ssb_series': tally([r for r in records if r['biomass_series'] == 'ssb']),
                'tb_only_series': tally([r for r in records if r['biomass_series'] == 'tb_only']),
-               'bioid_family_counts': dict(Counter(f for r in records for f in r['bioid_families']).most_common()),
+               'bioid_family_counts': dict(Counter(f for r in records for f in r['bioid_families']).most_common()),  # whitelisted families only
                'notes': ['Presence only: a bioid counts when its value cell is filled for the stock in any assessment; no value or note is read.',
                          'matching_limit: a limit reference point in the same biomass as the stock\'s scoreable series (spawning where a spawning series qualifies, otherwise total).',
-                         'Families other than SSBlim and TBlim (for example management targets) are listed for review and not classified here.']}
+                         'Only the biomass limit and MSY families (SSBlim, TBlim, SSBmsy, TBmsy) are listed; all other parameter families are withheld.']}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'limit_refpoint_basis.json').write_text(json.dumps({'run': info, 'input_hashes': hashes, 'summary': summary, 'stocks': records}, indent=2, sort_keys=True, default=str))
     print(json.dumps({'stocks': len(records), 'matching_limit': summary['all_136']['matching_limit']}))
