@@ -1,0 +1,84 @@
+# What-if power check (December 18, 2026, ruled that day): the registered power simulation, unchanged,
+# run on three derived input files in which observation (ascertain_to) is extended to 2024 for
+# (a) US stocks, (b) US, Canadian and New Zealand stocks, (c) every stock. Synthetic outcomes only;
+# no measurement value is read. Primary population pop169 only; event and central power groups only.
+# Commits only data/simulation/whatif_summary.json. Estimated runtime: 10 to 20 minutes.
+name: sound power what-if
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  shards:
+    strategy:
+      fail-fast: false
+      matrix:
+        tier: [us, us_ca_nz, all]
+        group: [event, power-central]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5
+      - name: Benchmark and shard
+        env:
+          SOUND_SIM_INPUT: data/simulation/whatif_inputs_${{ matrix.tier }}.csv
+        run: |
+          s="${{ runner.temp }}/sim"
+          python src/sound_power_simulation.py --mode benchmark --scratch "$s"
+          python src/sound_power_simulation.py --mode shard --population pop169 --group "${{ matrix.group }}" --scratch "$s"
+          mkdir -p out && cp "$s/pop169-${{ matrix.group }}.json" "out/${{ matrix.tier }}-${{ matrix.group }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whatif-${{ matrix.tier }}-${{ matrix.group }}
+          path: out/${{ matrix.tier }}-${{ matrix.group }}.json
+          if-no-files-found: error
+  summarize:
+    needs: shards
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: whatif-*
+          merge-multiple: true
+          path: shards
+      - name: Write summary
+        run: |
+          python - <<'PY'
+          import json, glob, os
+          out = {}
+          for path in sorted(glob.glob('shards/*.json')):
+              tier, group = os.path.basename(path)[:-5].split('-', 1)
+              d = json.load(open(path))
+              rows = []
+              for r in d['scenario_table']:
+                  rows.append({k: v for k, v in r.items() if not isinstance(v, (list, dict)) or k in ('escalation',)})
+              out.setdefault(tier, {})[group] = {'input_sha256': d.get('input_sha256'), 'scenarios': rows}
+          os.makedirs('data/simulation', exist_ok=True)
+          json.dump({'note': 'What-if power check; observation extended to 2024 by tier; synthetic outcomes only.', 'tiers': out},
+                    open('data/simulation/whatif_summary.json', 'w'), indent=2, default=str)
+          PY
+      - name: Commit summary only
+        shell: bash
+        run: |
+          set -euo pipefail
+          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -F "data/simulation/whatif_summary.json" | grep -v "^?? shards/" || true)
+          if [ -n "$other" ]; then echo "Unexpected changed path; refusing commit"; exit 1; fi
+          git add -- data/simulation/whatif_summary.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record what-if power check (synthetic outcomes only)'
+          git pull --rebase origin main
+          git push

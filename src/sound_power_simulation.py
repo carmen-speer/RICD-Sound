@@ -22,7 +22,9 @@ from pathlib import Path
 
 import numpy as np
 
-INPUT = Path("data/simulation/sim_inputs.csv")
+# What-if runs (December 18, 2026) may point SOUND_SIM_INPUT at a derived copy of sim_inputs.csv
+# whose only change is a later ascertain_to; the default and the registered run are unchanged.
+INPUT = Path(os.environ.get("SOUND_SIM_INPUT", "data/simulation/sim_inputs.csv"))
 OUTPUT = Path("data/simulation")
 POPS = ("pop42", "pop81", "pop152", "pop169")
 # Collapse-probability settings, ruled December 18, 2026 after the blind literature check
