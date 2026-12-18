@@ -113,5 +113,13 @@
     "exclusion": "The Canada scoping agent is excluded from discretionary decisions on Canadian stocks until independent adjudication. This session received no stock names or values from either agent.",
     "reviewer_exclusion": "ChatGPT is excluded from Canadian stock-specific discretionary decisions until independent adjudication (self-reported exposure, December 18, 2026).",
     "canada_prescription_date": "First prescriptions under the fish stocks provisions in force April 4, 2022, with later batches (reported by ChatGPT; to be confirmed by a blind fetch before registration)."
+  },
+  "round_3": {
+    "date": "2026-12-18",
+    "agent": "legal verification (page fetches only)",
+    "canada_prescription": "first prescription in force April 4, 2022 (SOR/2022-73, s3, in force on registration; Canada Gazette Part II, Vol. 156, No. 8), verified; later batches planned (about 180 stocks in scope, timing tied to limit reference point availability); later batch dates not reached (Justice Laws pages refuse fetches)",
+    "south_africa": "advisory: Marine Living Resources Act 18 of 1998 s14(1), the Minister determines the TAC; no duty to follow scientific advice; consultation through the Consultative Advisory Forum (s6, s15(3)); verified",
+    "argentina": "mixed (advice considered, not binding): Ley 24.922 Art. 9(c) and Art. 18, the Consejo Federal Pesquero sets the CMP taking into account maximum sustainable yield from INIDEP data (Art. 11, 12); verified; Decreto 748/99 Art. 9 (economic and social considerations) not fetched",
+    "exposure_log": []
   }
 }
