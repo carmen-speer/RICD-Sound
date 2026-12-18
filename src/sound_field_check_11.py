@@ -17,7 +17,10 @@ where the stock qualifies on it (field check 9), otherwise total biomass. Stocks
 series get no prediction year on this route (reason no_biomass_series); the advice-proxy route keeps
 its own requirements and is not simulated here. Revision 2 (December 18, 2026): replaces the first
 run's ten-prior-years burn-in, which applied the cohort rule to individual predictions.
-first_pred_year and last_pred_year are the first and last eligible years.
+first_pred_year and last_pred_year are the first and last eligible years; eligible_years lists every
+eligible year (semicolon-separated), because eligibility can have gaps (revision 3, December 18, 2026),
+and the simulation scores only the listed years. Outcome ascertainability is continuous from
+ascertain_from to ascertain_to by construction (jurisdiction-level coverage).
 Outcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,
 New Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;
 Canada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock
@@ -108,7 +111,8 @@ def main():
         first, last = elig[0], elig[-1]
         rows.append({'stockid': s, 'institution': inst,
                      'pop42': int(inst in POP42), 'pop81': int(inst in POP81), 'pop152': int(inst in POP152), 'pop169': 1,
-                     'first_pred_year': first, 'last_pred_year': last, 'n_eligible_years': len(elig),
+                     'first_pred_year': first, 'last_pred_year': last, 'n_eligible_years': len(elig), 'eligible_years': ';'.join(map(str, elig)),
+                     'gaps_in_eligibility': int(len(elig) != last - first + 1),
                      'ascertain_from': ASCERTAIN.get(inst, first), 'ascertain_to': ASCERTAIN_TO})
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / 'sim_inputs.csv').open('w', newline='') as f:
@@ -116,6 +120,7 @@ def main():
         w.writeheader()
         w.writerows(rows)
     counts = {p: sum(r[p] for r in rows) for p in ('pop42', 'pop81', 'pop152', 'pop169')}
+    counts['stocks_with_gaps'] = sum(r['gaps_in_eligibility'] for r in rows)
     (OUT / 'sim_inputs.json').write_text(json.dumps({'run': info, 'input_hashes': hashes, 'population_counts': counts,
                                                      'problems': problems, 'rules': __doc__}, indent=2, sort_keys=True, default=str))
     print(json.dumps({'rows': len(rows), 'counts': counts, 'problems': len(problems)}))
