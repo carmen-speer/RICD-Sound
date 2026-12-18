@@ -1,0 +1,58 @@
+# Field check 9: floor-definition labels (Stock SMART) and spawning versus total biomass coverage (RAM).
+# Metadata only: filled-cell presence and label text with numbers masked; no value, outcome,
+# closure or score is written, printed or committed.
+# Commits only the two registered output files.
+# Estimated runtime: 15 to 25 minutes (R packages, then one RAM release as in field check 6).
+name: sound field check 9 - floor labels and biomass type
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install R packages
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          Rscript -e 'install.packages(c("remotes", "jsonlite")); remotes::install_github("NOAA-EDAB/stocksmart", upgrade = "never", dependencies = TRUE)'
+          Rscript -e 'library(stocksmart); library(jsonlite)'
+      - name: Part A - Stock SMART floor labels
+        run: Rscript src/sound_field_check_9.R
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Part B - spawning versus total biomass coverage
+        run: python src/sound_field_check_9.py
+      - name: Commit registered outputs only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import subprocess
+          allowed = {b'data/field_check/' + n for n in (b'stocksmart_floor_labels.json', b'biomass_type_check.json')}
+          for item in subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all']).split(b'\0'):
+              if not item: continue
+              if b'R' in item[:2] or b'C' in item[:2] or item[3:] not in allowed:
+                  raise SystemExit('Unexpected changed path; refusing commit')
+          PY
+          for file in stocksmart_floor_labels.json biomass_type_check.json; do
+            path="data/field_check/$file"
+            if [ -f "$path" ]; then git add -- "$path"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record floor labels and biomass type coverage (metadata only)'
+          git pull --rebase origin main
+          git push
