@@ -1,0 +1,800 @@
+{
+  "title": "Biomass-elsewhere check (33 stocks) and Stock SMART reference-point check for the moving baseline",
+  "date": "2026-12-17",
+  "author": "Claude, under the Gate E work order of December 17, 2026",
+  "method": {
+    "biomass": "Two blind document-reader agents (page fetch, then the built-in browser because Canadian government hosts refused the fetcher) returned structure only: category, method, sources, years. A third, unexposed agent with no fetch access classified each gap by kind from those structural lines alone.",
+    "categories": {
+      "a": "absolute biomass from a population model",
+      "b": "survey-based absolute biomass in tonnes",
+      "c": "relative index only",
+      "d": "nothing found"
+    },
+    "gap_kinds": {
+      "1": "reported, not through the channel used",
+      "2": "not reported when it should be",
+      "3": "impossible to measure",
+      "undecided": "evidence does not decide; the deciding document is named in the classifier report"
+    },
+    "stocksmart": "Field checks 7 and 8 (src/sound_field_check_7.R, src/sound_field_check_8.R): presence of reference-point cells per dated assessment, never values; matches ruled from names under protocol draft 9 section 14 rules 2 and 3."
+  },
+  "summary": {
+    "categories": {
+      "a": 6,
+      "b": 15,
+      "c": 10,
+      "d": 2
+    },
+    "gap_kinds": {
+      "1": 21,
+      "3": 1,
+      "undecided 1/2": 5,
+      "undecided 2/3": 6
+    },
+    "kind_1_without_caveat": [
+      "SNOWCRABSGSL",
+      "STRSHRIMPNUNE",
+      "STRSHRIMPNUNW"
+    ],
+    "stocksmart_cohort_matches": 17,
+    "stocksmart_matched_with_bmsy_on_2plus_assessments": 17,
+    "stocksmart_matched_with_blimit_on_2plus_assessments": 7,
+    "note_blimit": "Stock SMART leaves Blimit empty for most Alaska stocks while filling BMSY on nearly every assessment; how the floor is read for these stocks needs a ruling before the moving baseline is registered."
+  },
+  "stocks": [
+    {
+      "stockid": "ARCSURF4RST",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "commercial CPUE and dredged-area exploitation-rate indicators with decision rules",
+      "sources": "DFO CSAS SAR 2024/058 (earlier SARs 2009-2021)",
+      "series_years": "CPUE 1993-2023",
+      "notes": "no biomass series",
+      "gap_kind": "undecided 2/3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "ARCSURFGB",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "commercial CPUE as biomass indicator; surplus production model covers Banquereau only",
+      "sources": "DFO Science Response 2024/038; SAR 2010/063 not opened",
+      "series_years": "1987-2023",
+      "notes": "absolute model biomass exists for the neighbouring Banquereau unit only",
+      "gap_kind": "undecided 1/2",
+      "caveat": "different spatial unit (model covers neighbouring Banquereau only)",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "ATHAL4RST",
+      "region": "Canada East Coast",
+      "category": "a",
+      "method": "delay-difference population model; exploitable biomass in tonnes",
+      "sources": "DFO CSAS SAR 2025/013 (earlier SARs 2009-2023)",
+      "series_years": "model years not resolved; survey 1990-2024",
+      "notes": "",
+      "gap_kind": "1",
+      "caveat": "model years not resolved",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "CAPE2J3KL",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "spring acoustic survey (age-disaggregated) plus an index-based forecast model",
+      "sources": "DFO CSAS SAR 2026/025 (earlier SARs 2008-2025)",
+      "series_years": "acoustic 1985-2025",
+      "notes": "DFO labels it an acoustic biomass index in kilotonnes",
+      "gap_kind": "1",
+      "caveat": "labelled an index by DFO (absoluteness uncertain)",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "CAPE4RST",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "spatio-temporal model of bottom-trawl survey data giving mature biomass in tonnes",
+      "sources": "DFO CSAS SAR 2026/014 (earlier SARs 2008-2024)",
+      "series_years": "not shown",
+      "notes": "DFO labels it an absolute biomass index subject to stated assumptions",
+      "gap_kind": "1",
+      "caveat": "absolute only under stated assumptions; years not shown",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "GHAL4RST",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "bottom-trawl survey biomass above a size threshold in tonnes used as status indicator",
+      "sources": "DFO CSAS SAR 2025/012 (earlier SARs 2008-2023)",
+      "series_years": "survey 1990-2024",
+      "notes": "no population model; borderline b/c",
+      "gap_kind": "1",
+      "caveat": "partial size range; borderline b/c",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "HAD3Ps",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "spring research-vessel survey abundance and biomass indices",
+      "sources": "DFO CSAS SAR 2019/007; Res Doc 2020/024",
+      "series_years": "survey 1996-2018",
+      "notes": "no analytical assessment model",
+      "gap_kind": "undecided 2/3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "HERR4SFS",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "fall acoustic survey total biomass index in tonnes",
+      "sources": "DFO CSAS SAR 2021/037; Science Response 2025/015",
+      "series_years": "acoustic 2009-2022; catch-at-age 1985-2021",
+      "notes": "covers unit area 4Sw only; no population model",
+      "gap_kind": "1",
+      "caveat": "different spatial unit (4Sw only)",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "HERR4SSS",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "summer acoustic survey total biomass index in tonnes",
+      "sources": "DFO CSAS SAR 2021/037; Science Response 2025/015",
+      "series_years": "acoustic 2019-2024 (fall 2009-2022)",
+      "notes": "covers 4Sw only; index revised (Res Doc 2024/026)",
+      "gap_kind": "1",
+      "caveat": "different spatial unit (4Sw only); summer series short; index revised",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "HERRNFLDESC",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "research gillnet catch-rate index (Placentia Bay)",
+      "sources": "open.canada.ca dataset 8876f846",
+      "series_years": "2018-2021",
+      "notes": "covers Placentia Bay only",
+      "gap_kind": "undecided 2/3",
+      "caveat": "different spatial unit (Placentia Bay only); four years",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "ILSCALL3Ps",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "dredge-survey minimum dredgeable biomass in tonnes (swept-area and spatial models)",
+      "sources": "DFO CSAS SAR 2025/015 (earlier 2010; 2018)",
+      "series_years": "intermittent surveys (1998; 2005; 2009; 2017; 2023)",
+      "notes": "not annual",
+      "gap_kind": "1",
+      "caveat": "not annual (intermittent surveys)",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "LOBSTERLFA41",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "survey commercial biomass from four research surveys plus reproductive potential",
+      "sources": "DFO Science Response 2023/012; SAR 2018/004",
+      "series_years": "landings 2002-2022",
+      "notes": "units not verified so treated as an index",
+      "gap_kind": "undecided 1/2",
+      "caveat": "index units unknown",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "PANDALNUNE",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "survey fishable biomass and female SSB indices in tonnes (spatial expansion)",
+      "sources": "DFO CSAS SAR 2023/013; SAR 2025/042",
+      "series_years": "reference period 2009-2022",
+      "notes": "from 2025 merged into a larger assessment region with a catch-at-length model reporting SSB at that scale only",
+      "gap_kind": "1",
+      "caveat": "unit merged in 2025",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "PANDALNUNW",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "survey fishable biomass and female SSB indices in tonnes",
+      "sources": "DFO CSAS SAR 2023/013; SAR 2025/042",
+      "series_years": "not resolved",
+      "notes": "same 2025 merge",
+      "gap_kind": "1",
+      "caveat": "years not resolved; unit merged in 2025",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "PANDALSFA10",
+      "region": "Canada East Coast",
+      "category": "a",
+      "method": "Bayesian surplus production model",
+      "sources": "DFO CSAS SAR 2026/011 (earlier 2008-2022)",
+      "series_years": "1982-2025 or 1990-2025",
+      "notes": "model biomass presented relative to BMSY",
+      "gap_kind": "1",
+      "caveat": "presented only relative to BMSY",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "PANDALSFA12",
+      "region": "Canada East Coast",
+      "category": "a",
+      "method": "Bayesian surplus production model",
+      "sources": "DFO CSAS SAR 2026/011",
+      "series_years": "1982-2025 or 1990-2025",
+      "notes": "model biomass presented relative to BMSY",
+      "gap_kind": "1",
+      "caveat": "presented only relative to BMSY",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "PANDALSFA4",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "survey fishable biomass and female SSB indices; spatiotemporal index",
+      "sources": "DFO CSAS SAR 2024/014; SAR 2025/042",
+      "series_years": "survey 2005-2022",
+      "notes": "merged in 2025 into the larger region with a catch-at-length model",
+      "gap_kind": "1",
+      "caveat": "unit merged in 2025",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "PANDALSFA8",
+      "region": "Canada East Coast",
+      "category": "a",
+      "method": "Bayesian surplus production model",
+      "sources": "DFO CSAS SAR 2026/011",
+      "series_years": "1982-2025 or 1990-2025",
+      "notes": "model biomass presented relative to BMSY",
+      "gap_kind": "1",
+      "caveat": "presented only relative to BMSY",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "PANDALSFA9",
+      "region": "Canada East Coast",
+      "category": "a",
+      "method": "Bayesian surplus production model",
+      "sources": "DFO CSAS SAR 2026/011",
+      "series_years": "1982-2025 or 1990-2025",
+      "notes": "model biomass presented relative to BMSY",
+      "gap_kind": "1",
+      "caveat": "presented only relative to BMSY",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "POLL3Ps",
+      "region": "Canada East Coast",
+      "category": "d",
+      "method": "none",
+      "sources": "DFO CSAS SAR 2019/039 (earlier 2014/042)",
+      "series_years": "none",
+      "notes": "the SAR states the research survey may not give a reliable index for this stock",
+      "gap_kind": "3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "REDFISHSPPUT2",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "minimal trawlable biomass in kilotonnes from surveys; SSB with interval",
+      "sources": "DFO CSAS SAR 2025/014",
+      "series_years": "Unit 2 industry survey intermittent from 2000",
+      "notes": "Unit 2 survey coverage has a gap in recent years",
+      "gap_kind": "1",
+      "caveat": "intermittent years",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "SNOWCRAB2HJ",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "model-based exploitable biomass index from trawl and trap surveys; framework uses predicted trap CPUE",
+      "sources": "DFO CSAS SAR 2025/030 (annual SARs from 2016)",
+      "series_years": "not shown",
+      "notes": "index units not stated",
+      "gap_kind": "undecided 1/2",
+      "caveat": "index units unknown",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "SNOWCRAB3LNO",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "model-based exploitable biomass index from trawl and trap surveys",
+      "sources": "DFO CSAS SAR 2025/030",
+      "series_years": "not shown",
+      "notes": "index units not stated",
+      "gap_kind": "undecided 1/2",
+      "caveat": "index units unknown",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "SNOWCRAB4R3Pn",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "trap-based indices only",
+      "sources": "DFO CSAS SAR 2025/030",
+      "series_years": "not shown",
+      "notes": "no trawl survey in this division",
+      "gap_kind": "undecided 2/3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "SNOWCRABSGSL",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "kriged trawl-survey absolute biomass for commercial crab and mature females",
+      "sources": "open.canada.ca dataset 7b278dfe (DFO)",
+      "series_years": "1997 onward",
+      "notes": "",
+      "gap_kind": "1",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "STRSHRIMPNUNE",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "survey fishable biomass and female SSB indices (spatial expansion)",
+      "sources": "DFO CSAS SAR 2025/041",
+      "series_years": "2009-2024",
+      "notes": "",
+      "gap_kind": "1",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "STRSHRIMPNUNW",
+      "region": "Canada East Coast",
+      "category": "b",
+      "method": "survey fishable biomass and female SSB indices",
+      "sources": "DFO CSAS SAR 2025/041",
+      "series_years": "2014-2024",
+      "notes": "",
+      "gap_kind": "1",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "WITFLOUN2J3KL",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "fall research-vessel survey abundance and biomass indices",
+      "sources": "DFO CSAS SAR 2023/012 (earlier 2018/053)",
+      "series_years": "from 1995",
+      "notes": "no analytical assessment model",
+      "gap_kind": "undecided 2/3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": true
+      }
+    },
+    {
+      "stockid": "WITFLOUN3Ps",
+      "region": "Canada East Coast",
+      "category": "c",
+      "method": "research-vessel survey biomass index",
+      "sources": "DFO CSAS SAR 2018/011; Res Doc 2018/064",
+      "series_years": "1983-2017",
+      "notes": "no model-based BMSY",
+      "gap_kind": "undecided 2/3",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "SARDBC",
+      "region": "Canada West Coast",
+      "category": "a",
+      "method": "US Stock Synthesis statistical catch-at-age model of the northern subpopulation (age-1+ biomass) used for BC advice",
+      "sources": "DFO Science Response 2022/032; NOAA Stock SMART record for the northern subpopulation",
+      "series_years": "acoustic-trawl 2005-2021",
+      "notes": "biomass belongs to the whole northern subpopulation not the BC unit alone",
+      "gap_kind": "1",
+      "caveat": "different spatial unit (whole northern subpopulation)",
+      "exposure": {
+        "document_reader_agent": true,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "SSHRIMPSMAPRD",
+      "region": "Canada West Coast",
+      "category": "b",
+      "method": "annual swept-area trawl surveys; kriged biomass index per management area",
+      "sources": "DFO CSAS SAR 2025/056 (methods review); SARs 2010/079 2011/085",
+      "series_years": "1987-2023",
+      "notes": "surveys cover only a subset of management areas",
+      "gap_kind": "1",
+      "caveat": "different spatial unit (subset of management areas)",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "WPOLLWBS",
+      "region": "Other",
+      "category": "d",
+      "method": "none found",
+      "sources": "VNIRO site reachable; no assessment document found; TINRO not tried",
+      "series_years": "none",
+      "notes": "Russian assessments not found publicly",
+      "gap_kind": "undecided 1/2",
+      "caveat": "none",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    },
+    {
+      "stockid": "YELLGB",
+      "region": "US East Coast",
+      "category": "b",
+      "method": "survey-based absolute biomass in tonnes from three surveys (empirical approach); earlier VPA population model",
+      "sources": "TRAC status report 2023-02 and TRAC documents 2005-2023; probably Stock SMART for the VPA years",
+      "series_years": "survey biomass 2011-2023; surveys from 1963",
+      "notes": "population model (category a) only for earlier assessments",
+      "gap_kind": "1",
+      "caveat": "method change (population model to empirical survey approach)",
+      "exposure": {
+        "document_reader_agent": false,
+        "decision_session": false
+      }
+    }
+  ],
+  "stocksmart_matches": [
+    {
+      "stockid": "ALPLAICBSAI",
+      "stocksmart_name": "Alaska plaice - Bering Sea / Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 21,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 21,
+      "estimated_b_assessments": 21
+    },
+    {
+      "stockid": "ARFLOUNDBSAI",
+      "stocksmart_name": "Arrowtooth flounder - Bering Sea / Aleutian Islands",
+      "decision": "exact-name species; Kamchatka flounder is a different species (Atheresthes evermanni), not a synonym",
+      "dated_assessments": 21,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "ARFLOUNDGA",
+      "stocksmart_name": "Arrowtooth flounder - Gulf of Alaska",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "ATKABSAI",
+      "stocksmart_name": "Atka mackerel - Bering Sea / Aleutian Islands",
+      "decision": "single true candidate; Kamchatka flounder matched the search term \"atka\" inside \"Kamchatka\" and is discarded",
+      "dated_assessments": 17,
+      "first_assessment_year": 2008,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 17,
+      "estimated_b_assessments": 17
+    },
+    {
+      "stockid": "FLSOLEGA",
+      "stocksmart_name": "Flathead sole - Gulf of Alaska",
+      "decision": "single candidate",
+      "dated_assessments": 21,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 21,
+      "estimated_b_assessments": 21
+    },
+    {
+      "stockid": "GHALBSAI",
+      "stocksmart_name": "Greenland halibut - Bering Sea / Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 3,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "NROCKBSAI",
+      "stocksmart_name": "Northern rockfish - Bering Sea / Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 17,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 17,
+      "estimated_b_assessments": 17
+    },
+    {
+      "stockid": "PCODGA",
+      "stocksmart_name": "Pacific cod - Gulf of Alaska",
+      "decision": "single candidate",
+      "dated_assessments": 21,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2026,
+      "blimit_assessments": 4,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 21
+    },
+    {
+      "stockid": "PERCHEBSAI",
+      "stocksmart_name": "Pacific ocean perch - Bering Sea / Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "POPERCHGA",
+      "stocksmart_name": "Pacific ocean perch - Gulf of Alaska",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "REXSOLEGA",
+      "stocksmart_name": "Rex sole - Gulf of Alaska",
+      "decision": "exact-name series counts (rule 3); the 2021 split into Eastern and Western/Central units forms no pair across the change of unit",
+      "dated_assessments": 16,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2019,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 6,
+      "estimated_b_assessments": 16
+    },
+    {
+      "stockid": "WPOLLAI",
+      "stocksmart_name": "Walleye pollock - Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 8,
+      "bmsy_assessments": 19,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "WPOLLEBS",
+      "stocksmart_name": "Walleye pollock - Eastern Bering Sea",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 3,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "WPOLLGA",
+      "stocksmart_name": null,
+      "decision": "ambiguous: two partial-area candidates (Southeast; Western/Central/West Yakutat) and no exact-name record; excluded under rule 2 pending a ruling"
+    },
+    {
+      "stockid": "YSOLEBSAI",
+      "stocksmart_name": "Yellowfin sole - Bering Sea / Aleutian Islands",
+      "decision": "single candidate",
+      "dated_assessments": 20,
+      "first_assessment_year": 2004,
+      "last_assessment_year": 2023,
+      "blimit_assessments": 0,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
+    },
+    {
+      "stockid": "YELLGB",
+      "stocksmart_name": "Yellowtail flounder - Georges Bank",
+      "decision": "single candidate",
+      "dated_assessments": 19,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2025,
+      "blimit_assessments": 8,
+      "bmsy_assessments": 8,
+      "estimated_b_assessments": 17
+    },
+    {
+      "stockid": "ALBANATL",
+      "stocksmart_name": "Albacore - North Atlantic",
+      "decision": "single candidate",
+      "dated_assessments": 6,
+      "first_assessment_year": 2007,
+      "last_assessment_year": 2023,
+      "blimit_assessments": 4,
+      "bmsy_assessments": 6,
+      "estimated_b_assessments": 6
+    },
+    {
+      "stockid": "ALBASATL",
+      "stocksmart_name": null,
+      "decision": "no Stock SMART record"
+    },
+    {
+      "stockid": "SWORDNATL",
+      "stocksmart_name": "Swordfish - North Atlantic",
+      "decision": "single candidate",
+      "dated_assessments": 5,
+      "first_assessment_year": 2006,
+      "last_assessment_year": 2022,
+      "blimit_assessments": 2,
+      "bmsy_assessments": 5,
+      "estimated_b_assessments": 4
+    },
+    {
+      "stockid": "SWORDSATL",
+      "stocksmart_name": null,
+      "decision": "no Stock SMART record"
+    }
+  ],
+  "exposure_log": {
+    "rule": "CLAUDE.md rule 3. Only stock, URL source class and kind of value are logged; no value or wording is recorded here.",
+    "document_reader_agent": {
+      "stocks": [
+        "ARCSURF4RST",
+        "ARCSURFGB",
+        "ATHAL4RST",
+        "CAPE2J3KL",
+        "CAPE4RST",
+        "HAD3Ps",
+        "HERR4SFS",
+        "HERR4SSS",
+        "ILSCALL3Ps",
+        "LOBSTERLFA41",
+        "PANDALNUNE",
+        "PANDALNUNW",
+        "PANDALSFA10",
+        "PANDALSFA12",
+        "PANDALSFA4",
+        "PANDALSFA8",
+        "PANDALSFA9",
+        "POLL3Ps",
+        "REDFISHSPPUT2",
+        "SARDBC",
+        "SNOWCRAB2HJ",
+        "SNOWCRAB3LNO",
+        "SNOWCRAB4R3Pn",
+        "STRSHRIMPNUNE",
+        "STRSHRIMPNUNW",
+        "WITFLOUN2J3KL",
+        "WITFLOUN3Ps"
+      ],
+      "kind": "masked status, trend or management sentences in DFO science advisory documents; one status-zone call (LOBSTERLFA41)",
+      "urls": "DFO CSAS publication pages and PDFs on waves-vagues.dfo-mpo.gc.ca listed per stock in sources"
+    },
+    "decision_session": {
+      "stocks": [
+        "CAPE4RST",
+        "HERR4SFS",
+        "LOBSTERLFA41",
+        "PANDALSFA8",
+        "PANDALSFA9",
+        "PANDALSFA10",
+        "POLL3Ps",
+        "SNOWCRAB2HJ",
+        "SNOWCRAB3LNO",
+        "SNOWCRAB4R3Pn",
+        "WITFLOUN2J3KL"
+      ],
+      "kind": "status, trend or management-measure wording relayed in the document-reader agent report (December 17, 2026, about 21:00 Pacific)",
+      "consequence": "this session is excluded from discretionary decisions on these stocks until independent adjudication"
+    },
+    "gap_kind_classifier": "unexposed (read structural lines only)",
+    "first_fetch_agent": "no exposure reported (3 stocks reached: SNOWCRABSGSL, HERRNFLDESC, YELLGB)"
+  }
+}
