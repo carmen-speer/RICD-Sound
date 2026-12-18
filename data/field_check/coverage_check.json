@@ -1,0 +1,371 @@
+{
+  "input_hashes": {
+    "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
+  },
+  "problems": [],
+  "run": {
+    "alaska_bsai": {
+      "md5": "6de3e977bde43e1886a9f89e57d3392a",
+      "retrieved": "2026-12-18T03:43:32.160537+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
+    },
+    "alaska_goa": {
+      "md5": "f2c5cce63bfa702269e995b06e23e2a3",
+      "retrieved": "2026-12-18T03:43:31.911914+00:00",
+      "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
+    },
+    "code_sha256": "f3cf59e59ae677ea40539842d6f9dc8610a2eb9ebffcd011c96c04ebe266ccdd",
+    "ices_years_sampled": [
+      2005,
+      2015,
+      2024
+    ],
+    "openpyxl": "3.1.5",
+    "python": "3.11.18",
+    "ram": {
+      "retrieved": "2026-12-18T03:42:58.998475+00:00",
+      "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
+    },
+    "run_utc": "2026-12-18T03:41:21.806377+00:00"
+  },
+  "summary": {
+    "candidates_all": {
+      "abs_biomass_any": 249,
+      "advice_any": 2,
+      "any_biomass_any": 254,
+      "by_region": {
+        "Atlantic Ocean": 12,
+        "Australia": 12,
+        "Canada West Coast": 4,
+        "Europe non EU": 12,
+        "European Union": 43,
+        "Indian Ocean": 11,
+        "Japan": 13,
+        "Mediterranean-Black Sea": 4,
+        "New Zealand": 5,
+        "Pacific Ocean": 14,
+        "South America": 4,
+        "Southern Africa": 2,
+        "US Alaska": 35,
+        "US East Coast": 28,
+        "US Southeast and Gulf": 26,
+        "US West Coast": 29
+      },
+      "catch_any": 254,
+      "limit_any": 27,
+      "limit_catch": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 27
+      },
+      "limit_catch_abs_biomass": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 27
+      },
+      "limit_catch_abs_biomass_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 2
+      },
+      "limit_catch_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 2
+      },
+      "limit_catch_any_biomass": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 27
+      },
+      "limit_catch_any_biomass_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 2
+      },
+      "rel_status_any": 254,
+      "stocks": 254
+    },
+    "candidates_by_route": {
+      "alaska": {
+        "abs_biomass_any": 18,
+        "advice_any": 0,
+        "any_biomass_any": 18,
+        "by_region": {
+          "US Alaska": 18
+        },
+        "catch_any": 18,
+        "limit_any": 18,
+        "limit_catch": {
+          "at_least_10": 15,
+          "at_least_20": 0,
+          "at_least_5": 18
+        },
+        "limit_catch_abs_biomass": {
+          "at_least_10": 15,
+          "at_least_20": 0,
+          "at_least_5": 18
+        },
+        "limit_catch_abs_biomass_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_any_biomass": {
+          "at_least_10": 15,
+          "at_least_20": 0,
+          "at_least_5": 18
+        },
+        "limit_catch_any_biomass_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "rel_status_any": 18,
+        "stocks": 18
+      },
+      "ices": {
+        "abs_biomass_any": 19,
+        "advice_any": 0,
+        "any_biomass_any": 19,
+        "by_region": {
+          "Europe non EU": 6,
+          "European Union": 13
+        },
+        "catch_any": 19,
+        "limit_any": 0,
+        "limit_catch": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_abs_biomass": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_abs_biomass_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_any_biomass": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "limit_catch_any_biomass_advice": {
+          "at_least_10": 0,
+          "at_least_20": 0,
+          "at_least_5": 0
+        },
+        "rel_status_any": 19,
+        "stocks": 19
+      },
+      "ram": {
+        "abs_biomass_any": 212,
+        "advice_any": 2,
+        "any_biomass_any": 217,
+        "by_region": {
+          "Atlantic Ocean": 12,
+          "Australia": 12,
+          "Canada West Coast": 4,
+          "Europe non EU": 6,
+          "European Union": 30,
+          "Indian Ocean": 11,
+          "Japan": 13,
+          "Mediterranean-Black Sea": 4,
+          "New Zealand": 5,
+          "Pacific Ocean": 14,
+          "South America": 4,
+          "Southern Africa": 2,
+          "US Alaska": 17,
+          "US East Coast": 28,
+          "US Southeast and Gulf": 26,
+          "US West Coast": 29
+        },
+        "catch_any": 217,
+        "limit_any": 9,
+        "limit_catch": {
+          "at_least_10": 6,
+          "at_least_20": 1,
+          "at_least_5": 9
+        },
+        "limit_catch_abs_biomass": {
+          "at_least_10": 6,
+          "at_least_20": 1,
+          "at_least_5": 9
+        },
+        "limit_catch_abs_biomass_advice": {
+          "at_least_10": 1,
+          "at_least_20": 0,
+          "at_least_5": 2
+        },
+        "limit_catch_advice": {
+          "at_least_10": 1,
+          "at_least_20": 0,
+          "at_least_5": 2
+        },
+        "limit_catch_any_biomass": {
+          "at_least_10": 6,
+          "at_least_20": 1,
+          "at_least_5": 9
+        },
+        "limit_catch_any_biomass_advice": {
+          "at_least_10": 1,
+          "at_least_20": 0,
+          "at_least_5": 2
+        },
+        "rel_status_any": 217,
+        "stocks": 217
+      }
+    },
+    "candidates_meeting_cohort_rule": {
+      "abs_biomass_any": 21,
+      "advice_any": 1,
+      "any_biomass_any": 21,
+      "by_region": {
+        "Atlantic Ocean": 4,
+        "Canada West Coast": 1,
+        "South America": 1,
+        "US Alaska": 15
+      },
+      "catch_any": 21,
+      "limit_any": 21,
+      "limit_catch": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 21
+      },
+      "limit_catch_abs_biomass": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 21
+      },
+      "limit_catch_abs_biomass_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 1
+      },
+      "limit_catch_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 1
+      },
+      "limit_catch_any_biomass": {
+        "at_least_10": 21,
+        "at_least_20": 1,
+        "at_least_5": 21
+      },
+      "limit_catch_any_biomass_advice": {
+        "at_least_10": 1,
+        "at_least_20": 0,
+        "at_least_5": 1
+      },
+      "rel_status_any": 21,
+      "stocks": 21
+    },
+    "cohort_148": {
+      "abs_biomass_any": 117,
+      "advice_any": 31,
+      "any_biomass_any": 120,
+      "by_region": {
+        "Canada East Coast": 63,
+        "Canada West Coast": 7,
+        "New Zealand": 35,
+        "Other": 3,
+        "South America": 25,
+        "Southern Africa": 14,
+        "US East Coast": 1
+      },
+      "catch_any": 148,
+      "limit_any": 148,
+      "limit_catch": {
+        "at_least_10": 148,
+        "at_least_20": 111,
+        "at_least_5": 148
+      },
+      "limit_catch_abs_biomass": {
+        "at_least_10": 115,
+        "at_least_20": 83,
+        "at_least_5": 117
+      },
+      "limit_catch_abs_biomass_advice": {
+        "at_least_10": 18,
+        "at_least_20": 10,
+        "at_least_5": 24
+      },
+      "limit_catch_advice": {
+        "at_least_10": 18,
+        "at_least_20": 10,
+        "at_least_5": 24
+      },
+      "limit_catch_any_biomass": {
+        "at_least_10": 118,
+        "at_least_20": 84,
+        "at_least_5": 120
+      },
+      "limit_catch_any_biomass_advice": {
+        "at_least_10": 18,
+        "at_least_20": 10,
+        "at_least_5": 24
+      },
+      "rel_status_any": 89,
+      "stocks": 148
+    },
+    "ices_record_field_names_filled": {
+      "adviceApplicableFrom": 209,
+      "adviceApplicableUntil": 209,
+      "adviceCategory": 209,
+      "adviceComponent": 209,
+      "adviceDOI": 209,
+      "adviceKey": 209,
+      "adviceLink": 209,
+      "adviceReleasedDate": 209,
+      "adviceRequester": 106,
+      "adviceSentence": 209,
+      "adviceStatus": 209,
+      "adviceType": 209,
+      "adviceValue": 209,
+      "adviceValueLowerRange": 13,
+      "adviceValueUnit": 209,
+      "adviceValueUpperRange": 11,
+      "adviceViewPublished": 209,
+      "approvedSAG": 1,
+      "assessmentComponent": 5,
+      "assessmentKey": 209,
+      "assessmentYear": 209,
+      "createDate": 209,
+      "linkToAdviceView": 209,
+      "linkToEvaluation": 22,
+      "managementAlignment": 209,
+      "managementPlanOwnership": 72,
+      "mpwebLink": 99,
+      "stockCategory": 209,
+      "stockCode": 209,
+      "stockComponent": 209,
+      "taflink": 44,
+      "tblCodeID_AdviceCategory": 209,
+      "tblCodeID_AdviceType": 209,
+      "tblCodeID_ManagementAlignment": 209,
+      "tblCodeID_StockCode": 209,
+      "wantedCatch": 4
+    },
+    "notes": [
+      "A year counts for a group when any assessment of the stock has a filled cell for a series of that group in that year (presence only).",
+      "Population and unit compatibility between biomass, catch and production series is not checked here; it is checked when the tracker is built.",
+      "Alaska limits come from the AKRO specification files (TAC cell present); ICES limits are not in any held source unless an ICES field listed above carries them.",
+      "Candidates are panel or externally keyed stocks outside the 148-stock cohort; meeting the cohort rule (ten or more joint years of limit and catch) makes a stock eligible for a proposed expansion, which requires a separate ruling."
+    ]
+  }
+}

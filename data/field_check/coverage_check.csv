@@ -1,0 +1,403 @@
+stockid,group,region,external_route,limit_years,catch_years,abs_biomass_years,rel_status_years,any_biomass_years,advice_years,limit_catch_years,limit_catch_abs_biomass_years,limit_catch_any_biomass_years,limit_catch_advice_years,limit_catch_abs_biomass_advice_years,limit_catch_any_biomass_advice_years
+ACADREDGOMGB,candidate,US East Coast,ram,0,110,111,111,111,0,0,0,0,0,0,0
+ACMACKSARG,candidate,South America,ram,6,29,30,30,30,7,6,6,6,6,6,6
+ALBAIO,candidate,Indian Ocean,ram,0,71,69,68,69,0,0,0,0,0,0,0
+ALBAMED,candidate,Mediterranean-Black Sea,ram,0,71,55,55,55,0,0,0,0,0,0,0
+ALBANATL,candidate,Atlantic Ocean,ram,15,87,86,85,86,0,15,15,15,0,0,0
+ALBANPAC,candidate,Pacific Ocean,ram,0,85,53,53,53,0,0,0,0,0,0,0
+ALBASATL,candidate,Atlantic Ocean,ram,18,69,59,60,60,0,18,17,17,0,0,0
+ALBASPAC,candidate,Pacific Ocean,ram,0,69,60,60,60,0,0,0,0,0,0,0
+ALPLAICBSAI,candidate,US Alaska,alaska,20,46,47,47,47,0,14,14,14,0,0,0
+ALSKABSAI,candidate,US Alaska,ram,0,70,71,71,71,0,0,0,0,0,0,0
+AMPL23K,cohort_148,Canada East Coast,ram,39,52,34,0,34,0,38,34,34,0,0,0
+AMPL3Ps,cohort_148,Canada East Coast,ram,40,54,30,0,30,0,40,30,30,0,0,0
+AMPL4T,cohort_148,Canada East Coast,ram,40,53,40,0,40,0,36,36,36,0,0,0
+AMPL5YZ,candidate,US East Coast,ram,0,62,42,42,42,0,0,0,0,0,0,0
+ANCHMEDGSA6,candidate,Mediterranean-Black Sea,ram,0,77,77,77,77,0,0,0,0,0,0,0
+ANCHOBAYB,candidate,European Union,ices,0,34,34,34,34,0,0,0,0,0,0,0
+ANCHOSA,cohort_148,Southern Africa,ram,33,71,36,0,36,26,33,33,33,26,26,26
+ANGLVIIIc-IXa,candidate,European Union,ram,0,43,42,41,42,0,0,0,0,0,0,0
+ARCSURF4RST,cohort_148,Canada East Coast,ram,21,22,0,0,0,0,21,0,0,0,0,0
+ARCSURFGB,cohort_148,Canada East Coast,ram,22,22,0,0,0,0,22,0,0,0,0,0
+ARFLOUNDBSAI,candidate,US Alaska,alaska,20,51,45,45,45,0,14,14,14,0,0,0
+ARFLOUNDGA,candidate,US Alaska,alaska,20,60,61,61,61,0,14,14,14,0,0,0
+ARFLOUNDPCOAST,candidate,US West Coast,ram,0,106,108,108,108,0,0,0,0,0,0,0
+ARGANCHONARG,cohort_148,South America,ram,26,30,30,30,30,26,26,26,26,26,26,26
+ARGANCHOSARG,cohort_148,South America,ram,22,30,30,30,30,17,22,22,22,16,16,16
+ARGHAKENARG,candidate,South America,ram,18,33,33,33,33,12,18,18,18,12,12,12
+ARGHAKESARG,cohort_148,South America,ram,20,33,29,29,29,14,19,19,19,13,13,13
+ATHAL4RST,cohort_148,Canada East Coast,ram,31,58,0,0,0,0,30,0,0,0,0,0
+ATKABSAI,candidate,US Alaska,alaska,20,43,44,44,44,0,13,13,13,0,0,0
+ATLCROAKMATLC,candidate,US East Coast,ram,0,36,36,36,36,0,0,0,0,0,0,0
+AUSSALMONNZ,candidate,New Zealand,ram,9,84,85,85,85,0,9,9,9,0,0,0
+AWOLF5YZ,candidate,US East Coast,ram,0,52,52,52,52,0,0,0,0,0,0,0
+BCRABCHESB,candidate,US East Coast,ram,0,32,0,33,33,0,0,0,0,0,0,0
+BGRDRNSWWA,candidate,Australia,ram,0,61,61,61,61,0,0,0,0,0,0,0
+BGROCKPCOAST,candidate,US West Coast,ram,0,69,70,70,70,0,0,0,0,0,0,0
+BIGEYEATL,candidate,Atlantic Ocean,ram,0,69,65,68,68,0,0,0,0,0,0,0
+BIGEYECWPAC,candidate,Pacific Ocean,ram,0,71,67,67,67,0,0,0,0,0,0,0
+BIGEYEEPAC,candidate,Pacific Ocean,ram,0,65,42,44,44,0,0,0,0,0,0,0
+BIGEYEIO,candidate,Indian Ocean,ram,0,71,67,67,67,0,0,0,0,0,0,0
+BIGHTREDSE,candidate,Australia,ram,0,57,57,57,57,0,0,0,0,0,0,0
+BKINGCRABSMI,candidate,US Alaska,ram,0,42,43,43,43,0,0,0,0,0,0,0
+BLACKROCKORECOAST,candidate,US West Coast,ram,0,127,128,128,128,0,0,0,0,0,0,0
+BLACKROCKWASH,candidate,US West Coast,ram,0,83,84,84,84,0,0,0,0,0,0,0
+BLKMARLINIO,candidate,Indian Ocean,ram,0,71,70,70,70,0,0,0,0,0,0,0
+BLSHARIO,candidate,Indian Ocean,ram,0,70,50,70,70,0,0,0,0,0,0,0
+BLSHARNPAC,candidate,Pacific Ocean,ram,0,42,46,44,46,0,0,0,0,0,0,0
+BLTILESATLC,candidate,US Southeast and Gulf,ram,0,58,58,58,58,0,0,0,0,0,0,0
+BLUEFISHATLC,candidate,US East Coast,ram,0,42,41,41,41,0,0,0,0,0,0,0
+BMACKECS,candidate,Japan,ram,0,46,27,27,27,0,0,0,0,0,0,0
+BMACKPJPN,candidate,Japan,ram,0,37,24,24,24,0,0,0,0,0,0,0
+BMARLINATL,candidate,Atlantic Ocean,ram,0,63,61,61,61,0,0,0,0,0,0,0
+BMARLINIO,candidate,Indian Ocean,ram,0,71,68,68,68,0,0,0,0,0,0,0
+BMARLINPAC,candidate,Pacific Ocean,ram,0,68,49,49,49,0,0,0,0,0,0,0
+BNSNZ,candidate,New Zealand,ram,0,88,87,87,87,0,0,0,0,0,0,0
+BOCACCBCW,candidate,Canada West Coast,ram,0,85,86,86,86,0,0,0,0,0,0,0
+BRNSHRIMPGM,candidate,US Southeast and Gulf,ram,0,34,34,34,34,0,0,0,0,0,0,0
+BSBASSMATLC,candidate,US East Coast,ram,0,81,52,52,52,0,0,0,0,0,0,0
+BSBASSSATL,candidate,US Southeast and Gulf,ram,0,67,39,39,39,0,0,0,0,0,0,0
+BSQLOBSTERCSCH,cohort_148,South America,ram,19,37,37,37,37,1,19,19,19,1,1,1
+BSQLOBSTERNCH,cohort_148,South America,ram,16,31,31,31,31,1,16,16,16,1,1,1
+BUTTERGOMCHATT,candidate,US East Coast,ram,0,55,31,31,31,0,0,0,0,0,0,0
+BWHITNEA,candidate,European Union,ices,0,41,42,41,42,0,0,0,0,0,0,0
+CABEZNCAL,candidate,US West Coast,ram,0,103,104,104,104,0,0,0,0,0,0,0
+CABEZORECOAST,candidate,US West Coast,ram,0,49,50,50,50,0,0,0,0,0,0,0
+CABEZSCAL,candidate,US West Coast,ram,0,103,104,104,104,0,0,0,0,0,0,0
+CALSCORPSCAL,candidate,US West Coast,ram,0,101,104,104,104,0,0,0,0,0,0,0
+CAPE2J3KL,cohort_148,Canada East Coast,ram,44,47,0,0,0,0,44,0,0,0,0,0
+CAPE4RST,cohort_148,Canada East Coast,ram,37,58,0,0,0,0,37,0,0,0,0,0
+CAPEIIa-V-XIV,candidate,Europe non EU,ices,0,43,43,41,43,0,0,0,0,0,0,0
+CHAKESA,candidate,Southern Africa,ram,0,121,121,121,121,0,0,0,0,0,0,0
+CHILISPCOAST,candidate,US West Coast,ram,0,125,126,126,126,0,0,0,0,0,0,0
+CHROCKCPCOAST,candidate,US West Coast,ram,0,119,120,120,120,0,0,0,0,0,0,0
+CHROCKNPCOAST,candidate,US West Coast,ram,0,119,120,120,120,0,0,0,0,0,0,0
+CHROCKSPCOAST,candidate,US West Coast,ram,0,119,120,120,120,0,0,0,0,0,0,0
+CHSQUIDSA,candidate,Southern Africa,ram,0,45,46,46,46,0,0,0,0,0,0,0
+CMACKPJPN,candidate,Japan,ram,0,49,49,49,49,0,0,0,0,0,0,0
+CMACKTSST,candidate,Japan,ram,0,46,46,46,46,0,0,0,0,0,0,0
+COBGM,candidate,US Southeast and Gulf,ram,0,92,92,92,92,0,0,0,0,0,0,0
+COD2J3KL,cohort_148,Canada East Coast,ram,42,171,60,0,60,0,42,42,42,0,0,0
+COD3Pn4RS,cohort_148,Canada East Coast,ram,42,55,46,46,46,0,42,42,42,0,0,0
+COD3Ps,cohort_148,Canada East Coast,ram,46,59,36,0,36,0,45,35,35,0,0,0
+COD4TVn,cohort_148,Canada East Coast,ram,45,102,69,0,69,0,45,45,45,0,0,0
+COD4X5Yb,cohort_148,Canada East Coast,ram,36,70,39,36,39,0,36,36,36,0,0,0
+CODBA2224,candidate,European Union,ram,0,56,52,36,52,0,0,0,0,0,0,0
+CODBA2532,candidate,European Union,ram,0,75,76,76,76,0,0,0,0,0,0,0
+CODGOM,candidate,US East Coast,ram,0,37,33,33,33,0,0,0,0,0,0,0
+CODICE,candidate,Europe non EU,ram,0,66,67,65,67,0,0,0,0,0,0,0
+CODIIIaW-IV-VIId,candidate,European Union,ram,0,59,60,56,60,0,0,0,0,0,0,0
+CODNEAR,candidate,Europe non EU,ices,0,75,76,76,76,0,0,0,0,0,0,0
+COWCODSCAL,candidate,US West Coast,ram,0,119,120,120,120,0,0,0,0,0,0,0
+CRLOBSTERSA12,cohort_148,Southern Africa,ram,40,111,111,0,111,40,40,40,40,40,40,40
+CRLOBSTERSA34,cohort_148,Southern Africa,ram,40,111,111,0,111,40,40,40,40,40,40,40
+CRLOBSTERSA56,cohort_148,Southern Africa,ram,40,111,111,0,111,40,40,40,40,40,40,40
+CRLOBSTERSA7,cohort_148,Southern Africa,ram,41,111,111,0,111,41,41,41,41,41,41,41
+CRLOBSTERSA8,cohort_148,Southern Africa,ram,40,111,111,0,111,40,40,40,40,40,40,40
+CROCKPCOAST,candidate,US West Coast,ram,0,130,130,130,130,0,0,0,0,0,0,0
+CSARDCSCH,cohort_148,South America,ram,20,31,31,31,31,0,20,20,20,0,0,0
+CTRACSA,cohort_148,Southern Africa,ram,19,71,71,71,71,0,18,18,18,0,0,0
+CUSKVa-XIV,candidate,European Union,ram,0,48,42,38,42,0,0,0,0,0,0,0
+DEEPCHAKESA,cohort_148,Southern Africa,ram,31,121,121,121,121,31,30,30,30,30,30,30
+DEEPFLATHEADSE,candidate,Australia,ram,0,38,38,38,38,0,0,0,0,0,0,0
+DKROCKPCOAST,candidate,US West Coast,ram,0,107,107,107,107,0,0,0,0,0,0,0
+DOYSFS,cohort_148,New Zealand,ram,47,106,107,107,107,0,47,47,47,0,0,0
+DSOLEGA,candidate,US Alaska,ram,0,41,42,42,42,0,0,0,0,0,0,0
+DSOLEPCOAST,candidate,US West Coast,ram,0,111,111,111,111,0,0,0,0,0,0,0
+DUSROCKGA,candidate,US Alaska,alaska,15,44,44,44,44,0,9,9,9,0,0,0
+DVANGSAWC,cohort_148,Southern Africa,ram,13,28,28,28,28,0,13,13,13,0,0,0
+EBASSIVbc-VII,candidate,European Union,ram,0,36,37,36,37,0,0,0,0,0,0,0
+EBASSVIIIab,candidate,European Union,ices,0,36,37,36,37,0,0,0,0,0,0,0
+ECSOLESASC,cohort_148,Southern Africa,ram,42,100,101,101,101,0,42,42,42,0,0,0
+FLSOLEBSAI,candidate,US Alaska,ram,0,57,57,57,57,0,0,0,0,0,0,0
+FLSOLEGA,candidate,US Alaska,alaska,20,42,40,40,40,0,13,11,11,0,0,0
+FMEG8c9a,candidate,European Union,ram,0,35,36,35,36,0,0,0,0,0,0,0
+GAGGM,candidate,US Southeast and Gulf,ram,0,57,57,57,57,0,0,0,0,0,0,0
+GAGSATLC,candidate,US Southeast and Gulf,ram,0,58,58,58,58,0,0,0,0,0,0,0
+GEMFISHNZ,cohort_148,New Zealand,ram,36,73,73,73,73,0,36,36,36,0,0,0
+GHAL4RST,cohort_148,Canada East Coast,ram,41,53,0,33,33,0,41,0,33,0,0,0
+GHALBSAI,candidate,US Alaska,alaska,20,76,76,76,76,0,14,14,14,0,0,0
+GHALV-VI-XII-XIV,candidate,European Union,ram,0,61,0,62,62,0,0,0,0,0,0,0
+GKCRABAIES,candidate,US Alaska,ram,0,28,32,32,32,0,0,0,0,0,0,0
+GKCRABAIWS,candidate,US Alaska,ram,0,28,32,32,32,0,0,0,0,0,0,0
+GOLDREDV-VI-XII-XIV,candidate,European Union,ram,0,50,51,50,51,0,0,0,0,0,0,0
+GRAMBERGM,candidate,US Southeast and Gulf,ram,0,63,69,69,69,0,0,0,0,0,0,0
+GRAMBERSATLC,candidate,US Southeast and Gulf,ram,0,72,72,72,72,0,0,0,0,0,0,0
+GSSMELTVa-XIV,candidate,Europe non EU,ram,0,21,22,22,22,0,0,0,0,0,0,0
+GTRIGGM,candidate,US Southeast and Gulf,ram,0,69,69,69,69,0,0,0,0,0,0,0
+HAD3LNO,cohort_148,Canada East Coast,ram,31,65,18,0,18,0,31,18,18,0,0,0
+HAD3Ps,cohort_148,Canada East Coast,ram,11,65,0,0,0,0,11,0,0,0,0,0
+HAD4X5Y,cohort_148,Canada East Coast,ram,46,46,47,41,47,0,46,46,46,0,0,0
+HAD5Y,candidate,US East Coast,ram,0,58,45,45,45,0,0,0,0,0,0,0
+HADGB,candidate,US East Coast,ram,0,62,91,91,91,0,0,0,0,0,0,0
+HADICE,candidate,Europe non EU,ram,0,44,45,45,45,0,0,0,0,0,0,0
+HADIS,candidate,European Union,ices,0,49,30,28,30,0,0,0,0,0,0,0
+HADNEAR,candidate,Europe non EU,ices,0,71,72,72,72,0,0,0,0,0,0,0
+HADVIIb-k,candidate,European Union,ram,0,36,31,28,31,0,0,0,0,0,0,0
+HERR2529-32,candidate,European Union,ram,0,47,48,48,48,0,0,0,0,0,0,0
+HERR30-31,candidate,European Union,ices,0,60,61,61,61,0,0,0,0,0,0,0
+HERR4RFA,cohort_148,Canada East Coast,ram,41,52,53,53,53,0,41,41,41,0,0,0
+HERR4RSP,cohort_148,Canada East Coast,ram,41,53,53,53,53,0,41,41,41,0,0,0
+HERR4SFS,cohort_148,Canada East Coast,ram,27,34,0,0,0,0,27,0,0,0,0,0
+HERR4SSS,cohort_148,Canada East Coast,ram,27,34,0,0,0,0,27,0,0,0,0,0
+HERR4TFA,cohort_148,Canada East Coast,ram,27,40,41,41,41,0,27,27,27,0,0,0
+HERR4TSP,cohort_148,Canada East Coast,ram,27,40,41,41,41,0,27,27,27,0,0,0
+HERR4VWX,cohort_148,Canada East Coast,ram,41,55,42,0,42,0,41,30,30,0,0,0
+HERRIsum,candidate,Europe non EU,ices,0,36,37,37,37,0,0,0,0,0,0,0
+HERRNFLDESC,cohort_148,Canada East Coast,ram,53,53,0,0,0,0,53,0,0,0,0,0
+HERRNORSS,candidate,Europe non EU,ices,0,73,74,74,74,0,0,0,0,0,0,0
+HERRNS-IIIa-VIId,candidate,European Union,ram,0,76,77,69,77,0,0,0,0,0,0,0
+HERRNWATLC,candidate,US East Coast,ram,0,58,58,58,58,0,0,0,0,0,0,0
+HERRRIGA,candidate,European Union,ram,0,46,47,47,47,0,0,0,0,0,0,0
+HERRSIRS,candidate,European Union,ram,0,63,64,61,64,0,0,0,0,0,0,0
+HOKIENZ,candidate,New Zealand,ram,0,51,53,53,53,0,0,0,0,0,0,0
+HOKIWNZ,candidate,New Zealand,ram,0,51,53,53,53,0,0,0,0,0,0,0
+ILSCALL3Ps,cohort_148,Canada East Coast,ram,23,28,0,0,0,0,22,0,0,0,0,0
+IPSAILIO,candidate,Indian Ocean,ram,0,70,0,68,68,0,0,0,0,0,0,0
+JANCHOPJPN,candidate,Japan,ram,0,41,36,36,36,0,0,0,0,0,0,0
+JANCHOSETO,candidate,Japan,ram,0,64,38,38,38,0,0,0,0,0,0,0
+JANCHOTSST,candidate,Japan,ram,0,43,42,42,42,0,0,0,0,0,0,0
+JMACKPJPN,candidate,Japan,ram,0,38,38,38,38,0,0,0,0,0,0,0
+JMACKTSST,candidate,Japan,ram,0,47,47,47,47,0,0,0,0,0,0,0
+KELPGREENLINGORECOAST,candidate,US West Coast,ram,0,100,101,101,101,0,0,0,0,0,0,0
+KINGKLIPSAWC,cohort_148,Southern Africa,ram,15,87,34,0,34,0,13,13,13,0,0,0
+KMACKGM,candidate,US Southeast and Gulf,ram,0,88,89,89,89,0,0,0,0,0,0,0
+KMFLOUNBSAI,candidate,US Alaska,alaska,16,29,30,30,30,0,9,9,9,0,0,0
+LINGCODNPCOAST,candidate,US West Coast,ram,0,133,133,133,133,0,0,0,0,0,0,0
+LINGCODSPCOAST,candidate,US West Coast,ram,0,132,133,133,133,0,0,0,0,0,0,0
+LINGVa,candidate,Europe non EU,ram,0,39,40,38,40,0,0,0,0,0,0,0
+LNOSESKAPCOAST,candidate,US West Coast,ram,0,104,105,105,105,0,0,0,0,0,0,0
+LOBSTERLFA41,cohort_148,Canada East Coast,ram,36,31,0,0,0,0,31,0,0,0,0,0
+LSTHORNHPCOAST,candidate,US West Coast,ram,0,55,56,56,56,0,0,0,0,0,0,0
+MACK5YCHATT,candidate,US East Coast,ram,0,60,52,52,52,0,0,0,0,0,0,0
+MACKNWATLSA3-4,cohort_148,Canada East Coast,ram,19,59,51,51,51,0,19,19,19,0,0,0
+MEG8c9a,candidate,European Union,ram,0,35,36,35,36,0,0,0,0,0,0,0
+MEGSPPIVa-VIa,candidate,European Union,ram,0,36,0,37,37,0,0,0,0,0,0,0
+MEGVII-VIIIabd,candidate,European Union,ram,0,37,38,37,38,0,0,0,0,0,0,0
+MENATGM,candidate,US Southeast and Gulf,ram,0,73,45,45,45,0,0,0,0,0,0,0
+MENATLAN,candidate,US East Coast,ram,5,82,67,67,67,0,5,5,5,0,0,0
+MORWONGESE,candidate,Australia,ram,0,106,106,106,106,0,0,0,0,0,0,0
+MORWONGWSE,candidate,Australia,ram,0,32,32,32,32,0,0,0,0,0,0,0
+MUTSNAPSATLCGM,candidate,US Southeast and Gulf,ram,0,33,33,33,33,0,0,0,0,0,0,0
+NROCKBSAI,candidate,US Alaska,alaska,20,44,45,45,45,0,14,14,14,0,0,0
+NROCKGA,candidate,US Alaska,ram,0,59,60,60,60,0,0,0,0,0,0,0
+NRSOLEEBSAI,candidate,US Alaska,ram,0,46,46,46,46,0,0,0,0,0,0,0
+NRSOLEGA,candidate,US Alaska,ram,0,43,42,42,42,0,0,0,0,0,0,0
+NSHRIMPCSCH,cohort_148,South America,ram,21,72,72,72,72,0,21,21,21,0,0,0
+NSHRIMPNCH,cohort_148,South America,ram,21,56,56,56,56,0,21,21,21,0,0,0
+NZLINGLIN3-4,cohort_148,New Zealand,ram,35,54,55,55,55,0,35,35,35,0,0,0
+NZLINGLIN5-6,cohort_148,New Zealand,ram,37,56,57,57,57,0,37,37,37,0,0,0
+NZLINGLIN72,candidate,New Zealand,ram,0,43,43,43,43,0,0,0,0,0,0,0
+NZLINGLIN7WC,cohort_148,New Zealand,ram,36,51,55,55,55,0,36,36,36,0,0,0
+NZSNAPNZ7,cohort_148,New Zealand,ram,38,93,93,90,93,0,38,38,38,0,0,0
+NZSNAPNZ8,cohort_148,New Zealand,ram,38,94,94,91,94,0,38,38,38,0,0,0
+OROUGHYCH,cohort_148,South America,ram,13,13,13,13,13,1,13,13,13,1,1,1
+OROUGHYESCR,cohort_148,New Zealand,ram,25,39,107,107,107,0,25,25,25,0,0,0
+OROUGHYNWCR,cohort_148,New Zealand,ram,25,38,107,107,107,0,25,25,25,0,0,0
+OROUGHYNZ7A,cohort_148,New Zealand,ram,28,74,79,79,79,0,28,28,28,0,0,0
+OROUGHYNZMEC,cohort_148,New Zealand,ram,27,113,117,117,117,0,27,27,27,0,0,0
+OROUGHYSE,candidate,Australia,ram,0,36,36,36,36,0,0,0,0,0,0,0
+PACBTUNA,candidate,Pacific Ocean,ram,0,71,67,65,67,0,0,0,0,0,0,0
+PANCHCCH,cohort_148,South America,ram,20,36,36,36,36,1,20,20,20,1,1,1
+PANCHCSCH,cohort_148,South America,ram,20,31,31,31,31,0,20,20,20,0,0,0
+PANCHNCHSP,candidate,South America,ram,0,36,36,36,36,0,0,0,0,0,0,0
+PANCHPERUNC,candidate,South America,ram,0,67,54,54,54,0,0,0,0,0,0,0
+PANDAL4RST,cohort_148,Canada East Coast,ram,31,48,22,0,22,0,31,22,22,0,0,0
+PANDALI-II,candidate,Europe non EU,ram,0,51,0,51,51,0,0,0,0,0,0,0
+PANDALIIIaW-IVaE,candidate,European Union,ices,0,51,34,52,52,0,0,0,0,0,0,0
+PANDALNUNE,cohort_148,Canada East Coast,ram,30,39,0,0,0,0,30,0,0,0,0,0
+PANDALNUNW,cohort_148,Canada East Coast,ram,13,13,0,0,0,0,13,0,0,0,0,0
+PANDALSFA10,cohort_148,Canada East Coast,ram,36,44,0,0,0,0,36,0,0,0,0,0
+PANDALSFA12,cohort_148,Canada East Coast,ram,36,37,0,0,0,0,36,0,0,0,0,0
+PANDALSFA13-15,cohort_148,Canada East Coast,ram,39,40,25,0,25,0,39,25,25,0,0,0
+PANDALSFA4,cohort_148,Canada East Coast,ram,41,40,0,0,0,0,39,0,0,0,0,0
+PANDALSFA5,cohort_148,Canada East Coast,ram,41,42,11,0,11,0,41,11,11,0,0,0
+PANDALSFA6,cohort_148,Canada East Coast,ram,42,42,17,0,17,0,42,17,17,0,0,0
+PANDALSFA8,cohort_148,Canada East Coast,ram,36,48,0,0,0,0,36,0,0,0,0,0
+PANDALSFA9,cohort_148,Canada East Coast,ram,36,44,0,0,0,0,36,0,0,0,0,0
+PANDALSMAPRD,cohort_148,Canada West Coast,ram,14,24,14,0,14,0,14,13,13,0,0,0
+PATGRENADIERCH,cohort_148,South America,ram,16,44,36,35,36,3,16,16,16,3,3,3
+PATGRENADIERSARG,cohort_148,South America,ram,27,35,34,34,34,16,27,26,26,16,16,16
+PAUANPAU5A,cohort_148,New Zealand,ram,41,50,50,50,50,0,41,41,41,0,0,0
+PAUAPAU5B,cohort_148,New Zealand,ram,18,50,51,49,51,0,18,18,18,0,0,0
+PAUAPAU5D,cohort_148,New Zealand,ram,27,58,59,48,59,0,27,27,27,0,0,0
+PAUAPAU7,cohort_148,New Zealand,ram,29,51,51,51,51,29,29,29,29,29,29,29
+PAUASPAU5A,cohort_148,New Zealand,ram,29,50,50,50,50,0,29,29,29,0,0,0
+PCEELARGS,cohort_148,South America,ram,17,35,34,34,34,14,17,16,16,14,13,13
+PCEELCSCH,cohort_148,South America,ram,21,43,43,43,43,5,21,21,21,5,5,5
+PCEELSCH,cohort_148,South America,ram,21,43,43,43,43,5,21,21,21,5,5,5
+PCOD5AB,cohort_148,Canada West Coast,ram,16,68,59,0,59,0,16,16,16,0,0,0
+PCODBS,candidate,US Alaska,alaska,13,44,45,45,45,0,7,7,7,0,0,0
+PCODGA,candidate,US Alaska,alaska,20,43,44,44,44,0,13,13,13,0,0,0
+PCODHS,cohort_148,Canada West Coast,ram,21,69,59,59,59,0,21,21,21,0,0,0
+PCODWCVANI,candidate,Canada West Coast,ram,0,65,64,64,64,0,0,0,0,0,0,0
+PERCHEBSAI,candidate,US Alaska,alaska,20,61,62,62,62,0,14,14,14,0,0,0
+PERCHHG,candidate,Canada West Coast,ram,34,77,78,78,78,0,34,34,34,0,0,0
+PHAKEPCOAST,candidate,US West Coast,ram,0,55,56,56,56,0,0,0,0,0,0,0
+PHALNPAC,candidate,US Alaska,ram,0,132,29,29,29,0,0,0,0,0,0,0
+PILCHPJPN,candidate,Japan,ram,0,45,44,44,44,0,0,0,0,0,0,0
+PILCHTSST,candidate,Japan,ram,0,60,60,60,60,0,0,0,0,0,0,0
+PINKSHRIMPGM,candidate,US Southeast and Gulf,ram,0,34,34,34,34,0,0,0,0,0,0,0
+PLAIC7d,candidate,European Union,ram,0,41,42,41,42,0,0,0,0,0,0,0
+PLAICCELT,candidate,European Union,ices,0,44,43,45,45,0,0,0,0,0,0,0
+PLAICNS,candidate,European Union,ram,0,66,67,59,67,0,0,0,0,0,0,0
+POLL3Ps,cohort_148,Canada East Coast,ram,10,58,0,0,0,0,10,0,0,0,0,0
+POLL5YZ,candidate,US East Coast,ram,0,59,49,49,49,0,0,0,0,0,0,0
+POLLIEG,candidate,Europe non EU,ram,0,43,44,44,44,0,0,0,0,0,0,0
+POLLNEAR,candidate,Europe non EU,ices,0,61,62,62,62,0,0,0,0,0,0,0
+POLLNS-VI-IIIa,candidate,European Union,ram,0,54,55,49,55,0,0,0,0,0,0,0
+POPERCHGA,candidate,US Alaska,alaska,20,60,61,61,61,0,14,14,14,0,0,0
+POPERCHPCOAST,candidate,US West Coast,ram,0,99,100,100,100,0,0,0,0,0,0,0
+PRGURNGUR3,cohort_148,New Zealand,ram,35,37,37,37,37,0,35,35,35,0,0,0
+PRGURNGUR7,cohort_148,New Zealand,ram,35,35,35,35,35,0,35,35,35,0,0,0
+PSOLEPCOAST,candidate,US West Coast,ram,0,146,146,146,146,0,0,0,0,0,0,0
+PTOOTHFISHCH,cohort_148,South America,ram,14,42,42,42,42,0,14,14,14,0,0,0
+PTOOTHFISHPEI,cohort_148,Southern Africa,ram,20,22,60,23,60,20,18,18,18,18,18,18
+QUAHATLC,candidate,US East Coast,ram,0,39,39,39,39,0,0,0,0,0,0,0
+REDFEAUS,candidate,Australia,ram,0,42,42,42,42,0,0,0,0,0,0,0
+REDFISHSPP3LN,cohort_148,Canada East Coast,ram,40,55,50,55,55,0,40,35,40,0,0,0
+REDFISHSPPUT2,cohort_148,Canada East Coast,ram,12,58,0,0,0,0,12,0,0,0,0,0
+REXSOLEGA,candidate,US Alaska,alaska,20,36,37,36,37,0,11,11,11,0,0,0
+RGROUPGM,candidate,US Southeast and Gulf,ram,0,55,33,33,33,0,0,0,0,0,0,0
+RGROUPSATL,candidate,US Southeast and Gulf,ram,0,33,40,40,40,0,0,0,0,0,0,0
+RHERRTSST,candidate,Japan,ram,0,43,43,43,43,0,0,0,0,0,0,0
+RKCRABBB,candidate,US Alaska,ram,0,67,47,47,47,0,0,0,0,0,0,0
+RKCRABNS,candidate,US Alaska,ram,0,42,44,44,44,0,0,0,0,0,0,0
+RKCRABPI,candidate,US Alaska,ram,0,44,45,45,45,0,0,0,0,0,0,0
+RMULLMEDGSA7,candidate,Mediterranean-Black Sea,ram,0,21,21,21,21,0,0,0,0,0,0,0
+RPORGYSATLC,candidate,US Southeast and Gulf,ram,0,46,46,46,46,0,0,0,0,0,0,0
+RROCKLOBSTERCRA1,cohort_148,New Zealand,ram,24,69,70,70,70,0,24,24,24,0,0,0
+RROCKLOBSTERCRA2,cohort_148,New Zealand,ram,23,68,69,69,69,0,23,23,23,0,0,0
+RROCKLOBSTERCRA3,cohort_148,New Zealand,ram,24,69,70,0,70,0,24,24,24,0,0,0
+RROCKLOBSTERCRA4,cohort_148,New Zealand,ram,21,66,67,67,67,0,21,21,21,0,0,0
+RROCKLOBSTERCRA5,cohort_148,New Zealand,ram,25,70,71,0,71,0,25,25,25,0,0,0
+RROCKLOBSTERCRA7,cohort_148,New Zealand,ram,25,52,53,53,53,0,25,25,25,0,0,0
+RROCKLOBSTERCRA8,cohort_148,New Zealand,ram,25,52,53,53,53,0,25,25,25,0,0,0
+RSNAPGM,candidate,US Southeast and Gulf,ram,0,145,145,145,145,0,0,0,0,0,0,0
+RSNAPSATLC,candidate,US Southeast and Gulf,ram,0,65,70,70,70,0,0,0,0,0,0,0
+RSOLE5AB,cohort_148,Canada West Coast,ram,25,69,70,70,70,0,25,25,25,0,0,0
+RSOLEGA,candidate,US Alaska,ram,0,40,41,41,41,0,0,0,0,0,0,0
+RSOLEHSTR,cohort_148,Canada West Coast,ram,27,68,70,70,70,0,26,26,26,0,0,0
+RSQLOBSTERCSCH,cohort_148,South America,ram,24,48,48,48,48,17,24,24,24,17,17,17
+RSQLOBSTERNCH,cohort_148,South America,ram,16,32,18,18,18,4,16,16,16,4,4,4
+SABLEFEBSAIGA,candidate,US Alaska,ram,0,60,61,61,61,0,0,0,0,0,0,0
+SABLEFPCAN,candidate,Canada West Coast,ram,0,109,57,57,57,0,0,0,0,0,0,0
+SABLEFPCOAST,candidate,US West Coast,ram,0,131,131,131,131,0,0,0,0,0,0,0
+SAILEATL,candidate,Atlantic Ocean,ram,0,63,52,65,65,0,0,0,0,0,0,0
+SAILWATL,candidate,Atlantic Ocean,ram,0,63,51,65,65,0,0,0,0,0,0,0
+SARDBC,cohort_148,Canada West Coast,ram,11,11,0,0,0,0,11,0,0,0,0,0
+SARDSA,cohort_148,Southern Africa,ram,29,67,33,0,33,22,29,29,29,22,22,22
+SAURNWPAC,candidate,Japan,ram,0,69,39,39,39,0,0,0,0,0,0,0
+SBARSHARATL,candidate,US Southeast and Gulf,ram,0,56,56,56,56,0,0,0,0,0,0,0
+SBT,candidate,Indian Ocean,ram,0,69,86,69,90,0,0,0,0,0,0,0
+SBWHITACIR,cohort_148,New Zealand,ram,21,37,37,37,37,0,21,21,21,0,0,0
+SBWHITARGS,cohort_148,South America,ram,28,33,33,33,33,13,28,28,28,12,12,12
+SBWHITCH,cohort_148,South America,ram,21,43,43,43,43,7,21,21,21,7,7,7
+SCALL5ZMAB,candidate,US East Coast,ram,0,56,45,45,45,0,0,0,0,0,0,0
+SCALLGB,cohort_148,Canada East Coast,ram,29,34,33,28,33,0,29,28,28,0,0,0
+SCMPBP,cohort_148,New Zealand,ram,30,37,37,37,37,0,30,30,30,0,0,0
+SCMPMB,cohort_148,New Zealand,ram,15,29,29,29,29,0,13,13,13,0,0,0
+SCMPSCI6A,cohort_148,New Zealand,ram,15,29,29,29,29,0,15,15,15,0,0,0
+SCMPWHB,cohort_148,New Zealand,ram,28,34,34,34,34,0,27,27,27,0,0,0
+SCUPNWATLC,candidate,US East Coast,ram,0,63,39,39,39,0,0,0,0,0,0,0
+SDOG4VWX5,cohort_148,Canada East Coast,ram,10,51,92,92,92,0,10,10,10,0,0,0
+SDOGATLC,candidate,US East Coast,ram,0,56,28,27,28,0,0,0,0,0,0,0
+SEELNSSA1,candidate,European Union,ram,0,41,42,36,42,0,0,0,0,0,0,0
+SEELNSSA2,candidate,European Union,ram,0,41,42,36,42,0,0,0,0,0,0,0
+SEELNSSA3,candidate,European Union,ram,0,41,42,33,42,0,0,0,0,0,0,0
+SEELNSSA4,candidate,European Union,ices,0,38,29,26,29,0,0,0,0,0,0,0
+SFLOUNMATLC,candidate,US East Coast,ram,0,83,41,41,41,0,0,0,0,0,0,0
+SFMAKONPAC,candidate,Pacific Ocean,ram,0,42,42,42,42,0,0,0,0,0,0,0
+SHAKE4VWX,cohort_148,Canada East Coast,ram,39,38,23,23,23,0,38,22,22,0,0,0
+SILVERFISHSE,candidate,Australia,ram,0,40,40,40,40,0,0,0,0,0,0,0
+SKJCIO,candidate,Indian Ocean,ram,0,70,70,70,70,0,0,0,0,0,0,0
+SKJCWPAC,candidate,Pacific Ocean,ram,0,69,44,47,47,0,0,0,0,0,0,0
+SKJEATL,candidate,Atlantic Ocean,ram,0,71,57,72,72,0,0,0,0,0,0,0
+SKJWATL,candidate,Atlantic Ocean,ram,0,71,65,71,71,0,0,0,0,0,0,0
+SMOOTHOREOCR,cohort_148,New Zealand,ram,31,59,59,59,59,0,31,31,31,0,0,0
+SNOWCRAB2HJ,cohort_148,Canada East Coast,ram,24,34,0,0,0,0,24,0,0,0,0,0
+SNOWCRAB3K,cohort_148,Canada East Coast,ram,24,40,14,0,14,0,24,14,14,0,0,0
+SNOWCRAB3LNO,cohort_148,Canada East Coast,ram,19,40,0,0,0,0,19,0,0,0,0,0
+SNOWCRAB3Ps,cohort_148,Canada East Coast,ram,24,34,12,0,12,0,24,12,12,0,0,0
+SNOWCRAB4R3Pn,cohort_148,Canada East Coast,ram,24,25,0,0,0,0,24,0,0,0,0,0
+SNOWCRAB4X,cohort_148,Canada East Coast,ram,12,24,19,0,19,0,12,12,12,0,0,0
+SNOWCRABBS,candidate,US Alaska,ram,0,43,43,43,43,0,0,0,0,0,0,0
+SNOWCRABNENS,cohort_148,Canada East Coast,ram,10,10,19,0,19,0,10,10,10,0,0,0
+SNOWCRABSENS,cohort_148,Canada East Coast,ram,10,40,19,0,19,0,10,10,10,0,0,0
+SNOWCRABSGSL,cohort_148,Canada East Coast,ram,11,56,0,26,26,0,11,0,11,0,0,0
+SNOWGROUPSATLC,candidate,US Southeast and Gulf,ram,0,45,45,45,45,0,0,0,0,0,0,0
+SOLECS,candidate,European Union,ices,0,50,51,50,51,0,0,0,0,0,0,0
+SOLEIIIa-2224,candidate,European Union,ices,0,39,38,37,38,0,0,0,0,0,0,0
+SOLENS,candidate,European Union,ram,0,64,65,64,65,0,0,0,0,0,0,0
+SOLEVIIIab,candidate,European Union,ices,0,36,37,37,37,0,0,0,0,0,0,0
+SOLEVIIe,candidate,European Union,ices,0,52,53,52,53,0,0,0,0,0,0,0
+SOUTHHAKECH,cohort_148,South America,ram,16,43,43,43,43,6,16,16,16,6,6,6
+SOUTHHAKECR,cohort_148,New Zealand,ram,26,39,39,39,39,0,26,26,26,0,0,0
+SOUTHHAKESA,cohort_148,New Zealand,ram,35,48,48,48,48,0,35,35,35,0,0,0
+SOUTHHAKEWCSI,cohort_148,New Zealand,ram,36,49,50,50,50,0,36,36,36,0,0,0
+SPANMACKGM,candidate,US Southeast and Gulf,ram,0,74,138,138,138,0,0,0,0,0,0,0
+SPANMACKSATLC,candidate,US Southeast and Gulf,ram,0,71,71,71,71,0,0,0,0,0,0,0
+SPHAKECH,cohort_148,South America,ram,34,81,81,81,81,13,34,34,34,13,13,13
+SPRAT22-32,candidate,European Union,ram,0,49,50,50,50,0,0,0,0,0,0,0
+SPRATNS,candidate,European Union,ram,0,44,45,45,45,0,0,0,0,0,0,0
+SSARDCH,cohort_148,South America,ram,15,19,19,19,19,0,15,15,15,0,0,0
+SSHRIMPSMAPRD,cohort_148,Canada West Coast,ram,14,24,0,14,14,0,14,0,13,0,0,0
+SSLOBSTERSASC,cohort_148,Southern Africa,ram,34,46,47,47,47,0,34,34,34,0,0,0
+SSTHORNHPCOAST,candidate,US West Coast,ram,0,118,119,119,119,0,0,0,0,0,0,0
+STMARLINIO,candidate,Indian Ocean,ram,0,69,68,68,68,0,0,0,0,0,0,0
+STMARLINSWPO,candidate,Pacific Ocean,ram,0,67,60,66,66,0,0,0,0,0,0,0
+STMARLINWCNPAC,candidate,Pacific Ocean,ram,0,69,62,43,66,0,0,0,0,0,0,0
+STRSHRIMPNUNE,cohort_148,Canada East Coast,ram,41,36,0,0,0,0,36,0,0,0,0,0
+STRSHRIMPNUNW,cohort_148,Canada East Coast,ram,41,40,0,0,0,0,40,0,0,0,0,0
+SURFMATLC,candidate,US East Coast,ram,0,51,31,31,31,0,0,0,0,0,0,0
+SWHITSE,candidate,Australia,ram,0,78,78,78,78,0,0,0,0,0,0,0
+SWORDIO,candidate,Indian Ocean,ram,0,71,69,69,69,0,0,0,0,0,0,0
+SWORDMED,candidate,Mediterranean-Black Sea,ram,0,69,24,31,31,0,0,0,0,0,0,0
+SWORDNATL,candidate,Atlantic Ocean,ram,19,69,66,66,66,0,19,19,19,0,0,0
+SWORDNPAC,candidate,Pacific Ocean,ram,0,66,66,66,66,0,0,0,0,0,0,0
+SWORDSATL,candidate,Atlantic Ocean,ram,18,69,57,66,66,0,18,15,18,0,0,0
+TANNERCRABBSAI,candidate,US Alaska,ram,0,57,73,73,73,0,0,0,0,0,0,0
+TIGERFLATSE,candidate,Australia,ram,0,103,103,103,103,0,0,0,0,0,0,0
+TILEMATLC,candidate,US East Coast,ram,0,102,46,46,46,0,0,0,0,0,0,0
+TILESATLC,candidate,US Southeast and Gulf,ram,0,57,57,57,57,0,0,0,0,0,0,0
+TREVALLYTRE7,cohort_148,New Zealand,ram,28,71,71,71,71,0,28,28,28,0,0,0
+TURIIIa,candidate,European Union,ices,0,71,20,47,47,0,0,0,0,0,0,0
+VSNAPGM,candidate,US Southeast and Gulf,ram,0,68,68,68,68,0,0,0,0,0,0,0
+VSNAPSATLC,candidate,US Southeast and Gulf,ram,0,71,71,71,71,0,0,0,0,0,0,0
+WANGLVII-VIIIabd,candidate,European Union,ram,0,35,36,34,36,0,0,0,0,0,0,0
+WANGLVIIIc-IXa,candidate,European Union,ram,0,41,42,41,42,0,0,0,0,0,0,0
+WAREHOUESE,candidate,Australia,ram,0,25,25,25,25,0,0,0,0,0,0,0
+WAREHOUWSE,candidate,Australia,ram,0,25,25,25,25,0,0,0,0,0,0,0
+WHAKE4T,cohort_148,Canada East Coast,ram,44,60,42,0,42,0,44,42,42,0,0,0
+WHAKEGBGOM,candidate,US East Coast,ram,0,60,60,60,60,0,0,0,0,0,0,0
+WHITVIIbce-k,candidate,European Union,ram,0,41,42,22,42,0,0,0,0,0,0,0
+WINFLOUN4T,cohort_148,Canada East Coast,ram,21,57,44,44,44,0,21,21,21,0,0,0
+WINFLOUN5Z,candidate,US East Coast,ram,0,58,40,40,40,0,0,0,0,0,0,0
+WINFLOUNSNEMATL,candidate,US East Coast,ram,0,41,42,42,42,0,0,0,0,0,0,0
+WITFLOUN2J3KL,cohort_148,Canada East Coast,ram,43,57,0,0,0,0,43,0,0,0,0,0
+WITFLOUN3Ps,cohort_148,Canada East Coast,ram,43,43,0,0,0,0,43,0,0,0,0,0
+WITFLOUN4RST,cohort_148,Canada East Coast,ram,40,62,61,61,61,0,40,40,40,0,0,0
+WITFLOUN5Y,candidate,US East Coast,ram,0,85,54,33,54,0,0,0,0,0,0,0
+WITFLOUNIIIa-IV-VIId,candidate,European Union,ram,0,70,71,71,71,0,0,0,0,0,0,0
+WMARLINATL,candidate,Atlantic Ocean,ram,0,63,62,62,62,0,0,0,0,0,0,0
+WPOLLAI,candidate,US Alaska,alaska,20,44,44,44,44,0,14,14,14,0,0,0
+WPOLLEBS,candidate,US Alaska,alaska,20,57,58,58,58,0,14,14,14,0,0,0
+WPOLLGA,candidate,US Alaska,alaska,20,57,52,52,52,0,14,14,14,0,0,0
+WPOLLNAVAR,cohort_148,Other,ram,20,38,30,30,30,7,19,19,19,5,5,5
+WPOLLNSO,cohort_148,Other,ram,40,57,61,61,61,11,38,38,38,9,9,9
+WPOLLWBS,cohort_148,Other,ram,17,46,43,43,43,6,13,9,9,2,1,1
+WROCKPCOAST,candidate,US West Coast,ram,0,103,104,104,104,0,0,0,0,0,0,0
+WSHRIMPGM,candidate,US Southeast and Gulf,ram,0,34,34,34,34,0,0,0,0,0,0,0
+YELL3LNO,cohort_148,Canada East Coast,ram,43,55,50,51,51,0,42,42,42,0,0,0
+YELL4T,cohort_148,Canada East Coast,ram,19,56,31,0,31,0,18,18,18,0,0,0
+YELLCCODGOM,candidate,US East Coast,ram,0,87,37,37,37,0,0,0,0,0,0,0
+YELLGB,cohort_148,US East Coast,ram,11,86,36,35,36,0,11,5,5,0,0,0
+YELLSNEMATL,candidate,US East Coast,ram,0,87,50,50,50,0,0,0,0,0,0,0
+YEYEROCKPCOAST,candidate,US West Coast,ram,0,128,129,129,129,0,0,0,0,0,0,0
+YFINATL,candidate,Atlantic Ocean,ram,0,69,65,69,69,0,0,0,0,0,0,0
+YFINCWPAC,candidate,Pacific Ocean,ram,0,71,67,67,67,0,0,0,0,0,0,0
+YFINEIO,candidate,Indian Ocean,ram,0,71,71,71,71,0,0,0,0,0,0,0
+YFINEPAC,candidate,Pacific Ocean,ram,0,101,42,45,45,0,0,0,0,0,0,0
+YNOSESKACSCH,cohort_148,South America,ram,17,36,36,36,36,0,17,17,17,0,0,0
+YSOLEBSAI,candidate,US Alaska,alaska,20,67,68,68,68,0,14,14,14,0,0,0
+YTROCKNPCOAST,candidate,US West Coast,ram,0,128,129,129,129,0,0,0,0,0,0,0
