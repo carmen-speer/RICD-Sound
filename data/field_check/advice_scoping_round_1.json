@@ -67,5 +67,43 @@
       "who": "scoping agent; the deciding session saw only this description"
     }
   ],
-  "exclusion": "The scoping agent is excluded from discretionary decisions on these stocks until independent adjudication. This session saw only the agent's one-line descriptions above (stock names and document kinds, no values)."
+  "exclusion": "The scoping agent is excluded from discretionary decisions on these stocks until independent adjudication. This session saw only the agent's one-line descriptions above (stock names and document kinds, no values).",
+  "round_2": {
+    "date": "2026-12-18",
+    "agents": [
+      "legal-status verification (page fetches)",
+      "Canada advice scoping (built-in browser through a Canadian VPN)"
+    ],
+    "legal_status": {
+      "US-NPFMC": "binding by statute from fishing year 2010 (stocks subject to overfishing) or 2011 (all others), MSA 302(h)(6), P.L. 109-479 s104(b), verified; earlier FMP-level rule not verified",
+      "ICCAT": "advisory, 1966 Convention Art. VIII, verified",
+      "NZ-MPI": "advisory (TAC set by the Minister against a stock target; advice not binding), Fisheries Act 1996 s13 and s10, verified",
+      "Chile-Subpesca": "binding within the scientific committee's range, LGPA Art. 3(c) as replaced by Ley 20.657 (2013), partly verified",
+      "Argentina-CFP": "not reached (prior knowledge: advisory)",
+      "SouthAfrica-DFFE": "not reached (prior knowledge: advisory)",
+      "Canada-DFO": "mixed: Fisheries Act ss6.1-6.3 (2019) impose duties only for prescribed major stocks and never tie the TAC to the advice; the 2009 Precautionary Approach policy is advisory"
+    },
+    "canada_advice": {
+      "advice_records": "yes",
+      "form": "stock status zones (healthy, cautious, critical) relative to limit and upper stock reference points plus a removal reference and probabilistic risk statements; whether individual reports give a single advised catch or risk tables not confirmed (reports are PDF only)",
+      "years_online": "Science Advisory Reports 2005-2026; Stock Status Reports 1993-2008",
+      "indexed": "partly (date, series, region; stock only in titles)",
+      "decisions": "Atlantic, Quebec and Arctic decisions 2018-2026 on yearly pages; Pacific through fishery notices; Fish Stocks Provisions notices from 2024"
+    },
+    "exposure_log": [
+      {
+        "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/decisions/index-eng.html",
+        "stocks": "five stocks named in Fish Stocks Provisions notice titles (names not passed to this session)",
+        "kind": "status (implies at or below the limit reference point); no numbers",
+        "who": "Canada scoping agent"
+      },
+      {
+        "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/ifmp-gmp/index-eng.html",
+        "stocks": "two stocks with rebuilding plans (names not passed to this session)",
+        "kind": "status (rebuilding plans imply at or below the limit reference point); no numbers",
+        "who": "Canada scoping agent"
+      }
+    ],
+    "exclusion": "The Canada scoping agent is excluded from discretionary decisions on Canadian stocks until independent adjudication. This session received no stock names or values from either agent."
+  }
 }
