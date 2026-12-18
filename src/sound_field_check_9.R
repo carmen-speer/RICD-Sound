@@ -17,6 +17,7 @@ mask <- function(x) { x <- as.character(x); x[is.na(x)] <- ""; gsub("(?<![0-9.])
 label_cols <- names(s)[grepl("(basis|unit|level|tier)$", norm(names(s)))]
 if (length(label_cols) == 0) stop("no basis, unit, level or tier label columns found")
 matches <- fromJSON("data/field_check/biomass_refpoint_check.json")$stocksmart_matches$stocksmart_name
+matches <- matches[!is.na(matches) & trimws(matches) != ""]  # the two "no Stock SMART record" entries
 if (length(matches) != 18) stop(paste("expected 18 ruled matches, found", length(matches)))
 missing <- setdiff(matches, unique(s[[name_col]]))
 if (length(missing) > 0) stop(paste("ruled match not in Stock SMART:", paste(missing, collapse = "; ")))
