@@ -1,0 +1,39 @@
+# Field check 10: biomass basis of published limit reference points (RAM bioparams; metadata only).
+# Reads stockid, bioid and whether the value cell is filled; no value or note is written, printed or committed.
+# Commits only the one registered output file.
+# Estimated runtime: 10 to 15 minutes (one RAM release).
+name: sound field check 10 - limit reference point basis
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  field-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Read limit reference point basis
+        run: python src/sound_field_check_10.py
+      - name: Commit registered output only
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          path=data/field_check/limit_refpoint_basis.json
+          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -F "$path" || true)
+          if [ -n "$other" ]; then echo "Unexpected changed path; refusing commit"; exit 1; fi
+          if [ ! -f "$path" ]; then exit 0; fi
+          git add -- "$path"
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record limit reference point basis (metadata only)'
+          git pull --rebase origin main
+          git push
