@@ -181,25 +181,25 @@
       "stockid": "YELLGB"
     }
   ],
-  "rules": "Field check 11: inputs for the identifiability and power simulation (metadata only).\nWritten by Claude, December 18, 2026, under the simulation rulings of that night.\n\nFor each of the 169 removals-cohort stocks, writes its management institution, its membership of\nthe four simulated populations, its first and last eligible prediction years, and the year range\nover which its outcomes are taken as ascertainable. Reads only which years have a filled limit or\ncatch cell (presence, as in field checks 6 and 9). No measurement value, outcome, closure or score\nis read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).\n\nPrediction-year eligibility (from predictor eligibility and the temporal rules only, never from\noutcome ascertainability; ruled December 18, 2026): year t is eligible when a limit is filled for t,\ncatch is filled for t - 1, and the registered biomass-route reading can be computed by t: five\nconsecutive years y0 to y0 + 4, ending at or before t - 1, with the stock's biomass series filled in\nall five and catch filled in y0 to y0 + 3 (four annual production estimates, enough for a three-year\nrunning mean of coverage and two consecutive confirmations). The biomass series is spawning biomass\nwhere the stock qualifies on it (field check 9), otherwise total biomass. Stocks with no biomass\nseries get no prediction year on this route (reason no_biomass_series); the advice-proxy route keeps\nits own requirements and is not simulated here. Revision 2 (December 18, 2026): replaces the first\nrun's ten-prior-years burn-in, which applied the cohort rule to individual predictions.\nfirst_pred_year and last_pred_year are the first and last eligible years; eligible_years lists every\neligible year (semicolon-separated), because eligibility can have gaps (revision 3, December 18, 2026),\nand the simulation scores only the listed years. Outcome ascertainability is continuous from\nascertain_from to ascertain_to by construction (jurisdiction-level coverage).\nOutcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,\nNew Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;\nCanada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock\npopulations, taken from the stock's first eligible year. ascertain_to is 2026 for every stock.\n",
+  "rules": "Field check 11: inputs for the identifiability and power simulation (metadata only).\nWritten by Claude, December 18, 2026, under the simulation rulings of that night.\n\nFor each of the 169 removals-cohort stocks, writes its management institution, its membership of\nthe four simulated populations, its first and last eligible prediction years, and the year range\nover which its outcomes are taken as ascertainable. Reads only which years have a filled limit or\ncatch cell (presence, as in field checks 6 and 9). No measurement value, outcome, closure or score\nis read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).\n\nPrediction-year eligibility (from predictor eligibility and the temporal rules only, never from\noutcome ascertainability; ruled December 18, 2026): year t is eligible when a limit is filled for t,\ncatch is filled for t - 1, and the registered biomass-route reading can be computed by t: five\nconsecutive years y0 to y0 + 4, ending at or before t - 1, with the stock's biomass series filled in\nall five and catch filled in y0 to y0 + 3 (four annual production estimates, enough for a three-year\nrunning mean of coverage and two consecutive confirmations). The biomass series is spawning biomass\nwhere the stock qualifies on it (field check 9), otherwise total biomass. Stocks with no biomass\nseries get no prediction year on this route (reason no_biomass_series); the advice-proxy route keeps\nits own requirements and is not simulated here. Revision 2 (December 18, 2026): replaces the first\nrun's ten-prior-years burn-in, which applied the cohort rule to individual predictions.\nfirst_pred_year and last_pred_year are the first and last eligible years; eligible_years lists every\neligible year (semicolon-separated), because eligibility can have gaps (revision 3, December 18, 2026),\nand the simulation scores only the listed years. Outcome ascertainability is continuous from\nascertain_from to ascertain_to by construction (jurisdiction-level coverage).\nOutcome ascertainability (revision 4, December 18, 2026, under the ruled biomass outcome):\nthe primary outcome is operational biological collapse read from each stock's own biomass series,\nso it is ascertainable wherever that series continues: ascertain_from is the stock's first eligible\nprediction year and ascertain_to is the last year in which the stock's biomass series (spawning\nwhere it qualifies, otherwise total) has a filled cell, so observation ends stock by stock. The\npop42, pop81, pop152 and pop169 flags are kept for the closure-based divergence test and for\ncomparison with the first simulation; the headline biomass-outcome cohort is every row (pop169).\n",
   "run": {
     "alaska_bsai": {
       "md5": "6de3e977bde43e1886a9f89e57d3392a",
-      "retrieved": "2026-12-18T10:18:57.419352+00:00",
+      "retrieved": "2026-12-18T19:07:44.463014+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/bsai-historic-akro.csv"
     },
     "alaska_goa": {
       "md5": "f2c5cce63bfa702269e995b06e23e2a3",
-      "retrieved": "2026-12-18T10:18:57.326976+00:00",
+      "retrieved": "2026-12-18T19:07:44.266682+00:00",
       "url": "https://www.fisheries.noaa.gov/s3/2025-06/goa-historic-akro.csv"
     },
-    "code_sha256": "42caf2c8ed40d136e4d0971d69068c7a3902c7e55ab19c82cca135aa12841fae",
+    "code_sha256": "35988079b7bdd30c52f8c68709d8ca83c35ac699752a63290eda3283e538d722",
     "openpyxl": "3.1.5",
     "python": "3.11.18",
     "ram": {
-      "retrieved": "2026-12-18T10:18:23.525314+00:00",
+      "retrieved": "2026-12-18T19:07:05.618142+00:00",
       "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
     },
-    "run_utc": "2026-12-18T10:16:45.968982+00:00"
+    "run_utc": "2026-12-18T19:06:36.462554+00:00"
   }
 }
