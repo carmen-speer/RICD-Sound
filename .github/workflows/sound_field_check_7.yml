@@ -17,7 +17,11 @@ jobs:
         with:
           use-public-rspm: true
       - name: Install packages
-        run: Rscript -e 'install.packages(c("stocksmart", "jsonlite"))'
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          Rscript -e 'install.packages(c("remotes", "jsonlite")); remotes::install_github("NOAA-EDAB/stocksmart", upgrade = "never", dependencies = TRUE)'
+          Rscript -e 'library(stocksmart); library(jsonlite)'
       - name: Count reference-point presence
         run: Rscript src/sound_field_check_7.R
       - name: Commit registered output only

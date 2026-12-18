@@ -1,5 +1,6 @@
 # Field check 7: reference-point presence per assessment in NOAA Stock SMART (metadata only).
 # Written by Claude, December 17, 2026, for the moving-baseline instrument (Gate E item 10).
+# Revision 2 (same evening): stocksmart installed from its GitHub repository (it is not on CRAN; the first run failed at library()).
 # Reads the stocksmart package's assessment summary table and records, for each reference-point
 # field, whether a cell is filled (is.na only). No value is written, printed or committed: outputs
 # are counts of rows, stocks and assessments with each field present, and how many stocks have two
