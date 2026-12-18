@@ -36,10 +36,11 @@
       "STRSHRIMPNUNE",
       "STRSHRIMPNUNW"
     ],
-    "stocksmart_cohort_matches": 17,
-    "stocksmart_matched_with_bmsy_on_2plus_assessments": 17,
-    "stocksmart_matched_with_blimit_on_2plus_assessments": 7,
-    "note_blimit": "Stock SMART leaves Blimit empty for most Alaska stocks while filling BMSY on nearly every assessment; how the floor is read for these stocks needs a ruling before the moving baseline is registered."
+    "stocksmart_cohort_matches": 18,
+    "stocksmart_matched_with_bmsy_on_2plus_assessments": 18,
+    "stocksmart_matched_with_blimit_on_2plus_assessments": 8,
+    "note_blimit": "Stock SMART leaves Blimit empty for most Alaska stocks while filling BMSY on nearly every assessment; how the floor is read for these stocks needs a ruling before the moving baseline is registered.",
+    "floor_ruling": "Ruling 1 (December 17, 2026, author via ChatGPT): option A. Where the management plan defines the biomass limit as a fraction of a published reference point, the floor is derived from that definition, provided a blind check verifies (1) the fraction for each stock or plan category, not one universal Alaska fraction; (2) the definition in force at the prediction date; (3) compatible biomass quantities between the definition and the Stock SMART reference point; (4) source, derivation and applicable years recorded, published limits kept apart from derived ones. Where the derivation cannot be established, the registered fallback applies if its conditions hold. For the moving baseline, revisions from the estimated reference point and revisions from the management fraction are recorded separately."
   },
   "stocks": [
     {
@@ -684,8 +685,14 @@
     },
     {
       "stockid": "WPOLLGA",
-      "stocksmart_name": null,
-      "decision": "ambiguous: two partial-area candidates (Southeast; Western/Central/West Yakutat) and no exact-name record; excluded under rule 2 pending a ruling"
+      "stocksmart_name": "Walleye pollock - Western / Central / West Yakutat Gulf of Alaska",
+      "decision": "restored December 17, 2026 (ruling 2, author via ChatGPT): container boundaries agree. The approved crosswalk ledger defines RAM WPOLLGA as the Western/Central/West Yakutat subtotal, with Southeast Outside assessed and limited separately (data/channel_selection/messenger_series.csv); Stock SMART treats the same split. No aggregation across records.",
+      "dated_assessments": 20,
+      "first_assessment_year": 2005,
+      "last_assessment_year": 2024,
+      "blimit_assessments": 9,
+      "bmsy_assessments": 20,
+      "estimated_b_assessments": 20
     },
     {
       "stockid": "YSOLEBSAI",
