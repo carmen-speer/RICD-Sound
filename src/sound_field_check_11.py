@@ -8,9 +8,16 @@ catch cell (presence, as in field checks 6 and 9). No measurement value, outcome
 is read, printed or committed. Output: data/simulation/sim_inputs.csv (plus a JSON run record).
 
 Prediction-year eligibility (from predictor eligibility and the temporal rules only, never from
-outcome ascertainability): year t is eligible when a limit is filled for t, catch is filled for
-t - 1, and at least ten jointly filled limit-and-catch years lie at or before t - 1 (the cohort's
-ten-year minimum record). first_pred_year and last_pred_year are the first and last such years.
+outcome ascertainability; ruled December 18, 2026): year t is eligible when a limit is filled for t,
+catch is filled for t - 1, and the registered biomass-route reading can be computed by t: five
+consecutive years y0 to y0 + 4, ending at or before t - 1, with the stock's biomass series filled in
+all five and catch filled in y0 to y0 + 3 (four annual production estimates, enough for a three-year
+running mean of coverage and two consecutive confirmations). The biomass series is spawning biomass
+where the stock qualifies on it (field check 9), otherwise total biomass. Stocks with no biomass
+series get no prediction year on this route (reason no_biomass_series); the advice-proxy route keeps
+its own requirements and is not simulated here. Revision 2 (December 18, 2026): replaces the first
+run's ten-prior-years burn-in, which applied the cohort rule to individual predictions.
+first_pred_year and last_pred_year are the first and last eligible years.
 Outcome ascertainability by institution, from the approved coverage map: US 1994, Argentina 1998,
 New Zealand 2000, Chile 2005; ICCAT provisional, taken from the stock's first eligible year;
 Canada, South Africa and Russia are unresolved and enter only the hypothetical 152- and 169-stock
@@ -30,6 +37,7 @@ from sound_eligibility import archive_ram, keys_and_panel, sha, now, ROOT
 
 OUT = ROOT / 'data/simulation'
 LIMIT, CATCH = ('TAC',), ('TC', 'TCbest', 'TL', 'Cpair')
+SSB, TB = ('SSB',), ('TB', 'TBbest')
 ASCERTAIN = {'US-NPFMC': 1994, 'US-NEFMC': 1994, 'Argentina-CFP': 1998, 'NZ-MPI': 2000, 'Chile-Subpesca': 2005}
 POP42 = {'US-NPFMC', 'US-NEFMC', 'Argentina-CFP', 'Chile-Subpesca'}
 POP81 = POP42 | {'ICCAT', 'NZ-MPI'}
@@ -64,6 +72,7 @@ def main():
     hashes = {}
     recs = json.loads((ROOT / 'data/field_check/biomass_type_check.json').read_text())['stocks']
     cohort = {r['stockid']: r['region'] for r in recs}
+    btype = {r['stockid']: ('ssb' if r['limit_catch_ssb_years'] >= 10 else 'tb' if r['limit_catch_tb_years'] >= 10 else None) for r in recs}
     if len(cohort) != 169:
         raise SystemExit(f'expected 169 cohort stocks, found {len(cohort)}')
     cross, km, panel = keys_and_panel()
@@ -73,20 +82,28 @@ def main():
         ak_tac, ak_abc = alaska_tac_years(tmp, km, info)
     rows, problems = [], []
     for s, region in sorted(cohort.items()):
-        lim, cat = set(), set()
+        lim, cat, ssb, tb = set(), set(), set(), set()
         for (a, tsid), years in series[s].items():
             fam = series_family(tsid)
             if fam in LIMIT:
                 lim |= years
             if fam in CATCH:
                 cat |= years
+            if fam in SSB:
+                ssb |= years
+            if fam in TB:
+                tb |= years
+        bio = ssb if btype[s] == 'ssb' else tb if btype[s] == 'tb' else set()
         if (km[s]['source'] if s in km else 'ram') == 'alaska':
             lim |= ak_tac.get(s, set())
-        joint = sorted(lim & cat)
-        elig = [y for y in sorted(lim) if (y - 1) in cat and sum(1 for j in joint if j <= y - 1) >= 10]
+        ready = [y0 + 4 for y0 in sorted(bio) if all(y0 + k in bio for k in range(5)) and all(y0 + k in cat for k in range(4))]
+        elig = [y for y in sorted(lim) if (y - 1) in cat and ready and ready[0] <= y - 1]
         inst = institution(s, region)
+        if not bio:
+            problems.append({'stockid': s, 'institution': inst, 'reason': 'no_biomass_series'})
+            continue
         if not elig:
-            problems.append({'stockid': s, 'reason': 'no_eligible_prediction_year'})
+            problems.append({'stockid': s, 'institution': inst, 'reason': 'no_eligible_prediction_year'})
             continue
         first, last = elig[0], elig[-1]
         rows.append({'stockid': s, 'institution': inst,
