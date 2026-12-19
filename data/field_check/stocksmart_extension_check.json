@@ -1,0 +1,2139 @@
+{
+  "run_utc": "2026-12-19 00:17:08 UTC",
+  "stocksmart_version": "1.1.21",
+  "rules": "metadata only: labels with numbers masked, years with filled abundance cells; no values",
+  "stocks": {
+    "ALPLAICBSAI": {
+      "stockid": "ALPLAICBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Alaska plaice - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Spawner Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": ["Recruitment - Age #", "Female Spawning Biomass"],
+          "units": ["Million Recruits", "Metric Tons"],
+          "first_filled_year": 1975,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": ["Recruitment - Age #", "Female Spawning Biomass"],
+          "units": ["Million Recruits", "Metric Tons"],
+          "first_filled_year": 1975,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1975,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "ARFLOUNDBSAI": {
+      "stockid": "ARFLOUNDBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2020,
+      "stocksmart_name": "Arrowtooth flounder - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1976,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1976,
+          "last_filled_year": 2022
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2022,
+      "years_gained_over_ram": 2
+    },
+    "ARFLOUNDGA": {
+      "stockid": "ARFLOUNDGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Arrowtooth flounder - Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1961,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1961,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1961,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1961,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "mt",
+          "first_filled_year": 1961,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2021
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2021,
+      "years_gained_over_ram": 0
+    },
+    "ATKABSAI": {
+      "stockid": "ATKABSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2020,
+      "stocksmart_name": "Atka mackerel - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1977,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Spawning Biomass",
+          "units": "mt",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Relative Reproductive Output, Mature Females (MLE)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Relative Reproductive Output Mature Females (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 4
+    },
+    "FLSOLEGA": {
+      "stockid": "FLSOLEGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2017,
+      "stocksmart_name": "Flathead sole - Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand  Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1984,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 7
+    },
+    "GHALBSAI": {
+      "stockid": "GHALBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2020,
+      "stocksmart_name": "Greenland halibut - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1945,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 4
+    },
+    "NROCKBSAI": {
+      "stockid": "NROCKBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Northern rockfish - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2007,
+          "descriptions": "Estimated Spawner Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Estimated Spawner Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Estimated Spawner Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Estimated Spawner Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Estimated Spawner Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass (MLE)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2023
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2023,
+      "years_gained_over_ram": 2
+    },
+    "PCODGA": {
+      "stockid": "PCODGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2020,
+      "stocksmart_name": "Pacific cod - Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": ["Summary Biomass - Age #+", "Mature Female Biomass"],
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": ["Summary Biomass - Age #+", "Mature Female Biomass"],
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2024
+        },
+        {
+          "assessment_year": 2026,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2026
+        }
+      ],
+      "newest_assessment_year": 2026,
+      "newest_last_filled_year": 2026,
+      "years_gained_over_ram": 6
+    },
+    "PERCHEBSAI": {
+      "stockid": "PERCHEBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Pacific ocean perch - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2006,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1960,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "POPERCHGA": {
+      "stockid": "POPERCHGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Pacific ocean perch - Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1961,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "REXSOLEGA": {
+      "stockid": "REXSOLEGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2018,
+      "stocksmart_name": "Rex sole - Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Total Stock Biomass - Age #+",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Total Stock Biomass - Age #+",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Summary Biomass - Age #+ (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Summary Biomass - Age #+ (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Summary Biomass - Age #+ (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Summary Biomass - Age #+ (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1982,
+          "last_filled_year": 2017
+        }
+      ],
+      "newest_assessment_year": 2019,
+      "newest_last_filled_year": 2017,
+      "years_gained_over_ram": 0
+    },
+    "WPOLLAI": {
+      "stockid": "WPOLLAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Walleye pollock - Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1978,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "WPOLLEBS": {
+      "stockid": "WPOLLEBS",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Walleye pollock - Eastern Bering Sea",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": ["Biomass - Age #+", "Mature Female Biomass"],
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Spawning Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Female Mature Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "WPOLLGA": {
+      "stockid": "WPOLLGA",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Walleye pollock - Western / Central / West Yakutat Gulf of Alaska",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1969,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1972,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Female Mature Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Female Mature Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Million Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2023
+        },
+        {
+          "assessment_year": 2024,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2024
+        }
+      ],
+      "newest_assessment_year": 2024,
+      "newest_last_filled_year": 2024,
+      "years_gained_over_ram": 3
+    },
+    "YSOLEBSAI": {
+      "stockid": "YSOLEBSAI",
+      "ram_biomass_series": "ssb",
+      "ram_ascertain_to": 2021,
+      "stocksmart_name": "Yellowfin sole - Bering Sea / Aleutian Islands",
+      "assessments": [
+        {
+          "assessment_year": 2005,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2005
+        },
+        {
+          "assessment_year": 2006,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2006
+        },
+        {
+          "assessment_year": 2007,
+          "descriptions": "Female Mature Biomass (Mean)",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1977,
+          "last_filled_year": 2007
+        },
+        {
+          "assessment_year": 2008,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2008
+        },
+        {
+          "assessment_year": 2009,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1970,
+          "last_filled_year": 2009
+        },
+        {
+          "assessment_year": 2010,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2010
+        },
+        {
+          "assessment_year": 2011,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1964,
+          "last_filled_year": 2011
+        },
+        {
+          "assessment_year": 2012,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2012
+        },
+        {
+          "assessment_year": 2013,
+          "descriptions": "Mature Female Biomass",
+          "units": "Thousand Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2013
+        },
+        {
+          "assessment_year": 2014,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2014
+        },
+        {
+          "assessment_year": 2015,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2015
+        },
+        {
+          "assessment_year": 2016,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2016
+        },
+        {
+          "assessment_year": 2017,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2017
+        },
+        {
+          "assessment_year": 2018,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2018
+        },
+        {
+          "assessment_year": 2019,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2019
+        },
+        {
+          "assessment_year": 2020,
+          "descriptions": "Mature Female Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2020
+        },
+        {
+          "assessment_year": 2021,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2021
+        },
+        {
+          "assessment_year": 2022,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2022
+        },
+        {
+          "assessment_year": 2023,
+          "descriptions": "Spawning Stock Biomass",
+          "units": "Metric Tons",
+          "first_filled_year": 1954,
+          "last_filled_year": 2023
+        }
+      ],
+      "newest_assessment_year": 2023,
+      "newest_last_filled_year": 2023,
+      "years_gained_over_ram": 2
+    }
+  }
+}
