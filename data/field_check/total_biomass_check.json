@@ -1,0 +1,3318 @@
+{
+  "input_hashes": {
+    "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
+  },
+  "run": {
+    "code_sha256": "5d420a4ac17a1759ec975edde02806afa2cb98610922c7b151246d025ce7a7e7",
+    "openpyxl": "3.1.5",
+    "python": "3.11.18",
+    "ram": {
+      "retrieved": "2026-12-19T04:27:04.306124+00:00",
+      "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content"
+    },
+    "run_utc": "2026-12-19T04:24:52.942688+00:00"
+  },
+  "stocks": [
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "ICCAT",
+      "n_eligible_years": 15,
+      "outcome_series": "tb",
+      "region": "Atlantic Ocean",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "ALBANATL",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 86,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 86,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 86
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "ICCAT",
+      "n_eligible_years": 18,
+      "outcome_series": "tb",
+      "region": "Atlantic Ocean",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "ALBASATL",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 59,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 59,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 59
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 12,
+      "ssb_years": 47,
+      "stockid": "ALPLAICBSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 40,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 40,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 12,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 40
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 29,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 25,
+      "stockid": "AMPL23K",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 34,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 34,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 1,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 34
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 26,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "AMPL3Ps",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 23,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 30,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "index"
+      ],
+      "tb_years": 30
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 33,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 2,
+      "ssb_ready_years_citation_only": 2,
+      "ssb_years": 40,
+      "stockid": "AMPL4T",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 31,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 36,
+      "stockid": "ANCHOSA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 36,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 36,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 4,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 36
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 12,
+      "ssb_years": 45,
+      "stockid": "ARFLOUNDBSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 40,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 40,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 12,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 40
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 12,
+      "ssb_years": 61,
+      "stockid": "ARFLOUNDGA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 55,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 55,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 12,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 55
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 25,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 30,
+      "stockid": "ARGANCHONARG",
+      "tb_assessments": 4,
+      "tb_assessments_dated": 4,
+      "tb_catch_longest_run": 30,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 30,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 30
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 22,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 30,
+      "stockid": "ARGANCHOSARG",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 30,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 30,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 30
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 18,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 6,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 33,
+      "stockid": "ARGHAKENARG",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 33,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 33,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 33
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 20,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 29,
+      "stockid": "ARGHAKESARG",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 29,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 29,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 29
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 44,
+      "stockid": "ATKABSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 39,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 39,
+      "tb_ready_years_all_routes": 10,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 39
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 19,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 37,
+      "stockid": "BSQLOBSTERCSCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 37,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 37,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 37
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 16,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 31,
+      "stockid": "BSQLOBSTERNCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 31,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 31,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 31
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 42,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 2,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 60,
+      "stockid": "COD2J3KL",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 38,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 38,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 39
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 46,
+      "stockid": "COD3Pn4RS",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 45,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 45,
+      "tb_ready_years_all_routes": 3,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 46
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 31,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 36,
+      "stockid": "COD3Ps",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 45,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 69,
+      "stockid": "COD4TVn",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 69,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 69,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 7,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 69
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 33,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 3,
+      "ssb_years": 39,
+      "stockid": "COD4X5Yb",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 35,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 35,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 35
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA12",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 111,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 111,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 8,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 111
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA34",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 111,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 111,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 8,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 111
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA56",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 111,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 111,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 8,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 111
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA7",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 111,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 111,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 8,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 111
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 111,
+      "stockid": "CRLOBSTERSA8",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 111,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 111,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 8,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 111
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 20,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 31,
+      "stockid": "CSARDCSCH",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 31,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 31,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 31
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 19,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 1,
+      "ssb_years": 71,
+      "stockid": "CTRACSA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 71,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 71,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 1,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 71
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 31,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 9,
+      "ssb_ready_years_citation_only": 9,
+      "ssb_years": 121,
+      "stockid": "DEEPCHAKESA",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 121,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 121,
+      "tb_ready_years_all_routes": 9,
+      "tb_ready_years_citation_only": 9,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 121
+    },
+    {
+      "catch_units": [
+        "E00"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 47,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 107,
+      "stockid": "DOYSFS",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 13,
+      "outcome_series": "tb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "DVANGSAWC",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 28,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 28,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 28
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 42,
+      "outcome_series": "tb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "ECSOLESASC",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 100,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 100,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 101
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 11,
+      "ssb_ready_years_citation_only": 11,
+      "ssb_years": 40,
+      "stockid": "FLSOLEGA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 38,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 38,
+      "tb_ready_years_all_routes": 11,
+      "tb_ready_years_citation_only": 11,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 38
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 36,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 14,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 73,
+      "stockid": "GEMFISHNZ",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 55,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 55,
+      "tb_ready_years_all_routes": 14,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 55
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 76,
+      "stockid": "GHALBSAI",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 56,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 56,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 56
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 17,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "HAD3LNO",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 18,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 18,
+      "tb_ready_years_all_routes": 3,
+      "tb_ready_years_citation_only": 3,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 18
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 4,
+      "ssb_years": 47,
+      "stockid": "HAD4X5Y",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 45,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 45,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 4,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 45
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 53,
+      "stockid": "HERR4RFA",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 53,
+      "stockid": "HERR4RSP",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 40,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 40,
+      "tb_ready_years_all_routes": 10,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 40
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 3,
+      "ssb_years": 41,
+      "stockid": "HERR4TFA",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 3,
+      "ssb_years": 41,
+      "stockid": "HERR4TSP",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 42,
+      "stockid": "HERR4VWX",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 42,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 42,
+      "tb_ready_years_all_routes": 10,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 42
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 14,
+      "outcome_series": "tb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "KINGKLIPSAWC",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 33,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 33,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 34
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 19,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 51,
+      "stockid": "MACKNWATLSA3-4",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 46,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 46,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 7,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 46
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 11,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 45,
+      "stockid": "NROCKBSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 38,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 38,
+      "tb_ready_years_all_routes": 11,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 38
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 72,
+      "stockid": "NSHRIMPCSCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 72,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 72,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 72
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 56,
+      "stockid": "NSHRIMPNCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 56,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 56,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 56
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 35,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 55,
+      "stockid": "NZLINGLIN3-4",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 37,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 57,
+      "stockid": "NZLINGLIN5-6",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 36,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 14,
+      "ssb_ready_years_citation_only": 10,
+      "ssb_years": 55,
+      "stockid": "NZLINGLIN7WC",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 37,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 37,
+      "tb_ready_years_all_routes": 14,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 37
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 38,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 9,
+      "ssb_ready_years_citation_only": 9,
+      "ssb_years": 93,
+      "stockid": "NZSNAPNZ7",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 38,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 16,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 94,
+      "stockid": "NZSNAPNZ8",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 8,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 13,
+      "stockid": "OROUGHYCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 13,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 13,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 13
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 25,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 4,
+      "ssb_years": 107,
+      "stockid": "OROUGHYESCR",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 25,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 4,
+      "ssb_years": 107,
+      "stockid": "OROUGHYNWCR",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 28,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 1,
+      "ssb_ready_years_citation_only": 1,
+      "ssb_years": 79,
+      "stockid": "OROUGHYNZ7A",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 117,
+      "stockid": "OROUGHYNZMEC",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 20,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 36,
+      "stockid": "PANCHCCH",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 36,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 36,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 36
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 20,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 31,
+      "stockid": "PANCHCSCH",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 31,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 31,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 31
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 18,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "PANDAL4RST",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 22,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 22,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 1,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 22
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 32,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 24,
+      "stockid": "PANDALSFA13-15",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 18,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 18,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 6,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 18
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 18,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 6,
+      "ssb_ready_years_citation_only": 6,
+      "ssb_years": 17,
+      "stockid": "PANDALSFA6",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 17,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 17,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 6,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 17
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 8,
+      "outcome_series": "tb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "PANDALSMAPRD",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 13,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 13,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 14
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 16,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 36,
+      "stockid": "PATGRENADIERCH",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 36,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 36,
+      "tb_ready_years_all_routes": 3,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 36
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 34,
+      "stockid": "PATGRENADIERSARG",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 34,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 34,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 34
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 41,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 50,
+      "stockid": "PAUANPAU5A",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 18,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 1,
+      "ssb_years": 51,
+      "stockid": "PAUAPAU5B",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 44,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 44,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 45
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 14,
+      "ssb_ready_years_citation_only": 10,
+      "ssb_years": 59,
+      "stockid": "PAUAPAU5D",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 42,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 42,
+      "tb_ready_years_all_routes": 14,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 43
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 29,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 51,
+      "stockid": "PAUAPAU7",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 29,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 50,
+      "stockid": "PAUASPAU5A",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 17,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 34,
+      "stockid": "PCEELARGS",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 34,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 34,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 34
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 43,
+      "stockid": "PCEELCSCH",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 43,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 43,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 43
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 43,
+      "stockid": "PCEELSCH",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 43,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 43,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 43
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 16,
+      "outcome_series": "tb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "PCOD5AB",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 57,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 57,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 59
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 44,
+      "stockid": "PCODGA",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 39,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 39,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 39
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 21,
+      "outcome_series": "tb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "PCODHS",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 57,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 57,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 59
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 11,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 62,
+      "stockid": "PERCHEBSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 55,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 55,
+      "tb_ready_years_all_routes": 11,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 55
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 34,
+      "outcome_series": "ssb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 78,
+      "stockid": "PERCHHG",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 77,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 77,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 78
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 12,
+      "ssb_years": 61,
+      "stockid": "POPERCHGA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 55,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 55,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 12,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 55
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 32,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 37,
+      "stockid": "PRGURNGUR3",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 30,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 35,
+      "stockid": "PRGURNGUR7",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 2,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 42,
+      "stockid": "PTOOTHFISHCH",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 42,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 42,
+      "tb_ready_years_all_routes": 2,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 42
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 18,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 60,
+      "stockid": "PTOOTHFISHPEI",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 22,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 22,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 7,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 60
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 40,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "REDFISHSPP3LN",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 50,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 50,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 50
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 12,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 37,
+      "stockid": "REXSOLEGA",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 35,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 35,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 35
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 24,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA1",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 69,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 69,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 70
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 23,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA2",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 68,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 68,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 69
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 24,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA3",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 69,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 69,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 70
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 21,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA4",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 66,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 66,
+      "tb_ready_years_all_routes": 2,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 67
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 25,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA5",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 70,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 70,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 71
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 25,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA7",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 52,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 52,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 53
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 25,
+      "outcome_series": "tb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "RROCKLOBSTERCRA8",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 52,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 52,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 53
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 25,
+      "outcome_series": "ssb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 70,
+      "stockid": "RSOLE5AB",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Pacific",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "Canada West Coast",
+      "ssb_ready_years_all_routes": 6,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 70,
+      "stockid": "RSOLEHSTR",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 57,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 57,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 57
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 24,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 48,
+      "stockid": "RSQLOBSTERCSCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 48,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 48,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 48
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 12,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 18,
+      "stockid": "RSQLOBSTERNCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 18,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 18,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 18
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 28,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 4,
+      "ssb_years": 33,
+      "stockid": "SARDSA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 32,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 32,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 4,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 32
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 1,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 37,
+      "stockid": "SBWHITACIR",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Argentina-CFP",
+      "n_eligible_years": 28,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 5,
+      "ssb_years": 33,
+      "stockid": "SBWHITARGS",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 33,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 33,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 5,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 33
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 43,
+      "stockid": "SBWHITCH",
+      "tb_assessments": 4,
+      "tb_assessments_dated": 4,
+      "tb_catch_longest_run": 43,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 43,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 43
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 29,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SCALLGB",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 33,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 33,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 6,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 33
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 30,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 8,
+      "ssb_years": 37,
+      "stockid": "SCMPBP",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 29,
+      "stockid": "SCMPMB",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 29,
+      "stockid": "SCMPSCI6A",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 28,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 6,
+      "ssb_years": 34,
+      "stockid": "SCMPWHB",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 10,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 92,
+      "stockid": "SDOG4VWX5",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 18,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SHAKE4VWX",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 22,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 22,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 1,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 23
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 31,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 2,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 59,
+      "stockid": "SMOOTHOREOCR",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 19,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB3K",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 14,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 14,
+      "tb_ready_years_all_routes": 9,
+      "tb_ready_years_citation_only": 9,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 14
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 18,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB3Ps",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 10,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 12,
+      "tb_ready_years_all_routes": 9,
+      "tb_ready_years_citation_only": 9,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 12
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 12,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SNOWCRAB4X",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 19,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 19,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 19
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 5,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SNOWCRABNENS",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 10,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 10,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 19
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 10,
+      "outcome_series": "tb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SNOWCRABSENS",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 19,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 19,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 19
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 16,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 1,
+      "ssb_years": 43,
+      "stockid": "SOUTHHAKECH",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 43,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 43,
+      "tb_ready_years_all_routes": 3,
+      "tb_ready_years_citation_only": 1,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 43
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 26,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 39,
+      "stockid": "SOUTHHAKECR",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 35,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 7,
+      "ssb_years": 48,
+      "stockid": "SOUTHHAKESA",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 36,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 9,
+      "ssb_ready_years_citation_only": 9,
+      "ssb_years": 50,
+      "stockid": "SOUTHHAKEWCSI",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 47,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 47,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 48
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 34,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 3,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 81,
+      "stockid": "SPHAKECH",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 81,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 81,
+      "tb_ready_years_all_routes": 3,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 81
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 14,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 19,
+      "stockid": "SSARDCH",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 19,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 19,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 19
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "SouthAfrica-DFFE",
+      "n_eligible_years": 34,
+      "outcome_series": "ssb",
+      "region": "Southern Africa",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 5,
+      "ssb_years": 47,
+      "stockid": "SSLOBSTERSASC",
+      "tb_assessments": 3,
+      "tb_assessments_dated": 3,
+      "tb_catch_longest_run": 46,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 46,
+      "tb_ready_years_all_routes": 5,
+      "tb_ready_years_citation_only": 5,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 47
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "ICCAT",
+      "n_eligible_years": 19,
+      "outcome_series": "tb",
+      "region": "Atlantic Ocean",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SWORDNATL",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 66,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 66,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 66
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "ICCAT",
+      "n_eligible_years": 18,
+      "outcome_series": "tb",
+      "region": "Atlantic Ocean",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 0,
+      "stockid": "SWORDSATL",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 57,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 57,
+      "tb_ready_years_all_routes": 1,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 57
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "NZ-MPI",
+      "n_eligible_years": 28,
+      "outcome_series": "ssb",
+      "region": "New Zealand",
+      "ssb_ready_years_all_routes": 6,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 71,
+      "stockid": "TREVALLYTRE7",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 62,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 62,
+      "tb_ready_years_all_routes": 6,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 62
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 37,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 4,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 42,
+      "stockid": "WHAKE4T",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 36,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 36,
+      "tb_ready_years_all_routes": 4,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 36
+    },
+    {
+      "catch_units": [
+        "E00",
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 21,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 5,
+      "ssb_years": 44,
+      "stockid": "WINFLOUN4T",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 40,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 5,
+      "ssb_years": 61,
+      "stockid": "WITFLOUN4RST",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 9,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 44,
+      "stockid": "WPOLLAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 38,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 38,
+      "tb_ready_years_all_routes": 9,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 38
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 7,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 58,
+      "stockid": "WPOLLEBS",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 52,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 52,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 52
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 8,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 52,
+      "stockid": "WPOLLGA",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 46,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 46,
+      "tb_ready_years_all_routes": 8,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 46
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Russia-Rosrybolovstvo",
+      "n_eligible_years": 20,
+      "outcome_series": "ssb",
+      "region": "Other",
+      "ssb_ready_years_all_routes": 5,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 30,
+      "stockid": "WPOLLNAVAR",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 11,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 11,
+      "tb_ready_years_all_routes": 14,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 11
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Russia-Rosrybolovstvo",
+      "n_eligible_years": 39,
+      "outcome_series": "ssb",
+      "region": "Other",
+      "ssb_ready_years_all_routes": 10,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 61,
+      "stockid": "WPOLLNSO",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 48,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 48,
+      "tb_ready_years_all_routes": 10,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 50
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 27,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 1,
+      "ssb_ready_years_citation_only": 1,
+      "ssb_years": 31,
+      "stockid": "YELL3LNO",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 45,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 45,
+      "tb_ready_years_all_routes": 7,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 45
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Canada-DFO-Atlantic",
+      "n_eligible_years": 19,
+      "outcome_series": "ssb",
+      "region": "Canada East Coast",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 31,
+      "stockid": "YELL4T",
+      "tb_assessments": 0,
+      "tb_assessments_dated": 0,
+      "tb_catch_longest_run": 0,
+      "tb_catch_units_agree": false,
+      "tb_catch_years": 0,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [],
+      "tb_years": 0
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "Chile-Subpesca",
+      "n_eligible_years": 17,
+      "outcome_series": "ssb",
+      "region": "South America",
+      "ssb_ready_years_all_routes": 0,
+      "ssb_ready_years_citation_only": 0,
+      "ssb_years": 36,
+      "stockid": "YNOSESKACSCH",
+      "tb_assessments": 1,
+      "tb_assessments_dated": 1,
+      "tb_catch_longest_run": 36,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 36,
+      "tb_ready_years_all_routes": 0,
+      "tb_ready_years_citation_only": 0,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 36
+    },
+    {
+      "catch_units": [
+        "MT"
+      ],
+      "institution": "US-NPFMC",
+      "n_eligible_years": 15,
+      "outcome_series": "ssb",
+      "region": "US Alaska",
+      "ssb_ready_years_all_routes": 12,
+      "ssb_ready_years_citation_only": 12,
+      "ssb_years": 68,
+      "stockid": "YSOLEBSAI",
+      "tb_assessments": 2,
+      "tb_assessments_dated": 2,
+      "tb_catch_longest_run": 62,
+      "tb_catch_units_agree": true,
+      "tb_catch_years": 62,
+      "tb_ready_years_all_routes": 12,
+      "tb_ready_years_citation_only": 12,
+      "tb_units": [
+        "MT"
+      ],
+      "tb_years": 62
+    }
+  ],
+  "summary": {
+    "cohort_135": {
+      "by_institution": {
+        "Argentina-CFP": 7,
+        "Canada-DFO-Atlantic": 33,
+        "Canada-DFO-Pacific": 6,
+        "Chile-Subpesca": 19,
+        "ICCAT": 4,
+        "NZ-MPI": 35,
+        "Russia-Rosrybolovstvo": 2,
+        "SouthAfrica-DFFE": 14,
+        "US-NPFMC": 15
+      },
+      "eligible_stock_years": 3337,
+      "ssb_ready_stock_years": {
+        "all_routes": 642,
+        "citation_only": 303
+      },
+      "stocks": 135,
+      "tb_catch_longest_run": {
+        "at_least_10": 103,
+        "at_least_20": 90,
+        "at_least_5": 103
+      },
+      "tb_catch_units_agree": 100,
+      "tb_catch_years": {
+        "at_least_10": 103,
+        "at_least_20": 90,
+        "at_least_5": 103
+      },
+      "tb_ready_stock_years": {
+        "all_routes": 557,
+        "citation_only": 207
+      },
+      "with_any_tb_ready_year": {
+        "all_routes": 81,
+        "citation_only": 31
+      }
+    },
+    "not_in_ram": [],
+    "notes": [
+      "A year counts when any assessment of the stock has a filled cell for a series of that family (presence only).",
+      "Unit agreement compares label text only; agreement of labels does not establish agreement of biological scope.",
+      "Ready years use the registered publication-year dating; RAM records no publication dates, so the citation route is reported separately.",
+      "RAM only: Stock SMART total-biomass series for U.S. stocks are not read here."
+    ],
+    "outcome_series_ssb": {
+      "by_institution": {
+        "Argentina-CFP": 7,
+        "Canada-DFO-Atlantic": 22,
+        "Canada-DFO-Pacific": 3,
+        "Chile-Subpesca": 19,
+        "NZ-MPI": 28,
+        "Russia-Rosrybolovstvo": 2,
+        "SouthAfrica-DFFE": 11,
+        "US-NPFMC": 15
+      },
+      "eligible_stock_years": 2774,
+      "ssb_ready_stock_years": {
+        "all_routes": 642,
+        "citation_only": 303
+      },
+      "stocks": 107,
+      "tb_catch_longest_run": {
+        "at_least_10": 75,
+        "at_least_20": 69,
+        "at_least_5": 75
+      },
+      "tb_catch_units_agree": 74,
+      "tb_catch_years": {
+        "at_least_10": 75,
+        "at_least_20": 69,
+        "at_least_5": 75
+      },
+      "tb_ready_stock_years": {
+        "all_routes": 480,
+        "citation_only": 178
+      },
+      "with_any_tb_ready_year": {
+        "all_routes": 62,
+        "citation_only": 25
+      }
+    },
+    "outcome_series_tb": {
+      "by_institution": {
+        "Canada-DFO-Atlantic": 11,
+        "Canada-DFO-Pacific": 3,
+        "ICCAT": 4,
+        "NZ-MPI": 7,
+        "SouthAfrica-DFFE": 3
+      },
+      "eligible_stock_years": 563,
+      "ssb_ready_stock_years": {
+        "all_routes": 0,
+        "citation_only": 0
+      },
+      "stocks": 28,
+      "tb_catch_longest_run": {
+        "at_least_10": 28,
+        "at_least_20": 21,
+        "at_least_5": 28
+      },
+      "tb_catch_units_agree": 26,
+      "tb_catch_years": {
+        "at_least_10": 28,
+        "at_least_20": 21,
+        "at_least_5": 28
+      },
+      "tb_ready_stock_years": {
+        "all_routes": 77,
+        "citation_only": 29
+      },
+      "with_any_tb_ready_year": {
+        "all_routes": 19,
+        "citation_only": 6
+      }
+    }
+  }
+}
