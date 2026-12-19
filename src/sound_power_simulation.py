@@ -132,6 +132,10 @@ def read_inputs():
         raise ValueError("Input has no prediction-eligible stocks")
     rows.sort(key=lambda row: row[0])
     duration = float(np.median([r[4] - r[3] + 1 for r in rows]))
+    # Dated-availability runs (December 19, 2026) hold the registered reference duration fixed, so that
+    # shorter dated windows do not change the yearly collapse rate implied by each cumulative scenario.
+    if os.environ.get("SOUND_SIM_DURATION"):
+        duration = float(os.environ["SOUND_SIM_DURATION"])
     populations = {p: Population([r for r in rows if r[2][i]], p)
                    for i, p in enumerate(POPS)}
     return populations, duration, digest

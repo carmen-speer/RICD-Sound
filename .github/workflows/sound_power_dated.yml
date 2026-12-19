@@ -1,0 +1,114 @@
+# Dated-availability power check (December 19, 2026, ruled that day: step 2 of the dated-biomass plan).
+# Builds three derived copies of sim_inputs.csv keeping only prediction years with dated biomass
+# (t1 dated now; t1c citation-dated RAM only; t2 recoverable upper bound), then runs the registered
+# power simulation unchanged on each, with the reference duration held at the registered T = 24.
+# Metadata and synthetic outcomes only; no measurement value is read.
+# Commits only data/simulation/dated_inputs*.csv, dated_inputs.json and dated_power_summary.json.
+# Estimated runtime: 15 to 30 minutes.
+name: sound power dated
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  inputs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Build dated inputs
+        run: python src/sound_power_dated_inputs.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dated-inputs
+          path: |
+            data/simulation/dated_inputs_t1.csv
+            data/simulation/dated_inputs_t1c.csv
+            data/simulation/dated_inputs_t2.csv
+            data/simulation/dated_inputs.json
+          if-no-files-found: error
+  shards:
+    needs: inputs
+    strategy:
+      fail-fast: false
+      matrix:
+        tier: [t1, t1c, t2]
+        group: [event, power-central]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dated-inputs
+          path: data/simulation
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5
+      - name: Benchmark and shard
+        env:
+          SOUND_SIM_INPUT: data/simulation/dated_inputs_${{ matrix.tier }}.csv
+          SOUND_SIM_DURATION: '24'
+        run: |
+          s="${{ runner.temp }}/sim"
+          python src/sound_power_simulation.py --mode benchmark --scratch "$s"
+          python src/sound_power_simulation.py --mode shard --population pop169 --group "${{ matrix.group }}" --scratch "$s"
+          mkdir -p out && cp "$s/pop169-${{ matrix.group }}.json" "out/${{ matrix.tier }}-${{ matrix.group }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dated-${{ matrix.tier }}-${{ matrix.group }}
+          path: out/${{ matrix.tier }}-${{ matrix.group }}.json
+          if-no-files-found: error
+  summarize:
+    needs: shards
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: dated-inputs
+          path: data/simulation
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: dated-t*
+          merge-multiple: true
+          path: shards
+      - name: Write summary
+        run: |
+          python - <<'PY'
+          import json, glob, os
+          out = {}
+          for path in sorted(glob.glob('shards/*.json')):
+              tier, group = os.path.basename(path)[:-5].split('-', 1)
+              d = json.load(open(path))
+              rows = [{k: v for k, v in r.items() if not isinstance(v, (list, dict)) or k in ('escalation',)} for r in d['scenario_table']]
+              out.setdefault(tier, {})[group] = {'input_sha256': d.get('input_sha256'), 'T': d.get('T'), 'scenarios': rows}
+          json.dump({'note': 'Dated-availability power check; registered simulation on dated prediction years, T held at 24; synthetic outcomes only.',
+                     'counts': json.load(open('data/simulation/dated_inputs.json'))['tiers'], 'tiers': out},
+                    open('data/simulation/dated_power_summary.json', 'w'), indent=2, default=str)
+          PY
+      - name: Commit registered outputs only
+        shell: bash
+        run: |
+          set -euo pipefail
+          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -E "data/simulation/(dated_inputs_t1c?\.csv|dated_inputs_t2\.csv|dated_inputs\.json|dated_power_summary\.json)" | grep -v "^?? shards/" || true)
+          if [ -n "$other" ]; then echo "Unexpected changed path; refusing commit"; echo "$other"; exit 1; fi
+          git add -- data/simulation/dated_inputs_t1.csv data/simulation/dated_inputs_t1c.csv data/simulation/dated_inputs_t2.csv data/simulation/dated_inputs.json data/simulation/dated_power_summary.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Record dated-availability power check (metadata and synthetic outcomes only)'
+          git pull --rebase origin main
+          git push

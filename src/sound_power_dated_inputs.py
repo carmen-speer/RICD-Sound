@@ -1,0 +1,104 @@
+"""Dated-availability inputs for the power simulation (metadata only).
+Written by Claude, December 19, 2026, under the ruling of that day (three-step plan for dated biomass,
+step 2: rerun power on the dated count).
+
+Protocol draft 10 (section 9.1) lets the predictor use only assessments published by each prediction
+year. Field check 14 showed that RAM supplies such a dated five-year biomass history for only part of
+the eligible prediction years. This script writes three derived copies of data/simulation/sim_inputs.csv
+in which each stock keeps only the eligible years with dated biomass available, under three tiers:
+  t1   dated now: RAM assessments published by t (any registered dating route) holding five consecutive
+       total- or spawning-biomass years ending by t - 1 with catch in the first four (as field check 14),
+       plus, for the U.S. North Pacific stocks, dated Stock SMART assessments (field check 13 metadata:
+       assessment year by t and a filled abundance range covering five years ending by t - 1);
+  t1c  as t1, with RAM assessments counted only on the citation dating route;
+  t2   recoverable upper bound: t1 plus the years covered by dated assessment-document series found by the
+       blind structure-only document check of December 19, 2026 (New Zealand plenary from 2006; Canada CSAS
+       from 1993; Chile IFOP status reports from 2014; South Africa status reports from 2010; ICCAT throughout;
+       none for Argentina or Russia). Biomass content is unconfirmed for Canada, Chile and ICCAT, so t2 is an
+       upper bound, never an estimate of what digitising will recover.
+Outcome observation (ascertain_to) is unchanged. Stocks with no remaining year are dropped and listed.
+No measurement value, outcome, closure or score is read, printed or committed.
+Outputs: data/simulation/dated_inputs_{t1,t1c,t2}.csv and dated_inputs.json (counts only).
+"""
+import csv
+import json
+import tempfile
+from pathlib import Path
+
+from sound_field_check_2 import series_family
+from sound_eligibility import archive_ram, now, ROOT
+
+SIM = ROOT / 'data/simulation'
+FAM = {'bio': ('SSB', 'TB', 'TBbest'), 'catch': ('TC', 'TCbest', 'TL', 'Cpair')}
+DOC_FROM = {'NZ-MPI': 2006, 'Canada-DFO-Atlantic': 1993, 'Canada-DFO-Pacific': 1993,
+            'Chile-Subpesca': 2014, 'SouthAfrica-DFFE': 2010, 'ICCAT': 0}
+
+
+def ram_ready(elig, per_assess, catch, vintages, citation_only):
+    out = set()
+    for a, years in per_assess.items():
+        v = vintages.get(a) or {}
+        if v.get('publication_year') is None or (citation_only and v.get('publication_route') != 'citation'):
+            continue
+        starts = [y0 for y0 in years if all(y0 + k in years for k in range(5)) and all(y0 + k in catch for k in range(4))]
+        if starts:
+            out |= {t for t in elig if v['publication_year'] <= t and min(starts) + 4 <= t - 1}
+    return out
+
+
+def stocksmart_ready(elig, rec):
+    out = set()
+    for a in rec.get('assessments') or []:
+        f, l, ay = a.get('first_filled_year'), a.get('last_filled_year'), a.get('assessment_year')
+        if f is None or l is None or ay is None:
+            continue
+        out |= {t for t in elig if ay <= t and min(l, t - 1) - f >= 4}
+    return out
+
+
+def main():
+    rows = list(csv.DictReader((SIM / 'sim_inputs.csv').open()))
+    fields = list(rows[0].keys())
+    ss = json.loads((ROOT / 'data/field_check/stocksmart_extension_check.json').read_text())['stocks']
+    hashes, info = {}, {'run_utc': now()}
+    with tempfile.TemporaryDirectory() as t:
+        stocks, vintages, series, units = archive_ram(Path(t), hashes, info)
+    tiers = {k: [] for k in ('t1', 't1c', 't2')}
+    dropped = {k: [] for k in tiers}
+    for r in rows:
+        s, inst = r['stockid'], r['institution']
+        elig = [int(y) for y in r['eligible_years'].split(';') if y]
+        per, catch = {}, set()
+        for (a, tsid), years in series.get(s, {}).items():
+            fam = series_family(tsid)
+            if fam in FAM['bio']:
+                per.setdefault(a, set()).update(years)
+            if fam in FAM['catch']:
+                catch |= years
+        us = stocksmart_ready(elig, ss[s]) if s in ss else set()
+        keep = {'t1': ram_ready(elig, per, catch, vintages, False) | us,
+                't1c': ram_ready(elig, per, catch, vintages, True) | us}
+        keep['t2'] = keep['t1'] | ({y for y in elig if y >= DOC_FROM[inst]} if inst in DOC_FROM else set())
+        for k, ys in keep.items():
+            ys = sorted(ys)
+            if not ys or ys[0] > int(r['ascertain_to']):
+                dropped[k].append(s)
+                continue
+            nr = dict(r)
+            nr.update(first_pred_year=ys[0], ascertain_from=ys[0], last_pred_year=ys[-1], n_eligible_years=len(ys),
+                      eligible_years=';'.join(map(str, ys)), gaps_in_eligibility=int(len(ys) != ys[-1] - ys[0] + 1))
+            tiers[k].append(nr)
+    summary = {'run': info, 'input_hashes': hashes, 'rules': __doc__, 'tiers': {}}
+    for k, rs in tiers.items():
+        with (SIM / f'dated_inputs_{k}.csv').open('w', newline='') as f:
+            w = csv.DictWriter(f, fieldnames=fields)
+            w.writeheader()
+            w.writerows(rs)
+        summary['tiers'][k] = {'stocks': len(rs), 'stock_years': sum(int(x['n_eligible_years']) for x in rs), 'dropped': dropped[k]}
+    summary['original'] = {'stocks': len(rows), 'stock_years': sum(int(x['n_eligible_years']) for x in rows)}
+    (SIM / 'dated_inputs.json').write_text(json.dumps(summary, indent=2, default=str))
+    print(json.dumps({k: v['stock_years'] for k, v in summary['tiers'].items()}))
+
+
+if __name__ == '__main__':
+    main()
