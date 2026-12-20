@@ -1,9 +1,9 @@
 {
   "run": {
-    "run_utc": "2026-12-20T00:10:49.445842+00:00",
+    "run_utc": "2026-12-20T01:31:05.082909+00:00",
     "ram": {
       "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content",
-      "retrieved": "2026-12-20T00:13:00.927280+00:00"
+      "retrieved": "2026-12-20T01:31:37.198853+00:00"
     }
   },
   "input_hashes": {
@@ -149,6 +149,57 @@
       "dropped": [
         "OROUGHYCH",
         "PCEELARGS"
+      ]
+    },
+    "t3x": {
+      "stocks": 106,
+      "stock_years": 872,
+      "dropped": [
+        "AMPL23K",
+        "AMPL3Ps",
+        "DOYSFS",
+        "DVANGSAWC",
+        "ECSOLESASC",
+        "HAD3LNO",
+        "HERR4VWX",
+        "KINGKLIPSAWC",
+        "OROUGHYCH",
+        "PANDAL4RST",
+        "PANDALSFA13-15",
+        "PANDALSFA6",
+        "PANDALSMAPRD",
+        "PCEELARGS",
+        "PCOD5AB",
+        "PERCHHG",
+        "PRGURNGUR3",
+        "PRGURNGUR7",
+        "REDFISHSPP3LN",
+        "RSOLE5AB",
+        "SDOG4VWX5",
+        "SNOWCRAB3K",
+        "SNOWCRAB3Ps",
+        "SNOWCRAB4X",
+        "SNOWCRABNENS",
+        "SNOWCRABSENS",
+        "SOUTHHAKECR",
+        "YELL4T",
+        "YNOSESKACSCH"
+      ]
+    },
+    "t3cx": {
+      "stocks": 125,
+      "stock_years": 1545,
+      "dropped": [
+        "DOYSFS",
+        "DVANGSAWC",
+        "ECSOLESASC",
+        "KINGKLIPSAWC",
+        "OROUGHYCH",
+        "PCEELARGS",
+        "PRGURNGUR3",
+        "PRGURNGUR7",
+        "SOUTHHAKECR",
+        "YNOSESKACSCH"
       ]
     },
     "t1x": {
