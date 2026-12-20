@@ -36,6 +36,8 @@ jobs:
             data/simulation/dated_inputs_t2.csv
             data/simulation/dated_inputs_t1x.csv
             data/simulation/dated_inputs_t2x.csv
+            data/simulation/dated_inputs_t3x.csv
+            data/simulation/dated_inputs_t3cx.csv
             data/simulation/dated_inputs.json
           if-no-files-found: error
   shards:
@@ -43,7 +45,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        tier: [t1, t1c, t2, t1x, t2x]
+        tier: [t1x, t2x, t3x, t3cx]
         group: [event, power-central]
     runs-on: ubuntu-24.04
     timeout-minutes: 120
@@ -97,6 +99,13 @@ jobs:
               d = json.load(open(path))
               rows = [{k: v for k, v in r.items() if not isinstance(v, (list, dict)) or k in ('escalation',)} for r in d['scenario_table']]
               out.setdefault(tier, {})[group] = {'input_sha256': d.get('input_sha256'), 'T': d.get('T'), 'scenarios': rows}
+          prev = {}
+          try:
+              prev = json.load(open('data/simulation/dated_power_summary.json'))['tiers']
+          except Exception:
+              pass
+          for k, v in prev.items():
+              out.setdefault(k, v)
           json.dump({'note': 'Dated-availability power check; registered simulation on dated prediction years, T held at 24; synthetic outcomes only.',
                      'counts': json.load(open('data/simulation/dated_inputs.json'))['tiers'], 'tiers': out},
                     open('data/simulation/dated_power_summary.json', 'w'), indent=2, default=str)
@@ -105,9 +114,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -E "data/simulation/(dated_inputs_t(1|1c|2|1x|2x)\.csv|dated_inputs\.json|dated_power_summary\.json)" | grep -v "^?? shards/" || true)
+          other=$(git status --porcelain=v1 --untracked-files=all | grep -v -E "data/simulation/(dated_inputs_t(1|1c|2|1x|2x|3x|3cx)\.csv|dated_inputs\.json|dated_power_summary\.json)" | grep -v "^?? shards/" || true)
           if [ -n "$other" ]; then echo "Unexpected changed path; refusing commit"; echo "$other"; exit 1; fi
-          git add -- data/simulation/dated_inputs_t1.csv data/simulation/dated_inputs_t1c.csv data/simulation/dated_inputs_t2.csv data/simulation/dated_inputs_t1x.csv data/simulation/dated_inputs_t2x.csv data/simulation/dated_inputs.json data/simulation/dated_power_summary.json
+          git add -- data/simulation/dated_inputs_t1.csv data/simulation/dated_inputs_t1c.csv data/simulation/dated_inputs_t2.csv data/simulation/dated_inputs_t1x.csv data/simulation/dated_inputs_t2x.csv data/simulation/dated_inputs_t3x.csv data/simulation/dated_inputs_t3cx.csv data/simulation/dated_inputs.json data/simulation/dated_power_summary.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
