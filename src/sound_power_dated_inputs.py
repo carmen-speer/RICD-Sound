@@ -89,6 +89,42 @@ def main():
             nr.update(first_pred_year=ys[0], ascertain_from=ys[0], last_pred_year=ys[-1], n_eligible_years=len(ys),
                       eligible_years=';'.join(map(str, ys)), gaps_in_eligibility=int(len(ys) != ys[-1] - ys[0] + 1))
             tiers[k].append(nr)
+    # Realistic variants (December 19, 2026, from the two blind per-stock document checks of that day):
+    # first publication year of a dated document with that stock's biomass estimates; a document published
+    # in year A serves prediction years t >= A. Conservative: confirmed assessment years only; stocks with no
+    # confirmed document get none beyond t1. t3x keeps Canada at RAM only (its documents could not be reached
+    # by fetch); t3cx adds Canada from 1993 (Stock Status Reports and later series; unconfirmed per stock).
+    # Both extend outcome observation to 2024.
+    REAL = {'NZLINGLIN3-4': 2008, 'NZLINGLIN5-6': 2013, 'NZLINGLIN7WC': 2009, 'NZSNAPNZ8': 2013, 'NZSNAPNZ7': 2022,
+            'OROUGHYESCR': 2014, 'OROUGHYNWCR': 2014, 'OROUGHYNZ7A': 2014, 'OROUGHYNZMEC': 2013, 'PAUAPAU5B': 2013,
+            'PAUAPAU5D': 2023, 'PRGURNGUR3': 2022, 'PRGURNGUR7': 2022, 'PAUANPAU5A': 2010, 'PAUASPAU5A': 2010,
+            'PAUAPAU7': 2021, 'SBWHITACIR': 2016, 'SCMPSCI6A': 2016, 'SCMPBP': 2011, 'SCMPMB': 2015, 'SCMPWHB': 2011,
+            'SMOOTHOREOCR': 2012, 'SOUTHHAKECR': 2020, 'SOUTHHAKESA': 2025, 'SOUTHHAKEWCSI': 2023, 'TREVALLYTRE7': 2015,
+            'ANCHOSA': 2010, 'SARDSA': 2010, 'CTRACSA': 2010, 'DEEPCHAKESA': 2010, 'KINGKLIPSAWC': 2025, 'PTOOTHFISHPEI': 2025,
+            'ALBANATL': 1995, 'ALBASATL': 1995, 'SWORDNATL': 1995, 'SWORDSATL': 1995,
+            'BSQLOBSTERCSCH': 2014, 'BSQLOBSTERNCH': 2014, 'RSQLOBSTERCSCH': 2014, 'RSQLOBSTERNCH': 2014,
+            'NSHRIMPCSCH': 2014, 'NSHRIMPNCH': 2014, 'CSARDCSCH': 2015, 'PATGRENADIERCH': 2014, 'PTOOTHFISHCH': 2015,
+            'PANCHCCH': 2015, 'PANCHCSCH': 2014, 'PCEELCSCH': 2014, 'PCEELSCH': 2014, 'SPHAKECH': 2014, 'SBWHITCH': 2014,
+            'SOUTHHAKECH': 2015, 'SSARDCH': 2015, 'YNOSESKACSCH': 2015}
+    base = {r['stockid']: r for r in rows}
+    t1map = {r['stockid']: set(map(int, r['eligible_years'].split(';'))) for r in tiers['t1']}
+    for k, canada in (('t3x', False), ('t3cx', True)):
+        out = []
+        for s, r in base.items():
+            elig = [int(y) for y in r['eligible_years'].split(';') if y]
+            first = REAL.get(s)
+            if canada and r['institution'].startswith('Canada'):
+                first = 1993
+            ys = sorted(t1map.get(s, set()) | ({y for y in elig if y >= first} if first else set()))
+            at = max(int(r['ascertain_to']), 2024)
+            if not ys or ys[0] > at:
+                continue
+            nr = dict(r)
+            nr.update(first_pred_year=ys[0], ascertain_from=ys[0], last_pred_year=ys[-1], n_eligible_years=len(ys),
+                      eligible_years=';'.join(map(str, ys)), gaps_in_eligibility=int(len(ys) != ys[-1] - ys[0] + 1), ascertain_to=at)
+            out.append(nr)
+        tiers[k] = out
+        dropped[k] = sorted(set(base) - {x['stockid'] for x in out})
     # Observation-extension variants (December 19, 2026): outcome observation extended to 2024 for every
     # stock, as if newer assessments were added (the extraction deferred on December 18 outside the U.S.).
     for k in ('t1', 't2'):
