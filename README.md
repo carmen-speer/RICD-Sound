@@ -8,15 +8,15 @@ Sound is a tracker of collapse risk in fish stocks, built on the theory Recursiv
 
 Sound puts the same mathematics to work on fish stocks and the fisheries coupled to them. Its main source is the [RAM Legacy Stock Assessment Database](https://www.ramlegacy.org/), a compilation of stock assessments for exploited marine populations worldwide. For U.S. stocks it also reads NOAA Fisheries' Stock SMART, which keeps every assessment as its own dated record, and for the North Pacific the records of the regional fishery management council, whose advisory panel, council and science committee each make recommendations on the catch specifications.
 
-**Status:** in construction, with the design complete and registration next. Done so far:
+**Status (December 19, 2026):** design complete, with every ruling consolidated in the tenth draft of the registration protocol ([`protocols/`](protocols/)). Done so far:
 
 - **Field checks:** the tables, fields and assessment versions of RAM Legacy, its 22 archived releases, NOAA Stock SMART's dated assessments, and the North Pacific council's records are mapped, so every later script is written against the real data.
 - **Stock crosswalk:** each assessed stock is matched to its management unit across sources, reviewed and frozen ([`reports/stock_crosswalk_frozen.csv`](reports/stock_crosswalk_frozen.csv)), with every decision recorded in its review ledger.
-- **Eligibility:** which stocks each channel can read, decided on metadata alone. Removals, the main test, reaches 148 stocks with ten or more years of catch limit against catch.
+- **Eligibility:** which stocks each channel can read, decided on metadata alone. The removals cohort holds 169 stocks with ten or more years of catch limit against catch.
 - **Thresholds:** the line at which a gap counts as divergence is set region by region from measured reporting noise, before any outcome is seen.
-- **Channel-selection protocol:** approved in its ninth draft ([`protocols/`](protocols/)), with a full three-layer design.
+- **Registration protocol:** the tenth draft sets out the outcome, the divergence test, threat-associated bending and the comparative permeability hypothesis, each fixed before any outcome is opened.
 
-Next is registration: the outcome definition, the prediction horizon and the pass criterion, committed before any outcome is looked up. Sound then runs in two registered stages: removals and abundance first, and the council messengers once their records are digitized.
+**What runs next.** Sound's divergence tests run on the records that support them: continued extraction while a stock is depleted, and the gap between scientific advice and adopted catch limits, across the cohort; and, for U.S. stocks through Stock SMART's dated assessments, revisions of first-published estimates, movement of reference points and threat-associated bending. The collapse-prediction test needs each stock's biomass as published in each year. The fisheries record keeps those estimates in national report series, outside any dated database, so the prediction test moves to RICD-Well, a groundwater tracker whose records keep each measurement as taken. [The measurability report](reports/sound_prediction_test_measurability.md) sets out the record, the kind of data limitation (reported, but not through the channel used) and the research program that would make the prediction test measurable in fisheries.
 
 ## How Sound relates to RICD
 
@@ -40,7 +40,7 @@ These three runs are one test of the C-CT, with its parameters estimated in each
 | κ_m, meta tracking rate | How fast the meta layer follows the operational layer | Registered before Sound's first test |
 | λ, stress decay | How quickly stress from unabsorbed divergence fades | Registered before Sound's first test |
 | κ_D, cost of divergence | How much a divergent account draws on resources | Registered before Sound's first test |
-| Jump scale of the slide | Sudden losses against steady drift | Registered before Sound's first test |
+| Jump scale of the slide | Sudden losses against steady drift | Left out of Sound's estimation (ruled December 17, 2026) |
 | β_S, stress closure | How much stress closes the room to adapt | Registered before Sound's first test |
 | β_R, debt closure | How much resource debt closes it | Registered before Sound's first test |
 | β_H, coverage closure | How much the slide past break-even closes it | Registered before Sound's first test |
@@ -50,7 +50,7 @@ Each tracker estimates the parameters its data can identify; noise terms set by 
 
 </details>
 
-In a fishery, a seasonal or area closure is an anchor: it holds the stock upright for a time. A closure or moratorium of the whole fishery is the collapse.
+In a fishery, a seasonal or area closure is an anchor: it holds the stock upright for a time. Collapse itself is read from the stock's own biomass, and a closure or moratorium of the whole fishery is the official record of it, which can arrive late or not at all: that gap is what Sound's divergence test measures.
 
 ## RICD in brief
 
@@ -80,14 +80,15 @@ The gap between what an assessment said at the time and what later assessments s
 ## Planned tests
 
 1. **Field check (complete):** which tables, time-series types and assessment versions exist, so that every later script is written against the real data. The stock crosswalk built on it is frozen.
-2. **Channel selection (protocol approved):** the official, operational and meta readings for both quantities, each messenger tested alone and in the meta aggregate, chosen under pre-registered tests before any blind sample is drawn.
-3. **Removals divergence (the main test):** whether the gap between catch limits and the catch actually taken, read with the messengers behind each limit, predicts collapse.
-4. **The assessment gap:** whether the size and growth of the gap between assessed and later-revised stock size predicts collapse better than stock level alone.
+2. **Channel selection (protocol consolidated):** the official, operational and meta readings for both quantities, each messenger tested alone and in the meta aggregate, chosen under pre-registered tests before any blind sample is drawn.
+3. **The divergence test (next):** whether the official record (closures, catch decisions, published estimates, reference points, and adopted limits against scientific advice) keeps pace with each stock's own state.
+4. **Threat-associated bending (next, U.S. stocks):** whether the official record bends more for stocks near the collapse floor than for stocks well above it.
 5. **Drift against shock:** whether slow decline ends in collapse more often than sudden shock, because a slow decline is normalized both inside the fishery and by those who could intervene, while remaining easier to reverse before the point of no return. Northern cod is the case study. Fisheries science already has a name for the normalization: the shifting baseline (Pauly 1995).
-6. **Anchoring:** how outside support and intervention (rebuilding plans, catch limits, and temporary or partial closures, such as seasonal and area closures) move a stock's point of no return, compared with the heavy anchoring Tell measured in higher education.
-7. **One theory, two domains:** a compare-and-contrast with Tell, testing whether one set of mathematics reads both a heavily anchored human sector and a non-human system.
+6. **Anchoring:** how outside support and intervention (rebuilding plans, catch limits, and temporary or partial closures, such as seasonal and area closures) hold stocks that are already in distress, compared with the heavy anchoring Tell measured in higher education.
+7. **Comparative permeability (registered; runs once the dated record is assembled):** whether management bodies whose law binds catch limits to scientific advice respond faster to scientific deterioration.
+8. **Collapse prediction (moved to RICD-Well):** whether the tracker's point-of-no-return reading foresees collapse five years ahead from what was known each year. See [the measurability report](reports/sound_prediction_test_measurability.md).
 
-A stock counts as collapsed when its fishery is closed or placed under a moratorium: a recorded management event, separate from the stock assessments the tracker reads, so the tracker is judged by an outcome recorded independently of its own inputs. Closures play two distinct roles. A temporary or partial closure, such as a seasonal or area closure, is an anchor: a limit on extraction that holds the stock while it can still rebuild. A closure or moratorium of the whole fishery is the collapse outcome. The exact definition and its sources are registered with the first test, before any outcome is looked up.
+Collapse is read from each stock's own biomass: a stock counts as collapsed when its biomass stays below 20% of its highest estimated level for two consecutive years (operational biological collapse). Official closures and moratoria are the secondary outcome and the official side of the divergence test. Temporary or partial closures, such as seasonal and area closures, are anchors: limits on extraction that hold a stock while it can still rebuild.
 
 ## Data
 
@@ -103,7 +104,8 @@ Integrated Taxonomic Information System (ITIS), for matching species names acros
 
 - [Recursive Information-Container Dynamics (RICD)](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics): the theory, its manuscript and the guides to using it.
 - [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): Tell, the higher-education tracker and the first of the three C-CT domain tests.
+- RICD-Well: groundwater aquifers, the next domain for the collapse-prediction test, with a physically defined collapse line and records that keep each measurement as taken; not yet built.
 - RICD-Trust: nonprofit organizations, the third domain test; not yet built.
 - RICD-World3: the World3 model read as RICD containers, with additions drawn from the trackers' findings; not yet built.
 
-Sound is the second of three tests of RICD's general tracker in unlike domains; the agent tracker follows once all three pass. The full plan is in the [RICD repository's future projects](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/future_projects/README.md).
+Sound is the second of three tests of RICD's general tracker in unlike domains, with its collapse-prediction test continuing in RICD-Well; the agent tracker follows once all three pass. The full plan is in the [RICD repository's future projects](https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/future_projects/README.md).
