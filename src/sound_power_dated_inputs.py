@@ -18,7 +18,8 @@ in which each stock keeps only the eligible years with dated biomass available, 
        upper bound, never an estimate of what digitising will recover.
 Outcome observation (ascertain_to) is unchanged. Stocks with no remaining year are dropped and listed.
 No measurement value, outcome, closure or score is read, printed or committed.
-Outputs: data/simulation/dated_inputs_{t1,t1c,t2}.csv and dated_inputs.json (counts only).
+Variants t1x and t2x extend outcome observation (ascertain_to) to 2024 for every stock.
+Outputs: data/simulation/dated_inputs_{t1,t1c,t2,t1x,t2x}.csv and dated_inputs.json (counts only).
 """
 import csv
 import json
@@ -88,6 +89,11 @@ def main():
             nr.update(first_pred_year=ys[0], ascertain_from=ys[0], last_pred_year=ys[-1], n_eligible_years=len(ys),
                       eligible_years=';'.join(map(str, ys)), gaps_in_eligibility=int(len(ys) != ys[-1] - ys[0] + 1))
             tiers[k].append(nr)
+    # Observation-extension variants (December 19, 2026): outcome observation extended to 2024 for every
+    # stock, as if newer assessments were added (the extraction deferred on December 18 outside the U.S.).
+    for k in ('t1', 't2'):
+        tiers[k + 'x'] = [dict(r, ascertain_to=max(int(r['ascertain_to']), 2024)) for r in tiers[k]]
+        dropped[k + 'x'] = dropped[k]
     summary = {'run': info, 'input_hashes': hashes, 'rules': __doc__, 'tiers': {}}
     for k, rs in tiers.items():
         with (SIM / f'dated_inputs_{k}.csv').open('w', newline='') as f:
