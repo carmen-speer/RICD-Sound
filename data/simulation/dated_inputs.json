@@ -1,15 +1,15 @@
 {
   "run": {
-    "run_utc": "2026-12-19T23:48:22.943313+00:00",
+    "run_utc": "2026-12-20T00:10:49.445842+00:00",
     "ram": {
       "url": "https://zenodo.org/api/records/14043031/files/RAMLDB%20v4.66.zip/content",
-      "retrieved": "2026-12-19T23:49:25.526518+00:00"
+      "retrieved": "2026-12-20T00:13:00.927280+00:00"
     }
   },
   "input_hashes": {
     "ram_archive": "6d491437f1c1126471bab5bb05eed16a843f90baba96d268c1fea98df2c378d7"
   },
-  "rules": "Dated-availability inputs for the power simulation (metadata only).\nWritten by Claude, December 19, 2026, under the ruling of that day (three-step plan for dated biomass,\nstep 2: rerun power on the dated count).\n\nProtocol draft 10 (section 9.1) lets the predictor use only assessments published by each prediction\nyear. Field check 14 showed that RAM supplies such a dated five-year biomass history for only part of\nthe eligible prediction years. This script writes three derived copies of data/simulation/sim_inputs.csv\nin which each stock keeps only the eligible years with dated biomass available, under three tiers:\n  t1   dated now: RAM assessments published by t (any registered dating route) holding five consecutive\n       total- or spawning-biomass years ending by t - 1 with catch in the first four (as field check 14),\n       plus, for the U.S. North Pacific stocks, dated Stock SMART assessments (field check 13 metadata:\n       assessment year by t and a filled abundance range covering five years ending by t - 1);\n  t1c  as t1, with RAM assessments counted only on the citation dating route;\n  t2   recoverable upper bound: t1 plus the years covered by dated assessment-document series found by the\n       blind structure-only document check of December 19, 2026 (New Zealand plenary from 2006; Canada CSAS\n       from 1993; Chile IFOP status reports from 2014; South Africa status reports from 2010; ICCAT throughout;\n       none for Argentina or Russia). Biomass content is unconfirmed for Canada, Chile and ICCAT, so t2 is an\n       upper bound, never an estimate of what digitising will recover.\nOutcome observation (ascertain_to) is unchanged. Stocks with no remaining year are dropped and listed.\nNo measurement value, outcome, closure or score is read, printed or committed.\nOutputs: data/simulation/dated_inputs_{t1,t1c,t2}.csv and dated_inputs.json (counts only).\n",
+  "rules": "Dated-availability inputs for the power simulation (metadata only).\nWritten by Claude, December 19, 2026, under the ruling of that day (three-step plan for dated biomass,\nstep 2: rerun power on the dated count).\n\nProtocol draft 10 (section 9.1) lets the predictor use only assessments published by each prediction\nyear. Field check 14 showed that RAM supplies such a dated five-year biomass history for only part of\nthe eligible prediction years. This script writes three derived copies of data/simulation/sim_inputs.csv\nin which each stock keeps only the eligible years with dated biomass available, under three tiers:\n  t1   dated now: RAM assessments published by t (any registered dating route) holding five consecutive\n       total- or spawning-biomass years ending by t - 1 with catch in the first four (as field check 14),\n       plus, for the U.S. North Pacific stocks, dated Stock SMART assessments (field check 13 metadata:\n       assessment year by t and a filled abundance range covering five years ending by t - 1);\n  t1c  as t1, with RAM assessments counted only on the citation dating route;\n  t2   recoverable upper bound: t1 plus the years covered by dated assessment-document series found by the\n       blind structure-only document check of December 19, 2026 (New Zealand plenary from 2006; Canada CSAS\n       from 1993; Chile IFOP status reports from 2014; South Africa status reports from 2010; ICCAT throughout;\n       none for Argentina or Russia). Biomass content is unconfirmed for Canada, Chile and ICCAT, so t2 is an\n       upper bound, never an estimate of what digitising will recover.\nOutcome observation (ascertain_to) is unchanged. Stocks with no remaining year are dropped and listed.\nNo measurement value, outcome, closure or score is read, printed or committed.\nVariants t1x and t2x extend outcome observation (ascertain_to) to 2024 for every stock.\nOutputs: data/simulation/dated_inputs_{t1,t1c,t2,t1x,t2x}.csv and dated_inputs.json (counts only).\n",
   "tiers": {
     "t1": {
       "stocks": 97,
@@ -144,6 +144,58 @@
       ]
     },
     "t2": {
+      "stocks": 133,
+      "stock_years": 1799,
+      "dropped": [
+        "OROUGHYCH",
+        "PCEELARGS"
+      ]
+    },
+    "t1x": {
+      "stocks": 97,
+      "stock_years": 752,
+      "dropped": [
+        "ALBASATL",
+        "AMPL23K",
+        "AMPL3Ps",
+        "BSQLOBSTERCSCH",
+        "BSQLOBSTERNCH",
+        "DOYSFS",
+        "DVANGSAWC",
+        "ECSOLESASC",
+        "HAD3LNO",
+        "HERR4VWX",
+        "KINGKLIPSAWC",
+        "NSHRIMPCSCH",
+        "NSHRIMPNCH",
+        "OROUGHYCH",
+        "PANDAL4RST",
+        "PANDALSFA13-15",
+        "PANDALSFA6",
+        "PANDALSMAPRD",
+        "PCEELARGS",
+        "PCOD5AB",
+        "PERCHHG",
+        "PRGURNGUR3",
+        "PRGURNGUR7",
+        "REDFISHSPP3LN",
+        "RSOLE5AB",
+        "RSQLOBSTERCSCH",
+        "RSQLOBSTERNCH",
+        "SCMPSCI6A",
+        "SDOG4VWX5",
+        "SNOWCRAB3K",
+        "SNOWCRAB3Ps",
+        "SNOWCRAB4X",
+        "SNOWCRABNENS",
+        "SNOWCRABSENS",
+        "SOUTHHAKECR",
+        "SWORDSATL",
+        "YELL4T",
+        "YNOSESKACSCH"
+      ]
+    },
+    "t2x": {
       "stocks": 133,
       "stock_years": 1799,
       "dropped": [
