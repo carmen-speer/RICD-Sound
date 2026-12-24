@@ -1,3 +1,5 @@
+# RICD general C-CT computation specification, version 0.2
+
 Derived from the frozen RICD 18.3 Spine (§§6.3.3, 7.3, 7.4, 7.9, 10.3a and 15.2). Adopted by reference in RICD-Sound draft 10, §§8.4 and 12.2, and written to serve RICD-Well unchanged. December 24, 2026. Version 0.2 incorporates the rulings of December 24 and the corrections from ChatGPT's review of version 0.1, each checked against the text (§12 lists them).
 
 # 1. What this specification does, and what it found
